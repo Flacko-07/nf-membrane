@@ -11,6 +11,11 @@
   identifiability run. Per-command logs and timings are under
   results/reproduction/m11/baseline_750ae3c/.
 - Historical M10 Windows and WSL runs under results/reproduction/m10/ were preserved.
+- After the M11 source commit, 13 verification commands passed on its exact tree
+  5cd1213d8f4b3817fcc80ed3ab86e9e8d93b23bc (commit 98e342c157b3a9173f8d95b5a8575255bafdaab4)
+  under the same supported environment. The run began from a clean worktree. Its
+  per-command logs and summary are committed under
+  results/reproduction/m11/committed_98e342c/.
 
 ## M10 scientific closeout
 
