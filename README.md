@@ -12,6 +12,12 @@ experimental record keeps Davenport A1 (commercial SW30-XLE) separate from A2
   classes, limitations and next experiments.
 - [Source traceability](docs/SOURCE_TRACEABILITY.md): primary sources, equations and
   dataset mappings.
+- [Assumption register](docs/ASSUMPTION_REGISTER.md): model choices, identifiability,
+  consequences and measurements that would discriminate alternatives.
+- [Multiscale research architecture](docs/MULTISCALE_RESEARCH_ARCHITECTURE.md): evidence
+  gates for tensorial mechanics, morphology, transport and chemistry/ML.
+- [GNN reference audit](docs/GNN_REFERENCE_AUDIT.md): pinned gas-separation reference
+  findings and transfer limits for aqueous NF.
 - [Constitutive equation audit](docs/M9_EQUATION_AUDIT.md): derivation to implementation
   checks.
 - [Dataset pairing audit](docs/M9_10_DATASET_PAIRING_AUDIT.md): A1/A2 separation.
@@ -47,6 +53,9 @@ Regenerate the unified, provenance-rich A1/A2 long-form data table with
 `py -3.14 benchmarks/build_davenport_canonical.py`. It combines the original digitized
 and transcribed source tables without changing measurements and preserves state,
 uncertainty type, units and per-row source information.
+
+Check its A1/A2 identity and provenance invariants with
+`py -3.14 benchmarks/verify_data_contract.py`.
 
 ## Evidence boundary
 
