@@ -65,3 +65,29 @@ groups, an external test set, raw predictions, and ablations against simple base
 The current software verification establishes code and equation consistency. None of
 these gates should be described as experimental proof until the corresponding
 independent measurements exist.
+
+## M10 effective stress and transport tensor decision
+
+The layered solver's current cell target is `sigma' = p_cell - p_feed`, the
+`alpha = 1` Terzaghi limit with tension-positive skeleton stress and compressive
+targets negative. In linear Biot poroelasticity the skeleton stress is coupled to pore
+pressure through a material coefficient; `alpha = 1` is a limiting assumption, not a
+universal property of porous polymer. M10's fixed-geometry sensitivity script compares
+`sigma'_cell = -p_feed + alpha*p_cell` for `alpha` in `[0,1]` at a 1 MPa feed pressure.
+It tests only the stress mapping and holds pore pressure/geometry fixed; it does not
+solve deformation or infer `alpha`. Use the value 1 until a pressure/strain/pore-pressure
+measurement can discriminate the alternatives, and report it explicitly.
+
+The tensor Darcy law `q = -K grad(p)/mu` has spatial `K` in m². It must transform as
+`K' = Q K Q^T`, remain symmetric positive definite, and reduce to `k I` in the
+isotropic limit. A known transverse direction needs two principal permeabilities; a
+general symmetric tensor needs six independent components. A through-thickness-only
+flux measurement has no information about the other components. The reference-frame
+flux transform and `K0 = J F^{-1} K F^{-T}` are specified in
+`M10_TRANSPORT_DISCRIMINATION.md`. No tensor transport implementation is added.
+
+An evolving fabric tensor is admissible only if its frame, objectivity, symmetry and
+free-energy/dissipation coupling are stated. A possible logarithmic irreversible
+deformation is `Fc = exp[-(kappa I/3 + A)]` with symmetric traceless `A`; it requires
+directional data and a constrained evolution law. Until those data exist, the
+verified isotropic scalar closure remains the minimal implementation.

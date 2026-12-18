@@ -1,0 +1,25 @@
+dt=5.0s, dp_max=1e+06 Pa, T=7200s, common rest=3600s, probe=1e5 Pa/60s
+baseline    proto   kappa_T   lam_res  phi_res  k_res/k0 k_probe/k0
+elastic     A       0.00000   1.00000   0.6000    1.0000     0.9718
+elastic     B       0.00000   1.00000   0.6000    1.0000     0.9718
+elastic     C       0.00000   1.00000   0.6000    1.0000     0.9718
+elastic     D1      0.00000   1.00000   0.6000    1.0000     0.9718
+elastic     D2      0.00000   1.00000   0.6000    1.0000     0.9718
+elastic     D3      0.00000   1.00000   0.6000    1.0000     0.9718
+reversible  A       0.00000   1.00000   0.6000    1.0000     0.9808
+reversible  B       0.00000   1.00000   0.6000    1.0000     0.9808
+reversible  C       0.00000   1.00000   0.6000    1.0000     0.9808
+reversible  D1      0.00000   1.00000   0.6000    1.0000     0.9808
+reversible  D2      0.00000   1.00000   0.6000    1.0000     0.9808
+reversible  D3      0.00000   1.00000   0.6000    1.0000     0.9808
+full        A       0.15524   0.87298   0.5418    0.5611     0.5504
+full        B       0.09489   0.92067   0.5655    0.7098     0.6963
+full        C       0.08625   0.92768   0.5688    0.7332     0.7193
+full        D1      0.02221   0.98095   0.5922    0.9254     0.9075
+full        D2      0.10172   0.91516   0.5629    0.6916     0.6785
+full        D3      0.15519   0.87302   0.5418    0.5612     0.5506
+
+History-dependence spread H = (max k_probe - min k_probe)/k0 across protocols:
+  elastic    : H = 0.000000
+  reversible : H = 0.000000
+  full       : H = 0.357044

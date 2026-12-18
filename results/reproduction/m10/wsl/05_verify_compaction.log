@@ -1,0 +1,13 @@
+PASS  C1 eta_k->inf == reversible model                max|dev diff|=4.34e-18, kappa=3.43e-23
+PASS  C2 reference state                               P33=0.0e+00, rates=(0.0e+00,-0.0e+00)
+PASS  C3 objectivity (psi,P,M,A,D) with kappa          max rel: psi=2.5e-15, P=3.9e-15, M=4.5e-15, A=7.8e-15, D=1.1e-14
+PASS  C4 P=dPsi/dF and A=-dPsi/dk (cs)                 stress rel=1.11e-15, force rel=6.32e-15
+PASS  C5 kappa monotone+bounded (3000 steps)           min dk=0.00e+00, max k=0.32997 <= 0.55962
+PASS  C6 kappa frozen at zero stress                   k=0.03594, max|dk| during rest=0.00e+00
+PASS  C7 Dv,Dk>=0 cycling + identity                   min Dv=0.00e+00, min Dk=-0.00e+00, ident=3.5e-14, Ek=3.440e+04 J/m^3
+PASS  C8 stress-free compacted state P=0               |P|=0.00e+00, A+H_c*k=0.00e+00
+PASS  C9 implicit-Euler order ~1 (kappa)               orders: 1.10, 1.22
+PASS  C10 algorithmic tangent vs FD (check)            max rel err=2.72e-11
+PASS  C11 confined relaxed target                      |ev-(2/3)ln lam|=2.80e-10, |P33|=3.94e-10 Pa
+
+11/11 tests passed

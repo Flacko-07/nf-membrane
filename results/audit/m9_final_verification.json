@@ -88,7 +88,7 @@
       "id": "N2",
       "check": "dt=0 = frozen-internal elastic predictor",
       "status": "PASS",
-      "detail": "ev 0.020000 k 0.030000 rn 3.33e-17"
+      "detail": "ev 0.020000 k 0.030000 rn 1.16e-16"
     },
     {
       "id": "N3",
@@ -106,7 +106,7 @@
       "id": "N5",
       "check": "returns iters + scaled residual",
       "status": "PASS",
-      "detail": "iters 6 rn 1.388e-17"
+      "detail": "iters 6 rn 3.725e-16"
     },
     {
       "id": "N6",
@@ -118,7 +118,7 @@
       "id": "N7",
       "check": "strain_tangent vs independent FD (P33 via _state)",
       "status": "PASS",
-      "detail": "rel 4.365e-11"
+      "detail": "rel 9.554e-12"
     },
     {
       "id": "C1",

@@ -1,0 +1,7 @@
+Fixed-geometry stress mapping only; 1 MPa feed, synthetic stack, no deformation solved
+alpha=0.00: mean target=-1.0000 MPa; range=-1.0000..-1.0000 MPa
+alpha=0.25: mean target=-0.8750 MPa; range=-0.9844..-0.7656 MPa
+alpha=0.50: mean target=-0.7500 MPa; range=-0.9688..-0.5312 MPa
+alpha=0.75: mean target=-0.6250 MPa; range=-0.9531..-0.2969 MPa
+alpha=1.00: mean target=-0.5000 MPa; range=-0.9375..-0.0625 MPa
+PASS: alpha=0 and alpha=1 limits; no fitting performed

@@ -1,0 +1,48 @@
+==============================================================================
+ M9 AUTHORITATIVE VERIFICATION
+==============================================================================
+
+[1] Kinematics
+  PASS     K1     det(F_v)=1 (isochoric)  | max dev 1.110e-16
+  PASS     K2     F_v anisotropic diag(e^-ev/2,e^-ev/2,e^ev)  | lat 0.980199 ax 1.040811
+
+[2] Energy and stress
+  PASS     E1     Psi = Psi0(sF;eq)+Psi0(sF Fv^-1;neq)+H_c k^2/2  | rel 0.000e+00
+  PASS     E2     P = s[P_eq + P_neq Fv^-T] = dPsi/dF  | rel 6.949e-16
+  PASS     E3     confined P33 axial pull-back e^-ev  | abs 0.000e+00
+  PASS     E4     confined P11 lateral pull-back e^{+ev/2}  | abs 0.000e+00
+  PASS     E5     M_eq=Fbar^T P_eq ; M_neq=Fe^T P_neq  | abs 0.000e+00
+  PASS     E6     A_kappa = -dPsi/dkappa  | rel 1.131e-15 [complex-step]
+
+[3] Maxwell evolution and dissipation
+  PASS     M1     ev_dot = (M33-M11)/(3 eta_D)  | got -8.466263e-04 pred -8.466263e-04
+  PASS     M2     D_v = (M33-M11)^2/(3 eta_D) >= 0  | 2.150328e+02 = 2.150328e+02
+  PASS     M3     ev_dot vanishes when mu_neq=0
+  PASS     M4     hydrostatic M_neq does not drive flow  | |dev| 2.328e-10
+  PASS     M5     ACTIVE D_k = eta_k kdot^2/(1-k/kmax) > 0  | lam=0.99 D=2.8612e+01 id=2.8612e+01
+
+[4] Numerical contract (amended dt semantics)
+  PASS     N1     rejects dt < 0  | RuntimeError
+  PASS     N2     dt=0 = frozen-internal elastic predictor  | ev 0.020000 k 0.030000 rn 1.16e-16
+  PASS     N3     kappa monotone under increasing load  | k=0.0073,0.0261,0.0524,0.0829,0.1174,0.1553
+  PASS     N4     kappa_n <= kappa <= kmax  | max 0.155320 <= 0.5
+  PASS     N5     returns iters + scaled residual  | iters 6 rn 3.725e-16
+  PASS     N6     zero-stress freezing  | 0.155320 -> 0.155320
+  PASS     N7     strain_tangent vs independent FD (P33 via _state)  | rel 9.554e-12
+
+[5] Conjugacy — sigma_pl transfer stop
+  PASS     C1     p_M != P_applied  | ratio 0.075013
+  PASS     C2     small-strain ratio = (Lam+2mu/3)/(Lam+2mu)  | live 0.809516 theory 0.809524
+  PASS     C3     p_M/P_app state-dependent on admissible path  | 0.37015..0.74967
+  PASS     C4     p_M > 0 throughout compressive path
+
+[6] Existing Milestone 3/4 suites
+  PASS     S.verify_viscoelastic tests/verify_viscoelastic.py  | exit 0
+  PASS     S.verify_compaction tests/verify_compaction.py  | exit 0
+
+==============================================================================
+ PASS=26  FAIL=0  NOT RUN=0
+ critical rows not PASS: none
+Wrote results/audit/m9_final_verification.json
+
+ ALL CRITICAL ROWS VERIFIED. Engine unchanged; no source modified.

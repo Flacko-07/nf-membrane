@@ -1,0 +1,9 @@
+PASS  L1 elastic reproduction Lp/Lp0=0.915797    Lp/Lp0=0.915797, h/H=[0.999671, 0.949568]
+PASS  L2 effective-stress profile                sig[0]=-2.865e+04, sig[-1]=-9.645e+05 Pa, monotone=True
+PASS  L3 closure & force residual                closure=2.33e-10, force_res=1.17e-05 Pa
+PASS  L4 history-consistency (no over-integration) max|dev diff|=2.10e-14, |dk diff|=5.74e-15
+PASS  L5 kappa monotone+bounded, k>0, phi in (0,1) min dk=0.00e+00, max k=0.0312, min k=9.50e-19
+PASS  L6 cell refinement N=8 vs 16               Lp/Lp0: N8=0.915797, N16=0.915799
+PASS  L7 failed iteration raises; accepted state is unchanged raised=True, state_unchanged=True
+
+7/7 tests passed

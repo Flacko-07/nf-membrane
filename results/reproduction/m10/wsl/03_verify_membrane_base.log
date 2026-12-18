@@ -1,0 +1,7 @@
+PASS  t_bounds
+PASS  t_no_reversal
+PASS  t_kappa_order
+PASS  t_porosity_k
+PASS  t_resistance
+PASS  t_protocols
+6/6 tests passed

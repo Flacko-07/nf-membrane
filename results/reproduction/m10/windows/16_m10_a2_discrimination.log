@@ -1,0 +1,8 @@
+A2-only LOO; direct observed permeance target; calculated thickness excluded
+30 bar: observed=1.2600, T0=0.8098, T2=1.2762 LMH/bar
+70 bar: observed=0.9900, T0=0.7580, T2=1.0266 LMH/bar
+110 bar: observed=0.8700, T0=0.8154, T2=0.8584 LMH/bar
+150 bar: observed=0.7200, T0=0.9770, T2=0.6967 LMH/bar
+LOO RMSE: T0=0.285290; T2=0.023866 LMH/bar
+Covariance sensitivity: rho(epsilon,r)=-0.9,0,+0.9; cross-pressure covariance=0 scenario.
+Wrote results\m10/*.csv

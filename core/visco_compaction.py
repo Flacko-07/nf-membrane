@@ -76,15 +76,25 @@ def dissipation_3d(F, Fv, k, p):
 def _state(lam, ev, k, p):
     """(P33, M33_neq, M11_neq, A_k). Complex-safe."""
     s = np.exp(k/3.0)
-    Fbar = np.diag(np.array([s, s, lam*s]))
-    Fe = np.diag(np.array([s*np.exp(0.5*ev), s*np.exp(0.5*ev), lam*s*np.exp(-ev)]))
-    Pe = pk1(Fbar, p.mu_eq, p.lam_eq)
-    Pn = pk1(Fe, p.mu_neq, p.lam_neq)
-    P33 = s*(Pe[2, 2] + Pn[2, 2]*np.exp(-ev))
-    Meq = Fbar.T @ Pe
-    Mneq = Fe.T @ Pn
-    A = -(Meq[0,0]+Meq[1,1]+Meq[2,2] + Mneq[0,0]+Mneq[1,1]+Mneq[2,2])/3.0 - p.H_c*k
-    return P33, Mneq[2, 2], Mneq[0, 0], A
+    fbar_t = lam*s
+    fv_t = lam*s*np.exp(-ev)
+    fv_l = s*np.exp(0.5*ev)
+    # For diagonal F, the checked neo-Hookean law P=mu*F+b*F^{-T} reduces
+    # componentwise to scalars. Both elastic branches have J=lam*exp(k),
+    # since the viscous split is isochoric. This is algebraically the same
+    # calculation as constructing 3x3 diagonal arrays and calling np.linalg.
+    J = lam*s**3
+    b_eq = -p.mu_eq + 0.5*p.lam_eq*(J*J - 1.0)
+    b_neq = -p.mu_neq + 0.5*p.lam_neq*(J*J - 1.0)
+    pe_t = p.mu_eq*fbar_t + b_eq/fbar_t
+    pn_t = p.mu_neq*fv_t + b_neq/fv_t
+    m_eq_trace = p.mu_eq*(2.0*s*s + fbar_t*fbar_t) + 3.0*b_eq
+    m_neq_33 = p.mu_neq*fv_t*fv_t + b_neq
+    m_neq_11 = p.mu_neq*fv_l*fv_l + b_neq
+    m_neq_trace = p.mu_neq*(2.0*fv_l*fv_l + fv_t*fv_t) + 3.0*b_neq
+    P33 = s*(pe_t + pn_t*np.exp(-ev))
+    A = -(m_eq_trace + m_neq_trace)/3.0 - p.H_c*k
+    return P33, m_neq_33, m_neq_11, A
 
 def pk1_33(lam, ev, k, p):
     return _state(lam, ev, k, p)[0]
@@ -100,8 +110,8 @@ def _newton(x0, resid, kidx, klo, khi, tol, lamidx=None, maxit=80):
     intermediate Newton iterates need not (coupled linearisation overshoot)."""
     x = np.array(x0, dtype=float)
     n = len(x)
+    R = resid(x)
     for it in range(maxit):
-        R = resid(x)
         rn = float(np.max(np.abs(R)))
         if rn < tol:
             if not (klo - 1e-10 <= x[kidx] <= khi + 1e-10):
@@ -120,14 +130,17 @@ def _newton(x0, resid, kidx, klo, khi, tol, lamidx=None, maxit=80):
             xn = x - step*dx
             ok = True if lamidx is None else xn[lamidx] > 0.05
             if ok:
-                rn_new = float(np.max(np.abs(resid(xn))))
+                R_new = resid(xn)
+                rn_new = float(np.max(np.abs(R_new)))
                 if rn_new < tol or rn_new <= (1.0 - 1e-4*step)*rn:
                     accepted = True
                     break
             step *= 0.5
         if not accepted:
             raise RuntimeError(f"_newton: line search failed at |R|={rn:.3e}")
-        x = xn
+        # The accepted line-search residual is precisely the next iterate's
+        # residual. Reuse it instead of evaluating the same point again.
+        x, R = xn, R_new
     raise RuntimeError(f"_newton: no convergence, |R|={rn:.3e}")
 
 def update_strain(lam, ev_n, k_n, dt, p, tol=1e-13):

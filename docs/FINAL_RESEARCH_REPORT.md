@@ -108,3 +108,49 @@ The next milestone is a source-complete A2 dataset package and a blinded A2 pred
 using independently measured morphology, followed by A1-specific support measurements.
 Detailed derivations and audit history remain in the linked documents; source-to-equation
 mapping is in `docs/SOURCE_TRACEABILITY.md`.
+
+## M10 update: model discrimination and identifiability
+
+M10 preserves the current M2 engine as a verified reference and does not add
+unidentified anisotropic or poroelastic parameters. The 8-value `FullParams` model
+cannot be identified from at most four loaded A1 thickness changes; local stress,
+loading/recovery timing and loaded strain are also unmeasured. A1's four permeance
+means observe total composite resistance, not support, selective-layer and interface
+parts separately. A2's calculated effective thickness and intrinsic permeance are not
+counted as additional observations.
+
+The stress-partition sensitivity confirms that choosing `alpha=1` materially changes
+the target stress field: in a fixed-geometry 1 MPa synthetic Darcy field, mean target
+stress spans −1.0 MPa at alpha 0 to −0.5 MPa at alpha 1. This is a sensitivity of the
+input mapping, not a deformation prediction or alpha estimate.
+
+A2 four-fold leave-one-pressure-out prediction gives RMSE 0.02387 LMH/bar for the
+Ramon-Hoek geometry versus 0.28529 for the constant-permeance null. Varying the
+unreported within-pressure porosity-radius correlation changes the median T2 RMSE
+from 0.126 to 0.0867 LMH/bar in 50,000 SD-scale Monte Carlo draws; the wide ranges and
+four-pressure sample mean this remains within-series prediction, not independent
+experimental validation.
+
+The synthetic recovery-time study uses separate, explicitly synthetic reduced
+equations. Four pressure points at one recovery time have Jacobian rank 4/7 for the
+plateau-plus-relaxation model; four pressures across five recovery times give 7/7 at
+the selected synthetic parameters. In the noisy synthetic example, the known-structure
+M2 model recovers the held-out recovery windows much better than reversible M1. This
+supports measuring time-resolved recovery; it does not identify actual NF membrane
+parameters.
+
+Profiling found that the confined diagonal material-point update and repeated accepted
+Newton residual evaluations dominated the layered-history runtime. The M10 optimization
+uses scalar algebra exactly equivalent to the existing diagonal matrix law and reuses
+the accepted residual. An independent old-matrix/Newton reference agrees over 80 full
+layered steps to `2.2e-13` relative in state and `2.0e-13` in flux, with identical outer
+iteration counts; the controlled prefix ran 4.06 times faster under WSL and 5.13
+times faster under supported Windows Python 3.14.5 / NumPy 2.4.4. Newton tolerances,
+material equations and benchmark resolution are unchanged. The complete 18-command
+M10 reproduction suite passed in the supported environment; `layered_history.py` took
+156.624 seconds. The native WSL run also passed, but its NumPy 1.26.4 is below the
+declared NumPy 2 requirement and is recorded as a compatibility run.
+
+Full M10 model, transport, identifiability and experimental-design reports are linked
+from the README. Reproduction logs distinguish the native WSL compatibility run from
+the declared Python 3.14 / NumPy 2 environment in `results/reproduction/m10/`.

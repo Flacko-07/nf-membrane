@@ -1,0 +1,150 @@
+{
+  "label": "windows",
+  "baseline_commit": "4aa9186f926b06195a2a205679b4d1e75a371a29",
+  "head_at_run": "4aa9186f926b06195a2a205679b4d1e75a371a29",
+  "branch": "codex/rebuild-nf-membrane",
+  "status_at_run": "Unavailable: initial Windows Git metadata query was blocked by UNC safe.directory; baseline clean state is recorded in docs/M10_CHANGE_LEDGER.md",
+  "python": "3.14.5 (tags/v3.14.5:5607950, May 10 2026, 10:43:50) [MSC v.1944 64 bit (AMD64)]",
+  "numpy": "2.4.4",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "cpu_count_logical": 16,
+  "memory": {
+    "MemTotal": "12250784 kB",
+    "MemAvailable": "10066020 kB",
+    "SwapTotal": "12582912 kB",
+    "SwapFree": "12582912 kB"
+  },
+  "declared_requirements": [
+    "numpy>=2.0,<3"
+  ],
+  "commands": [
+    {
+      "command": "benchmarks/verify_data_contract.py",
+      "exit_code": 0,
+      "status": "PASS",
+      "runtime_seconds": 0.458913,
+      "log": "01_verify_data_contract.log"
+    },
+    {
+      "command": "tests/verify_core.py",
+      "exit_code": 0,
+      "status": "PASS",
+      "runtime_seconds": 1.656335,
+      "log": "02_verify_core.log"
+    },
+    {
+      "command": "tests/verify_membrane_base.py",
+      "exit_code": 0,
+      "status": "PASS",
+      "runtime_seconds": 1.700453,
+      "log": "03_verify_membrane_base.log"
+    },
+    {
+      "command": "tests/verify_viscoelastic.py",
+      "exit_code": 0,
+      "status": "PASS",
+      "runtime_seconds": 16.970917,
+      "log": "04_verify_viscoelastic.log"
+    },
+    {
+      "command": "tests/verify_compaction.py",
+      "exit_code": 0,
+      "status": "PASS",
+      "runtime_seconds": 6.082815,
+      "log": "05_verify_compaction.log"
+    },
+    {
+      "command": "tests/verify_layered.py",
+      "exit_code": 0,
+      "status": "PASS",
+      "runtime_seconds": 3.401054,
+      "log": "06_verify_layered.log"
+    },
+    {
+      "command": "tests/verify_m10_optimizations.py",
+      "exit_code": 0,
+      "status": "PASS",
+      "runtime_seconds": 1.505196,
+      "log": "07_verify_m10_optimizations.log"
+    },
+    {
+      "command": "benchmarks/elastic_two_layer.py",
+      "exit_code": 0,
+      "status": "PASS",
+      "runtime_seconds": 1.567296,
+      "log": "08_elastic_two_layer.log"
+    },
+    {
+      "command": "benchmarks/visco_relaxation.py",
+      "exit_code": 0,
+      "status": "PASS",
+      "runtime_seconds": 10.61003,
+      "log": "09_visco_relaxation.log"
+    },
+    {
+      "command": "benchmarks/history_dependence.py",
+      "exit_code": 0,
+      "status": "PASS",
+      "runtime_seconds": 12.583614,
+      "log": "10_history_dependence.log"
+    },
+    {
+      "command": "benchmarks/profile_layered_step.py --steps 80",
+      "exit_code": 0,
+      "status": "PASS",
+      "runtime_seconds": 5.494553,
+      "log": "11_profile_layered_step.log"
+    },
+    {
+      "command": "benchmarks/compare_layered_optimization.py",
+      "exit_code": 0,
+      "status": "PASS",
+      "runtime_seconds": 19.727712,
+      "log": "12_compare_layered_optimization.log"
+    },
+    {
+      "command": "benchmarks/layered_history.py",
+      "exit_code": 0,
+      "status": "PASS",
+      "runtime_seconds": 156.624109,
+      "log": "13_layered_history.log"
+    },
+    {
+      "command": "benchmarks/verify_m9_final.py",
+      "exit_code": 0,
+      "status": "PASS",
+      "runtime_seconds": 24.038255,
+      "log": "14_verify_m9_final.log"
+    },
+    {
+      "command": "benchmarks/check_m9_manifest.py",
+      "exit_code": 0,
+      "status": "PASS",
+      "runtime_seconds": 0.905032,
+      "log": "15_check_m9_manifest.log"
+    },
+    {
+      "command": "benchmarks/m10_a2_discrimination.py",
+      "exit_code": 0,
+      "status": "PASS",
+      "runtime_seconds": 1.417513,
+      "log": "16_m10_a2_discrimination.log"
+    },
+    {
+      "command": "benchmarks/m10_synthetic_identifiability.py",
+      "exit_code": 0,
+      "status": "PASS",
+      "runtime_seconds": 14.597096,
+      "log": "17_m10_synthetic_identifiability.log"
+    },
+    {
+      "command": "benchmarks/m10_poroelastic_sensitivity.py",
+      "exit_code": 0,
+      "status": "PASS",
+      "runtime_seconds": 1.251796,
+      "log": "18_m10_poroelastic_sensitivity.log"
+    }
+  ],
+  "overall": "PASS",
+  "git_metadata_note": "HEAD and branch independently verified after the run; runner fixed to pass safe.directory."
+}

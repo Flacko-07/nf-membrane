@@ -1,0 +1,25 @@
+N=4/layer, dt=10.0s, T=7200.0s, rest=3600.0s, probe=1e5 Pa/60s
+baseline    proto kappa_sup    h1/H1    h2/H2     Lp_probe
+elastic     A       0.00000  1.00000  1.00000     0.991474
+elastic     B       0.00000  1.00000  1.00000     0.991474
+elastic     C       0.00000  1.00000  1.00000     0.991474
+elastic     D1      0.00000  1.00000  1.00000     0.991474
+elastic     D2      0.00000  1.00000  1.00000     0.991474
+elastic     D3      0.00000  1.00000  1.00000     0.991474
+reversible  A       0.00000  1.00000  1.00000     0.994218
+reversible  B       0.00000  1.00000  1.00000     0.994218
+reversible  C       0.00000  1.00000  1.00000     0.994218
+reversible  D1      0.00000  1.00000  1.00000     0.994218
+reversible  D2      0.00000  1.00000  1.00000     0.994218
+reversible  D3      0.00000  1.00000  1.00000     0.994218
+full        A       0.14537  0.99881  0.90442     0.822606
+full        B       0.08893  0.99881  0.94026     0.884803
+full        C       0.08085  0.99884  0.94554     0.893786
+full        D1      0.02062  0.99932  0.98590     0.963684
+full        D2      0.09525  0.99881  0.93614     0.877921
+full        D3      0.14526  0.99881  0.90448     0.822721
+
+Membrane history-dependence spread H = (max Lp_probe - min Lp_probe)/Lp0:
+  elastic    : H = 0.000000
+  reversible : H = 0.000000
+  full       : H = 0.141078

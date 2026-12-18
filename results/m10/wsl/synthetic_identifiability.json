@@ -1,0 +1,333 @@
+{
+  "label": "synthetic only; not fitted to or mixed with Davenport data",
+  "model_definitions": {
+    "M1": "r(P,t)=A(P)*exp(-t/tau), reversible single relaxation",
+    "M2": "r(P,t)=A(P)*exp(-t/tau)+Cinf*(1-exp(-P/Pc)), irreversible plateau plus relaxation"
+  },
+  "synthetic_truth": {
+    "amplitudes_by_pressure": [
+      0.025,
+      0.045,
+      0.065,
+      0.08
+    ],
+    "tau_s": 1800.0,
+    "Cinf": 0.12,
+    "Pscale_bar": 70.0,
+    "independent_noise_sd": 0.003
+  },
+  "fit_on_0_300_1800_3600_s": {
+    "M1_RSS": 0.000280192390179723,
+    "M1_tau_s": 8026.820659944014,
+    "M1_amplitudes": [
+      0.0687278966406492,
+      0.12136561651171561,
+      0.15607679596240356,
+      0.17755216134721555
+    ],
+    "M2_RSS": 0.00011076218046653617,
+    "M2_tau_s": 2227.5429519995564,
+    "M2_Cinf": 0.10400000000000001,
+    "M2_Pscale_bar": 56.9365380004898,
+    "M2_amplitudes": [
+      0.025006226219783313,
+      0.048110742273659815,
+      0.06994215548974723,
+      0.08547428805100137
+    ]
+  },
+  "held_out_rest_times_s": [
+    7200.0,
+    28800.0,
+    86400.0
+  ],
+  "held_out_RMSE": {
+    "M1_reversible": 0.06743001246655422,
+    "M2_plateau_plus_relaxation": 0.005043260992209368
+  },
+  "local_design_rank_study": [
+    {
+      "pressure_levels": 2,
+      "rest_time_count": 1,
+      "observation_count": 2,
+      "parameter_count": 5,
+      "jacobian_rank": 2,
+      "nonzero_singular_values": [
+        34.56537118361924,
+        2.6765129776490824
+      ],
+      "condition_number_nonzero_subspace": 12.91432975377529,
+      "log_parameter_CRLB_sd_if_local_model_correct": [
+        0.13469252390661052,
+        0.14671302379130702,
+        0.024340371921306912,
+        0.16393225908201034,
+        0.27073271598649074
+      ],
+      "synthetic_noise_sd": 0.003
+    },
+    {
+      "pressure_levels": 2,
+      "rest_time_count": 1,
+      "observation_count": 2,
+      "parameter_count": 5,
+      "jacobian_rank": 2,
+      "nonzero_singular_values": [
+        10.369611355085777,
+        0.8029538932947224
+      ],
+      "condition_number_nonzero_subspace": 12.914329753775332,
+      "log_parameter_CRLB_sd_if_local_model_correct": [
+        0.4489750796886943,
+        0.4890434126376981,
+        0.0811345730710242,
+        0.5464408636067022,
+        0.9024423866216388
+      ],
+      "synthetic_noise_sd": 0.01
+    },
+    {
+      "pressure_levels": 2,
+      "rest_time_count": 1,
+      "observation_count": 2,
+      "parameter_count": 5,
+      "jacobian_rank": 2,
+      "nonzero_singular_values": [
+        3.456537118361925,
+        0.2676512977649078
+      ],
+      "condition_number_nonzero_subspace": 12.914329753775315,
+      "log_parameter_CRLB_sd_if_local_model_correct": [
+        1.3469252390660746,
+        1.4671302379130893,
+        0.24340371921307885,
+        1.6393225908201008,
+        2.7073271598649082
+      ],
+      "synthetic_noise_sd": 0.03
+    },
+    {
+      "pressure_levels": 2,
+      "rest_time_count": 5,
+      "observation_count": 10,
+      "parameter_count": 5,
+      "jacobian_rank": 5,
+      "nonzero_singular_values": [
+        77.83512618824676,
+        16.612936384582447,
+        9.758030152089832,
+        5.2185058463309755,
+        3.275873809269889
+      ],
+      "condition_number_nonzero_subspace": 23.760111261915267,
+      "log_parameter_CRLB_sd_if_local_model_correct": [
+        0.12976238130990195,
+        0.07209383264550433,
+        0.19131266709830355,
+        0.1580271756138121,
+        0.24614406991844068
+      ],
+      "synthetic_noise_sd": 0.003
+    },
+    {
+      "pressure_levels": 2,
+      "rest_time_count": 5,
+      "observation_count": 10,
+      "parameter_count": 5,
+      "jacobian_rank": 5,
+      "nonzero_singular_values": [
+        23.35053785647402,
+        4.983880915374739,
+        2.927409045626949,
+        1.5655517538992922,
+        0.9827621427809673
+      ],
+      "condition_number_nonzero_subspace": 23.760111261915245,
+      "log_parameter_CRLB_sd_if_local_model_correct": [
+        0.4325412710330029,
+        0.2403127754850137,
+        0.6377088903276786,
+        0.5267572520460344,
+        0.8204802330614596
+      ],
+      "synthetic_noise_sd": 0.01
+    },
+    {
+      "pressure_levels": 2,
+      "rest_time_count": 5,
+      "observation_count": 10,
+      "parameter_count": 5,
+      "jacobian_rank": 5,
+      "nonzero_singular_values": [
+        7.783512618824672,
+        1.661293638458245,
+        0.9758030152089827,
+        0.5218505846330975,
+        0.32758738092698886
+      ],
+      "condition_number_nonzero_subspace": 23.76011126191526,
+      "log_parameter_CRLB_sd_if_local_model_correct": [
+        1.2976238130990043,
+        0.7209383264550407,
+        1.9131266709830352,
+        1.580271756138101,
+        2.461440699184374
+      ],
+      "synthetic_noise_sd": 0.03
+    },
+    {
+      "pressure_levels": 4,
+      "rest_time_count": 1,
+      "observation_count": 4,
+      "parameter_count": 7,
+      "jacobian_rank": 4,
+      "nonzero_singular_values": [
+        61.27362252317545,
+        8.134504836151686,
+        2.984404421735187,
+        1.7362403724373194
+      ],
+      "condition_number_nonzero_subspace": 35.29097900030977,
+      "log_parameter_CRLB_sd_if_local_model_correct": [
+        0.2706954471590299,
+        0.4608085449913773,
+        0.2763896850379986,
+        0.25144753039848505,
+        0.08666342157346602,
+        0.07326901105222136,
+        0.14582303035536467
+      ],
+      "synthetic_noise_sd": 0.003
+    },
+    {
+      "pressure_levels": 4,
+      "rest_time_count": 1,
+      "observation_count": 4,
+      "parameter_count": 7,
+      "jacobian_rank": 4,
+      "nonzero_singular_values": [
+        18.382086756952642,
+        2.4403514508455073,
+        0.8953213265205553,
+        0.5208721117311939
+      ],
+      "condition_number_nonzero_subspace": 35.29097900030992,
+      "log_parameter_CRLB_sd_if_local_model_correct": [
+        0.9023181571967769,
+        1.5360284833045714,
+        0.9212989501266629,
+        0.8381584346616161,
+        0.28887807191157444,
+        0.24423003684074135,
+        0.4860767678512154
+      ],
+      "synthetic_noise_sd": 0.01
+    },
+    {
+      "pressure_levels": 4,
+      "rest_time_count": 1,
+      "observation_count": 4,
+      "parameter_count": 7,
+      "jacobian_rank": 4,
+      "nonzero_singular_values": [
+        6.127362252317547,
+        0.8134504836151691,
+        0.29844044217351856,
+        0.1736240372437318
+      ],
+      "condition_number_nonzero_subspace": 35.29097900030981,
+      "log_parameter_CRLB_sd_if_local_model_correct": [
+        2.706954471590379,
+        4.608085449913732,
+        2.763896850379992,
+        2.514475303984861,
+        0.8666342157347187,
+        0.7326901105222268,
+        1.458230303553652
+      ],
+      "synthetic_noise_sd": 0.03
+    },
+    {
+      "pressure_levels": 4,
+      "rest_time_count": 5,
+      "observation_count": 20,
+      "parameter_count": 7,
+      "jacobian_rank": 7,
+      "nonzero_singular_values": [
+        137.04413367470596,
+        34.99287504650431,
+        26.860626426976964,
+        17.770888486986536,
+        14.746562866983151,
+        11.615197085852769,
+        7.808751136204277
+      ],
+      "condition_number_nonzero_subspace": 17.550070591866906,
+      "log_parameter_CRLB_sd_if_local_model_correct": [
+        0.11004089883575675,
+        0.060571137367519096,
+        0.03985248984714946,
+        0.03762739318760186,
+        0.08546095205054027,
+        0.03667047083842987,
+        0.08001678870147011
+      ],
+      "synthetic_noise_sd": 0.003
+    },
+    {
+      "pressure_levels": 4,
+      "rest_time_count": 5,
+      "observation_count": 20,
+      "parameter_count": 7,
+      "jacobian_rank": 7,
+      "nonzero_singular_values": [
+        41.1132401024118,
+        10.497862513951292,
+        8.058187928093089,
+        5.33126654609596,
+        4.423968860094948,
+        3.48455912575583,
+        2.342625340861281
+      ],
+      "condition_number_nonzero_subspace": 17.550070591866927,
+      "log_parameter_CRLB_sd_if_local_model_correct": [
+        0.36680299611918815,
+        0.20190379122506358,
+        0.13284163282383155,
+        0.1254246439586728,
+        0.28486984016846767,
+        0.12223490279476604,
+        0.2667226290049002
+      ],
+      "synthetic_noise_sd": 0.01
+    },
+    {
+      "pressure_levels": 4,
+      "rest_time_count": 5,
+      "observation_count": 20,
+      "parameter_count": 7,
+      "jacobian_rank": 7,
+      "nonzero_singular_values": [
+        13.704413367470599,
+        3.4992875046504306,
+        2.6860626426976966,
+        1.7770888486986531,
+        1.4746562866983157,
+        1.161519708585277,
+        0.7808751136204277
+      ],
+      "condition_number_nonzero_subspace": 17.55007059186691,
+      "log_parameter_CRLB_sd_if_local_model_correct": [
+        1.1004089883575632,
+        0.6057113736751906,
+        0.3985248984714946,
+        0.3762739318760189,
+        0.8546095205054028,
+        0.36670470838429897,
+        0.8001678870147013
+      ],
+      "synthetic_noise_sd": 0.03
+    }
+  ],
+  "interpretation": "One residual observation per pressure cannot identify tau, plateau and saturation scale together; recovery-time sampling adds independent signatures. Synthetic reduced models do not identify parameters of core.visco_compaction."
+}

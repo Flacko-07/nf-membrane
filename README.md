@@ -18,6 +18,14 @@ experimental record keeps Davenport A1 (commercial SW30-XLE) separate from A2
   gates for tensorial mechanics, morphology, transport and chemistry/ML.
 - [GNN reference audit](docs/GNN_REFERENCE_AUDIT.md): pinned gas-separation reference
   findings and transfer limits for aqueous NF.
+- [M10 model discrimination](docs/M10_MODEL_DISCRIMINATION.md): mechanical hierarchy,
+  tensorial alternatives and evidence gates.
+- [M10 transport discrimination](docs/M10_TRANSPORT_DISCRIMINATION.md): A2 LOO results,
+  covariance sensitivity and scalar/tensorial Darcy limits.
+- [M10 identifiability report](docs/M10_IDENTIFIABILITY_REPORT.md): observation-rank
+  bounds and synthetic recovery-time study.
+- [M10 experimental design](docs/M10_EXPERIMENTAL_DESIGN.md): ranked measurements and
+  controls needed to separate the remaining models.
 - [Constitutive equation audit](docs/M9_EQUATION_AUDIT.md): derivation to implementation
   checks.
 - [Dataset pairing audit](docs/M9_10_DATASET_PAIRING_AUDIT.md): A1/A2 separation.
@@ -48,6 +56,13 @@ For A2 transport results, run `benchmarks/calibration/a2_tier2_integration.py`,
 `a2_tier2_assessment.py`, `a2_predictive_test.py` and `a2_null_comparison.py` from the
 repository root. The benchmark scripts document their inputs and write reproducible
 CSV records under `results/calibration/`.
+
+Run the complete M10 suite, including per-command runtimes and logs, on native WSL with
+`python3 benchmarks/m10_reproducibility.py --label wsl`, or on Windows with
+`py -3.14 benchmarks/m10_reproducibility.py --label windows`. It runs the five core suites, M10
+optimization/data checks, standard benchmarks, the full `layered_history.py` benchmark,
+and the M10 A2/synthetic/poroelastic analyses. The exact Python/NumPy environment and
+each command's exit code are saved under `results/reproduction/m10/`.
 
 Regenerate the unified, provenance-rich A1/A2 long-form data table with
 `py -3.14 benchmarks/build_davenport_canonical.py`. It combines the original digitized

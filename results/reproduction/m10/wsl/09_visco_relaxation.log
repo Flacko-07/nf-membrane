@@ -1,0 +1,8 @@
+tau_D = 200.0 s, dt = 1.0 s, M_inf = 1.9667e+07 Pa
+lam0=0.9999: P33(0+)=-2.1001e+03, P33(tau)=-2.0159e+03, P33(2tau)=-1.9849e+03, P33(5tau)=-1.9677e+03 Pa
+   max|ev|=6.6215e-05, ev_res=-2.10e-11, P33_res=4.205e-05 Pa, E_diss=1.3210e-02 J/m^3
+   small-strain analytic rel err at tau/2tau/5tau: 1.15e-04, 9.94e-05, 5.82e-05
+lam0=0.99: P33(0+)=-2.1106e+05, P33(tau)=-2.0269e+05, P33(2tau)=-1.9956e+05, P33(5tau)=-1.9780e+05 Pa
+   max|ev|=6.6528e-03, ev_res=-2.11e-09, P33_res=4.211e-03 Pa, E_diss=1.3294e+02 J/m^3
+lam0=0.95: P33(0+)=-1.0776e+06, P33(tau)=-1.0368e+06, P33(2tau)=-1.0206e+06, P33(5tau)=-1.0110e+06 Pa
+   max|ev|=3.3915e-02, ev_res=-1.06e-08, P33_res=2.118e-02 Pa, E_diss=3.4130e+03 J/m^3

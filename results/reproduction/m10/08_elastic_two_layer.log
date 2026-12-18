@@ -1,0 +1,11 @@
+staggered iterations: 39, relative flux change: 8.43e-15
+force residual max |P33 - sigma'|: 3.644e-07 Pa
+transport closure |dp - mu q Rh|: 0.000e+00 Pa
+Newton vs exact confined solution, max |dlambda|: 2.409e-14
+sigma' feed-side cell centre:  -2.865147e+04 Pa
+sigma' support-side cell centre: -9.645216e+05 Pa  (-> -dp at support face)
+selective: h/H = 0.999671, phi in [0.0994, 0.1000], k/k0 in [0.9822, 0.9988]
+support  : h/H = 0.949568, phi in [0.5715, 0.5856], k/k0 in [0.7530, 0.8665]
+q0 = 2.808989e-03 m/s, q = 2.572463e-03 m/s
+permeance Lp0 = 2.808989e-09, Lp = 2.572463e-09 m/(s.Pa);  Lp/Lp0 = 0.915797
+Lp0 = 1011.2 LMH/bar, Lp = 926.1 LMH/bar
