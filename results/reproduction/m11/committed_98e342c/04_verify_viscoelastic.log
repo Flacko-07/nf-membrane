@@ -1,0 +1,11 @@
+PASS  V1 elastic limits (mu_n=0; eta->inf)           |dP|=0.0e+00, rate0=0.0e+00, D0=0.0e+00, rate_frozen=1.8e-25
+PASS  V2 reference (P33=M=rate=D=0)                  all exactly 0
+PASS  V3 objectivity, M invariance+symmetry, D inv   max rel: psi=2.7e-15, P=7.7e-15, M=4.6e-15, D=2.8e-15, sym=3.1e-16
+PASS  V4 P = dPsi/dF at frozen F_v (cs)              max rel err=8.88e-16
+PASS  V5 discrete D>=0 + exact identity              min D=3.290e-03 W/m^3, identity rel=5.1e-14, total=9.746e+03 J/m^3
+PASS  V6 analytic relaxation (tau=eta/mu_n)          err dt=2/1/0.5: 1.27e-04/6.62e-05/3.59e-05; dt=0.1: 1.15e-05
+PASS  V7 full recovery after rest (15 tau)           ev_res=-1.49e-08, P33_res=2.972e-02 Pa, max|ev|=0.0565
+PASS  V8 algorithmic tangent vs FD (check only)      max rel err=9.26e-11
+PASS  V9 implicit-Euler order ~1                     observed orders: 1.02, 1.04, 1.10
+
+9/9 tests passed

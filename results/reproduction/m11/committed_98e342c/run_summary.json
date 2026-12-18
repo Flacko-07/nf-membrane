@@ -1,0 +1,110 @@
+{
+  "label": "committed",
+  "tested_commit": "98e342c157b3a9173f8d95b5a8575255bafdaab4",
+  "tested_tree": "5cd1213d8f4b3817fcc80ed3ab86e9e8d93b23bc",
+  "branch": "codex/rebuild-nf-membrane",
+  "working_tree_clean_before_tests": true,
+  "status_before_tests": "## codex/rebuild-nf-membrane...origin/codex/rebuild-nf-membrane [ahead 1]",
+  "python": "3.14.5 (tags/v3.14.5:5607950, May 10 2026, 10:43:50) [MSC v.1944 64 bit (AMD64)]",
+  "numpy": "2.4.4",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "cpu_count_logical": 16,
+  "declared_requirements": [
+    "numpy>=2.0,<3"
+  ],
+  "commands": [
+    {
+      "command": "benchmarks/verify_data_contract.py",
+      "exit_code": 0,
+      "status": "PASS",
+      "runtime_seconds": 0.198063,
+      "log": "01_verify_data_contract.log"
+    },
+    {
+      "command": "tests/verify_core.py",
+      "exit_code": 0,
+      "status": "PASS",
+      "runtime_seconds": 0.48002,
+      "log": "02_verify_core.log"
+    },
+    {
+      "command": "tests/verify_membrane_base.py",
+      "exit_code": 0,
+      "status": "PASS",
+      "runtime_seconds": 0.586984,
+      "log": "03_verify_membrane_base.log"
+    },
+    {
+      "command": "tests/verify_viscoelastic.py",
+      "exit_code": 0,
+      "status": "PASS",
+      "runtime_seconds": 5.161942,
+      "log": "04_verify_viscoelastic.log"
+    },
+    {
+      "command": "tests/verify_compaction.py",
+      "exit_code": 0,
+      "status": "PASS",
+      "runtime_seconds": 2.16299,
+      "log": "05_verify_compaction.log"
+    },
+    {
+      "command": "tests/verify_layered.py",
+      "exit_code": 0,
+      "status": "PASS",
+      "runtime_seconds": 1.168357,
+      "log": "06_verify_layered.log"
+    },
+    {
+      "command": "tests/verify_m10_optimizations.py",
+      "exit_code": 0,
+      "status": "PASS",
+      "runtime_seconds": 0.431595,
+      "log": "07_verify_m10_optimizations.log"
+    },
+    {
+      "command": "tests/verify_m10_fisher_identifiability.py",
+      "exit_code": 0,
+      "status": "PASS",
+      "runtime_seconds": 0.385779,
+      "log": "08_verify_m10_fisher_identifiability.log"
+    },
+    {
+      "command": "tests/verify_m11_forward_observation_model.py",
+      "exit_code": 0,
+      "status": "PASS",
+      "runtime_seconds": 1.820302,
+      "log": "09_verify_m11_forward_observation_model.log"
+    },
+    {
+      "command": "benchmarks/m9_constitutive_audit.py",
+      "exit_code": 0,
+      "status": "PASS",
+      "runtime_seconds": 7.723711,
+      "log": "10_m9_constitutive_audit.log"
+    },
+    {
+      "command": "benchmarks/verify_m9_final.py",
+      "exit_code": 0,
+      "status": "PASS",
+      "runtime_seconds": 7.780684,
+      "log": "11_verify_m9_final.log"
+    },
+    {
+      "command": "benchmarks/check_m9_manifest.py",
+      "exit_code": 0,
+      "status": "PASS",
+      "runtime_seconds": 0.325558,
+      "log": "12_check_m9_manifest.log"
+    },
+    {
+      "command": "benchmarks/m10_synthetic_identifiability.py",
+      "exit_code": 0,
+      "status": "PASS",
+      "runtime_seconds": 5.08377,
+      "log": "13_m10_synthetic_identifiability.log"
+    }
+  ],
+  "overall": "PASS",
+  "status_after_tests": "## codex/rebuild-nf-membrane...origin/codex/rebuild-nf-membrane [ahead 1]\n?? results/reproduction/m11/committed_98e342c/"
+}
