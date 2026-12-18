@@ -1,0 +1,59 @@
+==============================================================================
+ M9 CONSTITUTIVE AUDIT � targeted probes on live source
+==============================================================================
+
+[0] Provenance
+  PASS     0.hypere core/hyperelastic.py  | 2f0837f9cbec0463
+  PASS     0.viscoe core/viscoelastic.py  | 66f6e19bc32a2333
+  PASS     0.visco_ core/visco_compaction.py  | b72a630857335954
+  PASS     0.verify tests/verify_viscoelastic.py  | 161e3c20dbed4c25
+  PASS     0.verify tests/verify_compaction.py  | aab21c54e0f2ada4
+
+[1] Kinematics
+  PASS     0.2   det(F_v)==1  | max|det-1|=2.220e-16
+  PASS     0.1   F_v anisotropic diag(e^-ev/2,e^-ev/2,e^ev)  | lat=0.980199 ax=1.040811
+
+[2] Energy decomposition and stress (A3�A5, A9)
+  PASS     A3/A4 Psi = Psi0(sF;eq) + Psi0(sF Fv^-1;neq) + H_c k^2/2  | rel=0.000e+00
+  PASS     A5    P = s[P_eq + P_neq Fv^-T] = dPsi/dF  | rel=6.949e-16
+  PASS     A9    A_kappa = -dPsi/dkappa  | A=-3.858503e+04 -dPsi/dk=-3.858503e+04 rel=1.13e-15 [complex-step]
+  PASS     A6i   mandel_pair return structure  | len=2 shapes=[(3, 3), (3, 3)]
+  PASS     A6    M_eq=Fbar^T P_eq ; M_neq=Fe^T P_neq  | abs err=0.000e+00
+
+[3] Confined reduction (A7/A8)
+  PASS     A7i   _state return structure  | len=4 types=['float64', 'float64', 'float64', 'float64']
+  PASS     A7    P33 = s[(P_eq)33 + e^-ev (P_neq)33]  | pred=-4.187947e+05; scalars=['-4.1879e+05', '-1.7628e+05', '7.7713e+04', '-3.8585e+04']
+  NOT RUN  A8    lateral Maxwell factor e^{+ev/2}  | pred lateral P11=1.476171e+05 � confirm against _state lateral output
+
+[4] Maxwell evolution (B2, B4, B5)
+  PASS     B2i   rates return structure  | len=2 vals=[-0.0008466263426115178, -0.0]
+  PASS     B2    ev_dot = (M33-M11)/(3 eta_D)  | got=-8.466263e-04 pred=-8.466263e-04 rel=6.40e-16
+  PASS     B3    D_v = (M33-M11)^2/(3 eta_D) >= 0  | D=2.150328e+02 identity=2.150328e+02
+  PASS     B4    ev_dot stress-driven (vanishes when mu_neq=0)  | ev_dot(mu_neq=0)=0.000e+00
+  PASS     B5    hydrostatic M_neq does not drive isochoric flow  | |dev M_neq|max=2.328e-10
+
+[5] Compaction thermodynamics (C3)
+  PASS     C3    D_kappa = A_kappa * kappa_dot >= 0  | A=-3.8585e+04 kdot=-0.0000e+00 D=0.0000e+00
+
+[6] CONJUGACY GAP � the decisive identifiability check (C6)
+  PASS     C6a   p_M != P_applied (live engine)  | p_M=3.141497e+04 P_app=4.187947e+05 ratio=0.075013
+  PASS     C6b   small-strain ratio == (Lam+2mu/3)/(Lam+2mu)  | live=0.809516 theory=0.809524
+
+[7] Numerical contract (B8, B9, C2, C4, C5)
+  FAIL     B9a   rejects dt <= 0  | no exception
+  PASS     C2    kappa monotone under increasing load  | k=0.0073,0.0261,0.0524,0.0829,0.1174,0.1553
+  PASS     C5    kappa_n <= kappa <= kmax  | max k=0.155320 kmax=0.5
+  PASS     B8    returns iters and scaled residual  | iters=6 rn=3.725e-16
+  PASS     C4    zero-stress freezing  | 0.155320 -> 0.155320
+  PASS     B7i   strain_tangent / update_strain return shapes  | tangent type=float64, update_strain len=4
+
+[8] Existing suites (actual execution)
+  PASS     S.verify_viscoelastic tests/verify_viscoelastic.py  | exit=0
+  PASS     S.verify_compaction tests/verify_compaction.py  | exit=0
+
+==============================================================================
+ PASS=29  FAIL=1  NOT RUN=1
+ CRITICAL: 0.2=PASS, 0.1=PASS, A5=PASS, A9=PASS, B2=PASS, C6a=PASS, C2=PASS, C5=PASS
+
+ IMPLEMENTATION BLOCKED.
+Wrote results\audit\m9_constitutive_audit.json

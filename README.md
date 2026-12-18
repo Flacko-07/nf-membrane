@@ -26,6 +26,14 @@ experimental record keeps Davenport A1 (commercial SW30-XLE) separate from A2
   bounds and synthetic recovery-time study.
 - [M10 experimental design](docs/M10_EXPERIMENTAL_DESIGN.md): ranked measurements and
   controls needed to separate the remaining models.
+- [M11 forward observation model](docs/M11_FORWARD_OBSERVATION_MODEL.md): loaded,
+  pressure-hold, residual and recovery operators on the actual layered solver.
+- [M11 model-based experimental design](docs/M11_MODEL_BASED_EXPERIMENTAL_DESIGN.md):
+  controlled M0/M1/M2 scenarios and the minimum decisive synthetic protocol.
+- [M11 identifiability and sensitivity](docs/M11_IDENTIFIABILITY_AND_SENSITIVITY.md):
+  forward-model Fisher rank, nullspaces and measurement-noise sensitivity.
+- [M11 change ledger](docs/M11_CHANGE_LEDGER.md): baseline, verification and source
+  changes.
 - [Constitutive equation audit](docs/M9_EQUATION_AUDIT.md): derivation to implementation
   checks.
 - [Dataset pairing audit](docs/M9_10_DATASET_PAIRING_AUDIT.md): A1/A2 separation.
@@ -71,6 +79,18 @@ uncertainty type, units and per-row source information.
 
 Check its A1/A2 identity and provenance invariants with
 `py -3.14 benchmarks/verify_data_contract.py`.
+
+## M11 forward-model design
+
+Run the actual-solver trajectory checks with py -3.14
+tests/verify_m11_forward_observation_model.py, generate trajectories with py -3.14
+benchmarks/m11_forward_observation_model.py, and run the full finite-difference design
+and noise analysis with py -3.14 benchmarks/m11_design_analysis.py. The latter is
+CPU-intensive and also runs in the scheduled/manual GitHub Actions workflow; ordinary
+pull requests run the supported core, M9, data-contract, M10 and M11 forward-operator
+checks. Run all supported local verification commands with
+py -3.14 benchmarks/m11_reproducibility.py; it records the exact HEAD, environment,
+per-command logs and runtimes under results/reproduction/m11/.
 
 ## Evidence boundary
 

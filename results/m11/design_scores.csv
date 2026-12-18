@@ -1,0 +1,5 @@
+design,coupon_count,experiment_count,max_pressure_bar,total_hold_s,min_noise_scaled_pairwise_separation,all_pairs_at_least_3_sigma_in_selected_scenarios
+pressure_only_4_levels,4,4,150.0,2400.0,"{""M0-M1"": 1.4667575798885664, ""M0-M2"": 0.5319310787890326, ""M1-M2"": 0.29936171820988333}",False
+single_pressure_residual,1,1,150.0,600.0,"{""M0-M1"": 0.021656853695434998, ""M0-M2"": 8.332288356889926, ""M1-M2"": 7.214805928169671}",False
+single_pressure_full_state,1,1,150.0,3600.0,"{""M0-M1"": 11.233978083349516, ""M0-M2"": 59.42862350685351, ""M1-M2"": 58.9037753530313}",True
+two_pressure_full_state,2,2,150.0,5400.0,"{""M0-M1"": 12.570479591073466, ""M0-M2"": 62.82413028653954, ""M1-M2"": 62.09436832434904}",True

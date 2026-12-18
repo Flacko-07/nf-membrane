@@ -1,0 +1,41 @@
+name: Verify NF membrane
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  scientific-verification:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.14"
+          cache: pip
+          cache-dependency-path: requirements.txt
+      - name: Install supported dependencies
+        run: python -m pip install -r requirements.txt
+      - name: Verify canonical A1/A2 data contract
+        run: python benchmarks/verify_data_contract.py
+      - name: Run core and layered model checks
+        run: |
+          python tests/verify_core.py
+          python tests/verify_membrane_base.py
+          python tests/verify_viscoelastic.py
+          python tests/verify_compaction.py
+          python tests/verify_layered.py
+      - name: Verify M9 audit and manifest
+        run: |
+          python benchmarks/m9_constitutive_audit.py
+          python benchmarks/verify_m9_final.py
+          python benchmarks/check_m9_manifest.py
+      - name: Verify M10 solver equivalence and Fisher rank handling
+        run: |
+          python tests/verify_m10_optimizations.py
+          python tests/verify_m10_fisher_identifiability.py
+          python tests/verify_m11_forward_observation_model.py\n

@@ -13,7 +13,7 @@ operators.
 
 | Dataset / response | Independent observations for this question | Parameters / hidden inputs | What follows |
 |---|---:|---:|---|
-| A1 residual support thickness | Five means including the zero-pressure reference; four loaded pressure levels. The four changes from reference are at most four independent pressure-response contrasts. | Current M2 has 8 `FullParams` constants, plus unreported local skeleton stress mapping, recovery time and layer state. | The mechanical sensitivity matrix has rank at most 4 for the four loaded changes (or 5 if the reference is treated as independent); it cannot identify all 8 constants. No exact pressure/time observation operator is available to compute a defensible parameter Jacobian. |
+| A1 residual support thickness | Five post-unloading residual means including the zero-pressure reference; four higher-pressure residual measurements. Their differences from reference supply at most four independent pressure-response contrasts. | Current M2 has 8 `FullParams` constants, plus unreported local skeleton stress mapping, recovery time and layer state. | The mechanical sensitivity matrix has rank at most 4 for the four residual contrasts (or 5 if the reference is treated as independent); it cannot identify all 8 constants. No exact pressure/time observation operator was available for the earlier report. |
 | A1 loaded composite water permeance | Four pressure means. | Selective-layer, support and interface resistances; loaded support strain/morphology are missing. | Only total composite permeance at each pressure is observed. Series contributions and a coupled deformation mechanism are not separately identifiable. |
 | A1 joint mechanics + permeance | Two response types, but thickness is residual and permeance is loaded. | A cross-state evolution operator plus response-specific resistances. | Pairing them as same-state observations would be invalid. Joint parameter rank cannot be claimed from these data. |
 | A2 surface morphology | Four compacted levels of surface-porosity and modal-radius summaries, with SDs. | Geometry and covariance; no measured stress/deformation pairing. | Constrains morphology summaries, not bulk strain, a tensorial fabric, or the M2 mechanical constants. |
@@ -64,10 +64,18 @@ at known synthetic values; rank uses singular values above `1e-8` of the largest
 | 2 pressures × five recovery times | 10 | 5 | 5/5 |
 | 4 pressures × five recovery times | 20 | 7 | 7/7 |
 
-At the 4-pressure/5-time design, the synthetic condition number is 17.6. With noise SD
-0.003 in normalized compaction, the local log-parameter CRLB SDs are approximately
-0.04–0.11. Increasing noise to 0.03 raises them to approximately 0.38–1.10 log units,
-even though algebraic rank remains 7/7. Rank alone is not practical identifiability.
+The rank-deficient one-time designs have nullspace directions mixing each pressure
+amplitude with the common relaxation and plateau parameters. Their individual local
+parameter uncertainties are unbounded; no finite parameter-wise CRLB is reported from
+a pseudoinverse. The explicit singular vectors and nullspace loadings are saved in
+results/m10/synthetic_identifiability.json.
+
+At the full-rank 4-pressure/5-time design, the synthetic condition number is 17.55.
+With noise SD 0.003 in normalized compaction, the full-rank log-parameter CRLB SDs are
+approximately 0.037–0.110. Increasing noise to 0.03 raises them to 0.367–1.10 log
+units, even though algebraic rank remains 7/7. Rank alone is not practical
+identifiability. The 2-pressure/5-time case is separately full rank (5/5, condition
+number 23.76); its noise-scaled CRLBs also increase ten-fold when noise rises ten-fold.
 
 The synthetic data were generated from M2 with `tau=1800 s`, `Cinf=0.12`,
 `Pscale=70 bar`, and independent noise SD 0.003. Fitting at 0, 300, 1800 and 3600 s
@@ -93,6 +101,16 @@ The first essential new measurement is simultaneous loaded deformation and perme
 through multiple dwell and recovery times. Until then, report the existing engine as
 verified but uncalibrated for A1; do not quote posterior parameter precision or a
 unique mechanism.
+
+## M11 rank correction
+
+M11 replaced the former pseudoinverse-based coordinate CRLB calculation with an
+SVD-based identifiability report. Rank-deficient designs now list identifiable
+right-singular combinations and nullspace directions, mark every parameter with
+nullspace loading as unbounded, and omit finite coordinate CRLBs. Full-rank covariance
+is calculated separately by solving the Fisher matrix. See
+tests/verify_m10_fisher_identifiability.py and
+results/m10/synthetic_identifiability.json for the rank-deficient and full-rank checks.
 
 ## Reproduction artifacts
 

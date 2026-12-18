@@ -28,7 +28,9 @@ Davenport never isolated the SW30 support; A1 has no independent support transpo
     energy decomposition rel 0.00e+00; P=dPsi/dF rel 6.95e-16; Mandel abs 0.00e+00;
     A_kappa=-dPsi/dkappa rel 1.13e-15; Maxwell rate rel 0.00e+00; dissipation
     identities exact; tangent vs independent FD rel 4.365e-11. Both existing
-    suites exit 0. No source change justified.
+    suites exit 0. That M9 audit did not call for a source change at that milestone;
+    M10 later optimized the confined source algebra and Newton residual reuse, with
+    equation-level equivalence checked against the pre-optimization reference.
 2.2 A1 coupling exists (by elimination)
     R_obs = 1/A_obs rises 0.4146 -> 0.8926 (LMH/bar)^-1, factor 2.15, from 30 to 150 bar.
     kappa_ax rises 0.2143 -> 0.9424 monotonically.

@@ -1,0 +1,79 @@
+{
+  "tested_commit": "750ae3cce9de31ac782e0b2561186a6847ecbc5c",
+  "tree": "0d3642fdcbe96025c2cfebf009c4bacfae0a0abe",
+  "working_tree_clean_before_tests": true,
+  "environment": "Windows Python 3.14.5 / NumPy 2.4.4",
+  "commands": [
+    {
+      "command": "benchmarks/verify_data_contract.py",
+      "exit_code": 0,
+      "status": "PASS",
+      "runtime_seconds": 0.401226,
+      "log": "00_verify_data_contract.log"
+    },
+    {
+      "command": "tests/verify_core.py",
+      "exit_code": 0,
+      "status": "PASS",
+      "runtime_seconds": 0.829586,
+      "log": "01_verify_core.log"
+    },
+    {
+      "command": "tests/verify_membrane_base.py",
+      "exit_code": 0,
+      "status": "PASS",
+      "runtime_seconds": 1.054007,
+      "log": "02_verify_membrane_base.log"
+    },
+    {
+      "command": "tests/verify_viscoelastic.py",
+      "exit_code": 0,
+      "status": "PASS",
+      "runtime_seconds": 7.160153,
+      "log": "03_verify_viscoelastic.log"
+    },
+    {
+      "command": "tests/verify_compaction.py",
+      "exit_code": 0,
+      "status": "PASS",
+      "runtime_seconds": 2.79633,
+      "log": "04_verify_compaction.log"
+    },
+    {
+      "command": "tests/verify_layered.py",
+      "exit_code": 0,
+      "status": "PASS",
+      "runtime_seconds": 1.543491,
+      "log": "05_verify_layered.log"
+    },
+    {
+      "command": "tests/verify_m10_optimizations.py",
+      "exit_code": 0,
+      "status": "PASS",
+      "runtime_seconds": 0.598005,
+      "log": "06_verify_m10_optimizations.log"
+    },
+    {
+      "command": "benchmarks/verify_m9_final.py",
+      "exit_code": 0,
+      "status": "PASS",
+      "runtime_seconds": 10.191236,
+      "log": "07_verify_m9_final.log"
+    },
+    {
+      "command": "benchmarks/check_m9_manifest.py",
+      "exit_code": 0,
+      "status": "PASS",
+      "runtime_seconds": 0.457529,
+      "log": "08_check_m9_manifest.log"
+    },
+    {
+      "command": "benchmarks/m10_synthetic_identifiability.py",
+      "exit_code": 0,
+      "status": "PASS",
+      "runtime_seconds": 7.378318,
+      "log": "09_m10_synthetic_identifiability.log"
+    }
+  ],
+  "overall": "PASS"
+}

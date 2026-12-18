@@ -131,7 +131,9 @@ The original package text said "validate positive dt". Live behaviour, measured:
 At `dt = 0` the residual collapses to `ev = ev_n`, `kappa = kappa_n`, `P33 = sigma_target`,
 i.e. the FROZEN-INTERNAL ELASTIC PREDICTOR — a legitimate operation. The contract is
 therefore amended to NON-NEGATIVE `dt`, with `dt = 0` denoting the frozen-internal elastic
-predictor. This is a documentation correction, NOT an engine defect. No source change.
+predictor. This amendment corrected the dt contract and did not call for an engine
+change at that audit stage. The later M10 optimization did change source code; see the
+updated live-source fingerprints in docs/M9_EQUATION_AUDIT.md.
 
 The source engine already uses an Armijo line search, positive-stretch guard, scaled stress
 residual, and an explicit `RuntimeError` after non-convergence. Verified B8: iters 6,

@@ -43,21 +43,69 @@ def jacobian_log(theta_log, pressure, times):
     return np.column_stack(columns)
 
 
+def fisher_identifiability(jacobian, parameter_names=None, rank_rtol=1e-8):
+    """Describe estimable combinations; never turn a pseudoinverse into CRLBs."""
+    J = np.asarray(jacobian, dtype=float)
+    if J.ndim != 2 or not np.all(np.isfinite(J)):
+        raise ValueError("Jacobian must be a finite two-dimensional array")
+    n_parameters = J.shape[1]
+    names = parameter_names or [f"theta_{i}" for i in range(n_parameters)]
+    if len(names) != n_parameters:
+        raise ValueError("parameter_names length must match the Jacobian width")
+    _, singular_values, Vt = np.linalg.svd(J, full_matrices=True)
+    cutoff = (singular_values[0] * rank_rtol) if singular_values.size else 0.0
+    rank = int(np.count_nonzero(singular_values > cutoff))
+    identifiable = Vt[:rank]
+    nullspace = Vt[rank:]
+    null_loading = (np.linalg.norm(nullspace, axis=0) if nullspace.size
+                    else np.zeros(n_parameters))
+    estimable = null_loading <= 1e-8
+    fisher = J.T @ J
+    summary = {
+        "parameter_count": n_parameters,
+        "jacobian_rank": rank,
+        "rank_tolerance_relative_to_largest_singular_value": rank_rtol,
+        "singular_values": [float(x) for x in singular_values],
+        "identifiable_parameter_combinations": [
+            {"right_singular_value": float(singular_values[i]),
+             "weights_by_parameter": {names[j]: float(identifiable[i, j])
+                                       for j in range(n_parameters)}}
+            for i in range(rank)],
+        "nullspace_directions": [
+            {names[j]: float(direction[j]) for j in range(n_parameters)}
+            for direction in nullspace],
+        "parameter_identifiability": {
+            names[j]: {"status": "locally_estimable" if estimable[j] else "unbounded",
+                       "nullspace_loading_norm": float(null_loading[j]),
+                       "local_crlb_sd": None}
+            for j in range(n_parameters)},
+        "fisher_information": fisher.tolist(),
+        "fisher_rank": rank,
+        "full_rank_log_parameter_covariance": None,
+    }
+    if rank == n_parameters:
+        # Only a full-rank Fisher matrix has finite coordinate CRLBs here.
+        covariance = np.linalg.solve(fisher, np.eye(n_parameters))
+        summary["full_rank_log_parameter_covariance"] = covariance.tolist()
+        for j, name in enumerate(names):
+            summary["parameter_identifiability"][name]["local_crlb_sd"] = float(
+                np.sqrt(max(0.0, covariance[j, j])))
+    return summary
+
+
 def rank_summary(pressure, times, noise_sd):
     theta = np.log(np.r_[A_TRUE[:len(pressure)], TAU_TRUE, CINF_TRUE, PSCALE_TRUE])
     J = jacobian_log(theta, pressure, np.asarray(times, dtype=float)) / noise_sd
-    s = np.linalg.svd(J, compute_uv=False)
-    rank = int(np.sum(s > s[0] * 1e-8)) if len(s) else 0
-    cond = float(s[0] / s[rank - 1]) if rank else float("inf")
-    fisher = J.T @ J
-    covariance = np.linalg.pinv(fisher, rcond=1e-8)
-    se_log = np.sqrt(np.maximum(0.0, np.diag(covariance)))
+    names = [*(f"log_amplitude_P{p:g}bar" for p in pressure),
+             "log_tau_s", "log_Cinf", "log_Pscale_bar"]
+    info = fisher_identifiability(J, names)
+    positive = [x for x in info["singular_values"] if x > 0.0]
+    cond = (positive[0] / positive[info["jacobian_rank"] - 1]
+            if info["jacobian_rank"] else float("inf"))
     return {"pressure_levels": len(pressure), "rest_time_count": len(times),
             "observation_count": len(pressure) * len(times),
-            "parameter_count": len(theta), "jacobian_rank": rank,
-            "nonzero_singular_values": [float(x) for x in s],
+            **info,
             "condition_number_nonzero_subspace": cond,
-            "log_parameter_CRLB_sd_if_local_model_correct": [float(x) for x in se_log],
             "synthetic_noise_sd": noise_sd}
 
 

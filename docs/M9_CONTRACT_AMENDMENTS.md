@@ -5,7 +5,9 @@ MAXWELL_EVOLUTION_DERIVATION.md sec.7 says "validate positive dt".
 Verified live: dt<0 raises RuntimeError; dt=0 admitted with ev,kappa frozen
 (rn=3.33e-17), i.e. the frozen-internal elastic predictor.
 AMEND to: validate NON-NEGATIVE dt; dt=0 denotes the frozen-internal elastic
-predictor; dt<0 must raise. No source change.
+predictor; dt<0 must raise. No source change was required for this documentation
+amendment at that stage. The later M10 optimization changed core/visco_compaction.py;
+the current source fingerprints are in docs/M9_EQUATION_AUDIT.md.
 
 ## Amendment 2 — update_strain return contract
 Returns (ev, kappa, iters, rn). NO stress. Tangent verification must reconstruct

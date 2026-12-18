@@ -1,0 +1,28 @@
+name: Long CPU benchmarks
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "17 4 * * 1"
+
+permissions:
+  contents: read
+
+jobs:
+  layered-history-and-design:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.14"
+          cache: pip
+          cache-dependency-path: requirements.txt
+      - name: Install supported dependencies
+        run: python -m pip install -r requirements.txt
+      - name: Run complete layered history benchmark
+        run: python benchmarks/layered_history.py
+      - name: Run M11 forward trajectories and design analysis
+        run: |
+          python benchmarks/m11_forward_observation_model.py
+          python benchmarks/m11_design_analysis.py

@@ -113,7 +113,9 @@ mapping is in `docs/SOURCE_TRACEABILITY.md`.
 
 M10 preserves the current M2 engine as a verified reference and does not add
 unidentified anisotropic or poroelastic parameters. The 8-value `FullParams` model
-cannot be identified from at most four loaded A1 thickness changes; local stress,
+cannot be identified from at most four higher-pressure contrasts in A1 residual
+post-unloading thickness; the separate A1 permeance observations were collected under
+applied hydraulic pressure. Local stress,
 loading/recovery timing and loaded strain are also unmeasured. A1's four permeance
 means observe total composite resistance, not support, selective-layer and interface
 parts separately. A2's calculated effective thickness and intrinsic permeance are not
@@ -154,3 +156,33 @@ declared NumPy 2 requirement and is recorded as a compatibility run.
 Full M10 model, transport, identifiability and experimental-design reports are linked
 from the README. Reproduction logs distinguish the native WSL compatibility run from
 the declared Python 3.14 / NumPy 2 environment in `results/reproduction/m10/`.
+
+## M11 update: forward-model experimental design
+
+The M10 phrase “loaded A1 thickness changes” is corrected: A1 SEM support thickness is
+measured after unloading, while A1 composite permeance was measured under applied
+hydraulic pressure. Those observations remain distinct states.
+
+M11 runs load, dwell, unload and recovery trajectories through the actual layered
+transport solver and M0/M1/M2 mechanical variants. At 150 bar with a 3,600 s hold,
+simultaneous loaded support thickness, local axial strain and permeance, hold
+deformation, residual thickness/permeance and logarithmically spaced recovery
+observations distinguish the three scenarios with minimum pairwise separation 11.23
+under conservative doubled assumed noise. The result uses a bounded three-case
+scenario ensemble, not A1/A2 calibration or a universal optimum. Pressure-only
+permeance and residual-only endpoints do not distinguish all three model classes.
+
+The actual-forward-model sensitivity study varies four grouped support parameters,
+not the full eight-value M2 parameter set. It reports singular spectra, nullspaces,
+noise sensitivity, correlations and finite CRLBs only for full-rank Fisher matrices.
+Residual-only sensitivity is rank 2/4 with all four coordinate uncertainties
+unbounded; loaded permeance alone is technically full rank but severely ill-conditioned.
+No complete M2 parameter calibration is claimed.
+
+The refreshed M9 live-source audit records full SHA-256 fingerprints for the current
+files and distinguishes analytical equation equivalence from source-code identity after
+the M10 optimization. The exact clean M10 commit 750ae3c was captured and all ten
+baseline checks passed under Python 3.14.5 / NumPy 2.4.4. M11 CI runs supported
+verification on pushes and pull requests; the long history and M11 design runs are
+scheduled weekly and manually dispatchable. See the linked M11 reports and
+results/reproduction/m11/ for reproducible evidence. No changes were pushed.

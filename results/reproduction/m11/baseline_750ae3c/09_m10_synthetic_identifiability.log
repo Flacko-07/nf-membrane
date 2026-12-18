@@ -1,0 +1,15 @@
+SYNTHETIC ONLY: no Davenport row or core-engine parameter was fitted
+M1 fitted tau=8026.8s, holdout RMSE=0.06743
+M2 fitted tau=2227.5s, Cinf=0.1040, Pscale=56.9bar, holdout RMSE=0.00504
+2 pressures x 1 rest times, noise=0.003: rank 2/5, cond=12.9
+2 pressures x 1 rest times, noise=0.010: rank 2/5, cond=12.9
+2 pressures x 1 rest times, noise=0.030: rank 2/5, cond=12.9
+2 pressures x 5 rest times, noise=0.003: rank 5/5, cond=23.8
+2 pressures x 5 rest times, noise=0.010: rank 5/5, cond=23.8
+2 pressures x 5 rest times, noise=0.030: rank 5/5, cond=23.8
+4 pressures x 1 rest times, noise=0.003: rank 4/7, cond=35.3
+4 pressures x 1 rest times, noise=0.010: rank 4/7, cond=35.3
+4 pressures x 1 rest times, noise=0.030: rank 4/7, cond=35.3
+4 pressures x 5 rest times, noise=0.003: rank 7/7, cond=17.6
+4 pressures x 5 rest times, noise=0.010: rank 7/7, cond=17.6
+4 pressures x 5 rest times, noise=0.030: rank 7/7, cond=17.6

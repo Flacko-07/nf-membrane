@@ -1,0 +1,202 @@
+{
+  "rows": [
+    {
+      "id": "0.hypere",
+      "check": "core/hyperelastic.py",
+      "status": "PASS",
+      "detail": "2f0837f9cbec0463"
+    },
+    {
+      "id": "0.viscoe",
+      "check": "core/viscoelastic.py",
+      "status": "PASS",
+      "detail": "66f6e19bc32a2333"
+    },
+    {
+      "id": "0.visco_",
+      "check": "core/visco_compaction.py",
+      "status": "PASS",
+      "detail": "b72a630857335954"
+    },
+    {
+      "id": "0.verify",
+      "check": "tests/verify_viscoelastic.py",
+      "status": "PASS",
+      "detail": "161e3c20dbed4c25"
+    },
+    {
+      "id": "0.verify",
+      "check": "tests/verify_compaction.py",
+      "status": "PASS",
+      "detail": "aab21c54e0f2ada4"
+    },
+    {
+      "id": "0.2",
+      "check": "det(F_v)==1",
+      "status": "PASS",
+      "detail": "max|det-1|=2.220e-16"
+    },
+    {
+      "id": "0.1",
+      "check": "F_v anisotropic diag(e^-ev/2,e^-ev/2,e^ev)",
+      "status": "PASS",
+      "detail": "lat=0.980199 ax=1.040811"
+    },
+    {
+      "id": "A3/A4",
+      "check": "Psi = Psi0(sF;eq) + Psi0(sF Fv^-1;neq) + H_c k^2/2",
+      "status": "PASS",
+      "detail": "rel=0.000e+00"
+    },
+    {
+      "id": "A5",
+      "check": "P = s[P_eq + P_neq Fv^-T] = dPsi/dF",
+      "status": "PASS",
+      "detail": "rel=6.949e-16"
+    },
+    {
+      "id": "A9",
+      "check": "A_kappa = -dPsi/dkappa",
+      "status": "PASS",
+      "detail": "A=-3.858503e+04 -dPsi/dk=-3.858503e+04 rel=1.13e-15 [complex-step]"
+    },
+    {
+      "id": "A6i",
+      "check": "mandel_pair return structure",
+      "status": "PASS",
+      "detail": "len=2 shapes=[(3, 3), (3, 3)]"
+    },
+    {
+      "id": "A6",
+      "check": "M_eq=Fbar^T P_eq ; M_neq=Fe^T P_neq",
+      "status": "PASS",
+      "detail": "abs err=0.000e+00"
+    },
+    {
+      "id": "A7i",
+      "check": "_state return structure",
+      "status": "PASS",
+      "detail": "len=4 types=['float64', 'float64', 'float64', 'float64']"
+    },
+    {
+      "id": "A7",
+      "check": "P33 = s[(P_eq)33 + e^-ev (P_neq)33]",
+      "status": "PASS",
+      "detail": "pred=-4.187947e+05; scalars=['-4.1879e+05', '-1.7628e+05', '7.7713e+04', '-3.8585e+04']"
+    },
+    {
+      "id": "A8",
+      "check": "lateral Maxwell factor e^{+ev/2} vs independent matrix form",
+      "status": "PASS",
+      "detail": "scalar=1.476171e+05, matrix=1.476171e+05"
+    },
+    {
+      "id": "B2i",
+      "check": "rates return structure",
+      "status": "PASS",
+      "detail": "len=2 vals=[-0.0008466263426115178, -0.0]"
+    },
+    {
+      "id": "B2",
+      "check": "ev_dot = (M33-M11)/(3 eta_D)",
+      "status": "PASS",
+      "detail": "got=-8.466263e-04 pred=-8.466263e-04 rel=6.40e-16"
+    },
+    {
+      "id": "B3",
+      "check": "D_v = (M33-M11)^2/(3 eta_D) >= 0",
+      "status": "PASS",
+      "detail": "D=2.150328e+02 identity=2.150328e+02"
+    },
+    {
+      "id": "B4",
+      "check": "ev_dot stress-driven (vanishes when mu_neq=0)",
+      "status": "PASS",
+      "detail": "ev_dot(mu_neq=0)=0.000e+00"
+    },
+    {
+      "id": "B5",
+      "check": "hydrostatic M_neq does not drive isochoric flow",
+      "status": "PASS",
+      "detail": "|dev M_neq|max=2.328e-10"
+    },
+    {
+      "id": "C3",
+      "check": "D_kappa = A_kappa * kappa_dot >= 0",
+      "status": "PASS",
+      "detail": "A=-3.8585e+04 kdot=-0.0000e+00 D=0.0000e+00"
+    },
+    {
+      "id": "C6a",
+      "check": "p_M != P_applied (live engine)",
+      "status": "PASS",
+      "detail": "p_M=3.141497e+04 P_app=4.187947e+05 ratio=0.075013"
+    },
+    {
+      "id": "C6b",
+      "check": "small-strain ratio == (Lam+2mu/3)/(Lam+2mu)",
+      "status": "PASS",
+      "detail": "live=0.809516 theory=0.809524"
+    },
+    {
+      "id": "B9a-neg",
+      "check": "rejects dt < 0",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "id": "B9a-zero",
+      "check": "dt=0 freezes internal variables",
+      "status": "PASS",
+      "detail": "ev=0.020000 k=0.030000 rn=1.164e-16"
+    },
+    {
+      "id": "C2",
+      "check": "kappa monotone under increasing load",
+      "status": "PASS",
+      "detail": "k=0.0073,0.0261,0.0524,0.0829,0.1174,0.1553"
+    },
+    {
+      "id": "C5",
+      "check": "kappa_n <= kappa <= kmax",
+      "status": "PASS",
+      "detail": "max k=0.155320 kmax=0.5"
+    },
+    {
+      "id": "B8",
+      "check": "returns iters and scaled residual",
+      "status": "PASS",
+      "detail": "iters=6 rn=3.725e-16"
+    },
+    {
+      "id": "C4",
+      "check": "zero-stress freezing",
+      "status": "PASS",
+      "detail": "0.155320 -> 0.155320"
+    },
+    {
+      "id": "B7i",
+      "check": "strain_tangent / update_strain return shapes",
+      "status": "PASS",
+      "detail": "tangent type=float64, update_strain len=4"
+    },
+    {
+      "id": "S.verify_viscoelastic",
+      "check": "tests/verify_viscoelastic.py",
+      "status": "PASS",
+      "detail": "exit=0"
+    },
+    {
+      "id": "S.verify_compaction",
+      "check": "tests/verify_compaction.py",
+      "status": "PASS",
+      "detail": "exit=0"
+    }
+  ],
+  "counts": {
+    "pass": 32,
+    "fail": 0,
+    "not_run": 0
+  },
+  "blocked": false
+}

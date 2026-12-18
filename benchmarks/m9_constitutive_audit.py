@@ -100,8 +100,15 @@ match = any(abs(c-P33_pred)<1e-6*max(1.0,abs(P33_pred)) for c in cand)
 rec("A7","P33 = s[(P_eq)33 + e^-ev (P_neq)33]","PASS" if match else "NOT RUN",
     f"pred={P33_pred:.6e}; scalars={['%.4e'%c for c in cand]}")
 lat_pred = s*(Peq[0,0] + math.exp(EV/2)*Pneq[0,0])
-rec("A8","lateral Maxwell factor e^{+ev/2}","NOT RUN",
-    f"pred lateral P11={lat_pred:.6e} — confirm against _state lateral output")
+# Independent pre-optimization matrix expression for the lateral traction;
+# _state intentionally returns only the axial traction and internal drives.
+Fbar_ref = np.diag([s, s, LAMZ*s])
+Fe_ref = np.diag([s*math.exp(EV/2), s*math.exp(EV/2), LAMZ*s*math.exp(-EV)])
+lat_matrix = s*(he.pk1(Fbar_ref,MU,LAM)[0,0] +
+                he.pk1(Fe_ref,P.mu_neq,P.lam_neq)[0,0]*math.exp(EV/2))
+rec("A8","lateral Maxwell factor e^{+ev/2} vs independent matrix form",
+    "PASS" if abs(lat_pred-lat_matrix)<1e-12*max(1.0,abs(lat_matrix)) else "FAIL",
+    f"scalar={lat_pred:.6e}, matrix={lat_matrix:.6e}")
 
 print("\n[4] Maxwell evolution (B2, B4, B5)")
 rt = vc.rates(LAMZ,EV,K,P)
@@ -148,9 +155,13 @@ rec("C6b","small-strain ratio == (Lam+2mu/3)/(Lam+2mu)","PASS" if abs(ratio_s-th
 
 print("\n[7] Numerical contract (B8, B9, C2, C4, C5)")
 raised=False
-try: vc.update_stress(-1e6,1.0,0.0,0.0,0.0,P)
+try: vc.update_stress(-1e6,1.0,0.0,0.0,-1.0,P)
 except Exception: raised=True
-rec("B9a","rejects dt <= 0","PASS" if raised else "FAIL","" if raised else "no exception")
+rec("B9a-neg","rejects dt < 0","PASS" if raised else "FAIL","" if raised else "no exception")
+l0,e0,k0,_,rn0=vc.update_stress(-1e6,1.0,0.02,0.03,0.0,P)
+rec("B9a-zero","dt=0 freezes internal variables",
+    "PASS" if abs(e0-0.02)<1e-12 and abs(k0-0.03)<1e-12 and rn0<1e-6 else "FAIL",
+    f"ev={e0:.6f} k={k0:.6f} rn={rn0:.3e}")
 lam,ev,k = 1.0,0.0,0.0; ks=[]; last=None; ok=True
 for Pb in (10,30,50,70,100,150):
     try: lam,ev,k,it,rn = vc.update_stress(-Pb*1e5,lam,ev,k,10.0,P)
@@ -196,7 +207,12 @@ print(f" PASS={np_}  FAIL={nf}  NOT RUN={nn}")
 crit=[r for r in REPORT if r["id"] in ("0.1","0.2","A5","A9","B2","C5","C2","C6a")]
 print(" CRITICAL: "+", ".join(f"{r['id']}={r['status']}" for r in crit))
 blocked = nf>0 or any(r["status"]!="PASS" for r in crit)
-print("\n IMPLEMENTATION BLOCKED." if blocked else "\n Critical rows green; NOT RUN rows still need probes.")
+if blocked:
+    print("\n IMPLEMENTATION BLOCKED.")
+elif nn == 0:
+    print("\n All live-source probes passed.")
+else:
+    print("\n Critical rows green; NOT RUN rows still need probes.")
 (OUT/"m9_constitutive_audit.json").write_text(json.dumps(
     {"rows":REPORT,"counts":{"pass":np_,"fail":nf,"not_run":nn},"blocked":blocked},indent=2))
 print(f"Wrote {(OUT/'m9_constitutive_audit.json').relative_to(ROOT)}")

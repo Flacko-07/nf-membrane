@@ -1,15 +1,27 @@
 # M9 Equation Audit — VERIFIED ON LIVE SOURCE
 
-Method: read-only probes executed against the working copy. No source modified.
+Method: live probes executed against the post-M10 source tree. The audit probes do not
+modify source files. M10 did change core/visco_compaction.py: the confined diagonal
+state now uses scalar closed-form algebra and safeguarded Newton reuses an accepted
+residual. These are source-code changes; independent matrix/Newton reference tests
+verify equation and solver-output equivalence within floating-point roundoff.
 Scripts: benchmarks/m9_constitutive_audit.py, m9_audit_closeout.py, m9_audit_final.py
-Records: results/audit/*.json
+Records: results/audit/*.json; exact M11 live-source execution log under
+results/reproduction/m11/live_source_audit/.
 
-## Provenance (sha256, first 16)
-core/hyperelastic.py         2f0837f9cbec0463
-core/viscoelastic.py         66f6e19bc32a2333
-core/visco_compaction.py     e18872f382739fe3
-tests/verify_viscoelastic.py 161e3c20dbed4c25
-tests/verify_compaction.py   aab21c54e0f2ada4
+## Current provenance (full SHA-256)
+
+These digests identify the exact files audited below; they do not imply source
+identity with an earlier revision.
+
+| File | SHA-256 |
+|---|---|
+| core/hyperelastic.py | 2f0837f9cbec0463dff012b84cbf5b7e846aba69f364f33af6da9af42096ea77 |
+| core/viscoelastic.py | 66f6e19bc32a2333e12e2f2f703738863f36846b411446d535e18c4c7431ef3c |
+| core/visco_compaction.py | b72a630857335954e7c50948c1981033d0acd3e464a92b941cc53e0b132698bf |
+| tests/verify_viscoelastic.py | 161e3c20dbed4c25dbc8af72a6620271436c8f62ee2c8714fb646ba5825e163d |
+| tests/verify_compaction.py | aab21c54e0f2ada421e002452c1f5383e3200e12728a857111120e9d52a2a658 |
+| tests/verify_m10_optimizations.py | 6e44d02de42597b5581f8dcf39826d2dfbc4ff458798c191889f0ef37ef98756 |
 
 ## Return contracts (authority for all probes)
 _state(lam,ev,k,p)        -> (P33, M33_neq, M11_neq, A_kappa)
@@ -63,5 +75,7 @@ C6d is therefore a SCENARIO result. Precision of measurement does not make it
 an identified conversion.
 
 ## Conclusion
-The verified engine implements the derivation package exactly. No source change
-is justified by this audit.
+The live M9 equation and numerical probes pass on the post-M10 implementation.
+Equation-level equivalence is established by the analytical reductions and the
+independent pre-optimization matrix/Newton reference checks; byte-for-byte source
+identity with the earlier M9 audit revision is neither claimed nor expected.

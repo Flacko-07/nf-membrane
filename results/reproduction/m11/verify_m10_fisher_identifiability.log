@@ -1,0 +1,2 @@
+PASS rank-deficient Fisher: nullspace directions explicit; affected parameter CRLBs unbounded
+PASS full-rank Fisher: covariance and parameter CRLBs match exact linear solution
