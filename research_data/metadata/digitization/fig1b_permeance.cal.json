@@ -1,0 +1,32 @@
+{
+  "figure": "Davenport_2020_Fig1B",
+  "dataset": "A1_SW30",
+  "pdf_page": 5,
+  "quantity": "SW30_steady_state_water_permeance",
+  "x_axis": {
+    "scale": "linear",
+    "unit": "bar",
+    "anchor_values": [
+      50,
+      150
+    ]
+  },
+  "y_axis": {
+    "scale": "linear",
+    "side": "left",
+    "unit": "LMH/bar",
+    "anchor_values": [
+      0,
+      2.5
+    ]
+  },
+  "expected_pressure_bar": [
+    30,
+    70,
+    110,
+    150
+  ],
+  "pristine_is_separate_category": true,
+  "series_color": "red",
+  "extract_error_bars": true
+}

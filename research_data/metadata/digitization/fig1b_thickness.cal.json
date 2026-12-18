@@ -1,0 +1,32 @@
+{
+  "figure": "Davenport_2020_Fig1B",
+  "dataset": "A1_SW30",
+  "pdf_page": 5,
+  "quantity": "PSf_support_cross_sectional_thickness",
+  "x_axis": {
+    "scale": "linear",
+    "unit": "bar",
+    "anchor_values": [
+      50,
+      150
+    ]
+  },
+  "y_axis": {
+    "scale": "linear",
+    "side": "right",
+    "unit": "um",
+    "anchor_values": [
+      0,
+      80
+    ]
+  },
+  "expected_pressure_bar": [
+    30,
+    70,
+    110,
+    150
+  ],
+  "pristine_is_separate_category": true,
+  "series_color": "blue",
+  "extract_error_bars": true
+}

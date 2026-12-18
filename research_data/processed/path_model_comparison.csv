@@ -1,0 +1,10 @@
+source,pressure_bar,eps_s,H_aspect,path_penalty,eps_method
+Davenport2020,0.0,0.609,7.6923076923076925,1.03,LLDP_most_abundant_r
+Davenport2020,30.0,0.66,8.064516129032256,1.028,LLDP_most_abundant_r
+Davenport2020,70.0,0.116,8.196721311475411,1.294,LLDP_most_abundant_r
+Davenport2020,110.0,0.046,8.928571428571429,1.578,LLDP_most_abundant_r
+Davenport2020,150.0,0.022,8.620689655172415,1.87,LLDP_most_abundant_r
+Danalou2026,0.0,0.181,5.0,1.3157894736842106,SEM_mean_r
+Danalou2026,55.0,0.11,5.0,1.4925373134328357,SEM_mean_r
+Danalou2026,80.0,0.075,5.0,1.6666666666666667,SEM_mean_r
+Danalou2026,100.0,0.06,5.0,1.7857142857142856,SEM_mean_r

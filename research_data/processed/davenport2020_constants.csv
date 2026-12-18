@@ -1,0 +1,27 @@
+source_doi,dataset_id,membrane,layer,geometry,pressure_hydraulic_bar,TMP_bar,osmotic_bar,temperature_C,duration_s,quantity,value,unit,uncertainty_SD,sample_count,classification,figure_or_table,pdf_page,extraction_method
+10.1016/j.memsci.2020.118268,A1/A3,SW30-XLE / Sepro PS20,composite/support,planar,,,,,,crossflow_velocity,0.33,m/s,,,experimental_condition,Sec 2.2.1,main,prose_user_uploaded_PDF
+10.1016/j.memsci.2020.118268,A1/A3,SW30-XLE / Sepro PS20,composite/support,planar,,,,,,temperature,25,C,,,experimental_condition,Sec 2.2.1,main,prose_user_uploaded_PDF
+10.1016/j.memsci.2020.118268,A1/A3,SW30-XLE / Sepro PS20,composite/support,planar,,,,,,pressurization_rate,10,bar/s,,,experimental_condition,Sec 2.2.2,main,prose_user_uploaded_PDF
+10.1016/j.memsci.2020.118268,A1/A3,SW30-XLE / Sepro PS20,composite/support,planar,,,,,,compaction_duration,3600,s,,,experimental_condition,Sec 2.2.2,main,prose_user_uploaded_PDF
+10.1016/j.memsci.2020.118268,A1/A3,SW30-XLE / Sepro PS20,composite/support,planar,,,,,,feed_channel_length,0.077,m,,,apparatus,Sec 2.2.1,main,prose_user_uploaded_PDF
+10.1016/j.memsci.2020.118268,A1/A3,SW30-XLE / Sepro PS20,composite/support,planar,,,,,,feed_channel_width,0.025,m,,,apparatus,Sec 2.2.1,main,prose_user_uploaded_PDF
+10.1016/j.memsci.2020.118268,A1/A3,SW30-XLE / Sepro PS20,composite/support,planar,,,,,,feed_channel_height,0.003,m,,,apparatus,Sec 2.2.1,main,prose_user_uploaded_PDF
+10.1016/j.memsci.2020.118268,A1/A3,SW30-XLE / Sepro PS20,composite/support,planar,,,,,,support_flux_at_150bar_approx,1500,LMH,,,reported_approximate,Sec 2.2.2,main,prose_user_uploaded_PDF
+10.1016/j.memsci.2020.118268,A1/A3,SW30-XLE / Sepro PS20,composite/support,planar,,,,,,support_permeability_measurement_pressure,10,bar,,,experimental_condition,Sec 2.2.2,main,prose_user_uploaded_PDF
+10.1016/j.memsci.2020.118268,A1/A3,SW30-XLE / Sepro PS20,composite/support,planar,,,,,,LLDP_interfacial_tension,0.0017,N/m,,,method_parameter,Sec 2.6 Eq 1,main,prose_user_uploaded_PDF
+10.1016/j.memsci.2020.118268,A1/A3,SW30-XLE / Sepro PS20,composite/support,planar,,,,,,LLDP_max_pressure,6.9,bar,,,method_parameter,Sec 2.6,main,prose_user_uploaded_PDF
+10.1016/j.memsci.2020.118268,A1/A3,SW30-XLE / Sepro PS20,composite/support,planar,,,,,,LLDP_lower_radius_limit,5.3e-09,m,,,method_limitation,Fig 6 caption,main,prose_user_uploaded_PDF
+10.1016/j.memsci.2020.118268,A1/A3,SW30-XLE / Sepro PS20,composite/support,planar,,,,,,PA_density_PALS,1260,kg/m^3,,,literature_input,Sec 2.4,main,prose_user_uploaded_PDF
+10.1016/j.memsci.2020.118268,A1/A3,SW30-XLE / Sepro PS20,composite/support,planar,,,,,,PALS_implantation_energy,1,keV,,,method_parameter,Sec 2.4,main,prose_user_uploaded_PDF
+10.1016/j.memsci.2020.118268,A1/A3,SW30-XLE / Sepro PS20,composite/support,planar,,,,,,PALS_mean_implantation_depth,2.5e-08,m,,,method_parameter,Sec 2.4,main,prose_user_uploaded_PDF
+10.1016/j.memsci.2020.118268,A1/A3,SW30-XLE / Sepro PS20,composite/support,planar,,,,,,pristine_free_volume_radius,2.46e-10,m,,,direct_measurement,Sec 3.1.3,main,prose_user_uploaded_PDF
+10.1016/j.memsci.2020.118268,A1/A3,SW30-XLE / Sepro PS20,composite/support,planar,,,,,,selective_total_thickness_approx,2e-07,m,,,direct_measurement_TEM,Sec 3.1.3,main,prose_user_uploaded_PDF
+10.1016/j.memsci.2020.118268,A1/A3,SW30-XLE / Sepro PS20,composite/support,planar,,,,,,nodular_base_thickness_approx,5e-08,m,,,direct_measurement_TEM,Sec 3.1.3,main,prose_user_uploaded_PDF
+10.1016/j.memsci.2020.118268,A1/A3,SW30-XLE / Sepro PS20,composite/support,planar,,,,,,SEM_iridium_coating_thickness,8e-09,m,,,method_parameter,Sec 2.3,main,prose_user_uploaded_PDF
+10.1016/j.memsci.2020.118268,A1/A3,SW30-XLE / Sepro PS20,composite/support,planar,,,,,,TEM_section_thickness,5e-08,m,,,method_parameter,Sec 2.3,main,prose_user_uploaded_PDF
+10.1016/j.memsci.2020.118268,A1/A3,SW30-XLE / Sepro PS20,composite/support,planar,,,,,,recovery_bound_after_depressurization,0.2,LMH/bar,,,reported_bound,Sec 3.1.2 / Fig S3,main,prose_user_uploaded_PDF
+10.1016/j.memsci.2020.118268,A1/A3,SW30-XLE / Sepro PS20,composite/support,planar,,,,,,time_to_steady_state_upper,3600,s,,,reported_bound,Sec 3.1.1,main,prose_user_uploaded_PDF
+10.1016/j.memsci.2020.118268,A1/A3,SW30-XLE / Sepro PS20,composite/support,planar,,,,,,observation_window_no_creep,43200,s,,,reported_bound,Sec 3.1.1 / Fig S2,main,prose_user_uploaded_PDF
+10.1016/j.memsci.2020.118268,A1/A3,SW30-XLE / Sepro PS20,composite/support,planar,,,,,,foam_modulus_scaling,E*/Es=(rho*/rho_s)^2,relation,,,model_Gibson_Ashby,Eq 4,main,prose_user_uploaded_PDF
+10.1016/j.memsci.2020.118268,A1/A3,SW30-XLE / Sepro PS20,composite/support,planar,,,,,,stacked_PSf_on_SW30_support_permeability,unchanged_after_compaction,qualitative,,,direct_experiment,Fig 4B,main,prose_user_uploaded_PDF
+10.1016/j.memsci.2020.118268,A1/A3,SW30-XLE / Sepro PS20,composite/support,planar,,,,,,two_SW30_face_to_face,bottom_compacted_more,qualitative,,,direct_experiment,Fig 4A,main,prose_user_uploaded_PDF

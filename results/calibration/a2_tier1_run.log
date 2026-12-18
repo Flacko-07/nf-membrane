@@ -1,0 +1,61 @@
+==============================================================================
+ A2 MECHANISM STUDY — Tier 1 (A2-only enforced; no fitted bridge)
+==============================================================================
+
+[1] Inventory of research_data/processed/
+  cai2026.csv  rows=127  tag=unlabelled
+      dataset_id: ['Cai2026', 'Cai2026_erratum']
+      cols: ['source_doi', 'dataset_id', 'membrane', 'layer', 'geometry', 'pressure_hydraulic_bar', 'TMP_bar', 'osmotic_bar', 'temperature_C', 'duration_s', 'quantity', 'value', 'unit', 'uncertainty_SD', 'sample_count', 'classification', 'figure_or_table', 'pdf_page', 'extraction_method']
+  danalou2026.csv  rows=83  tag=unlabelled
+      dataset_id: ['Danalou2026']
+      cols: ['source_doi', 'dataset_id', 'membrane', 'layer', 'geometry', 'pressure_hydraulic_bar', 'TMP_bar', 'osmotic_bar', 'temperature_C', 'duration_s', 'quantity', 'value', 'unit', 'uncertainty_SD', 'sample_count', 'classification', 'figure_or_table', 'pdf_page', 'extraction_method']
+  davenport2020_constants.csv  rows=26  tag=A1
+      dataset_id: ['A1/A3']
+      cols: ['source_doi', 'dataset_id', 'membrane', 'layer', 'geometry', 'pressure_hydraulic_bar', 'TMP_bar', 'osmotic_bar', 'temperature_C', 'duration_s', 'quantity', 'value', 'unit', 'uncertainty_SD', 'sample_count', 'classification', 'figure_or_table', 'pdf_page', 'extraction_method']
+  davenport2020_fig5_support_transport.csv  rows=0  tag=unlabelled
+      dataset_id: (none)
+      cols: ['source_doi', 'dataset_id', 'membrane', 'layer', 'geometry', 'pressure_hydraulic_bar', 'TMP_bar', 'osmotic_bar', 'temperature_C', 'duration_s', 'quantity', 'value', 'unit', 'uncertainty_SD', 'sample_count', 'classification', 'figure_or_table', 'pdf_page', 'extraction_method']
+  davenport2020_fig6_psd.csv  rows=0  tag=unlabelled
+      dataset_id: (none)
+      cols: ['source_doi', 'dataset_id', 'membrane', 'layer', 'geometry', 'pressure_hydraulic_bar', 'TMP_bar', 'osmotic_bar', 'temperature_C', 'duration_s', 'quantity', 'value', 'unit', 'uncertainty_SD', 'sample_count', 'classification', 'figure_or_table', 'pdf_page', 'extraction_method']
+  davenport2020_sw30_fig1a.csv  rows=0  tag=unlabelled
+      dataset_id: (none)
+      cols: ['source_doi', 'dataset_id', 'membrane', 'layer', 'geometry', 'pressure_hydraulic_bar', 'TMP_bar', 'osmotic_bar', 'temperature_C', 'duration_s', 'quantity', 'value', 'unit', 'uncertainty_SD', 'sample_count', 'classification', 'figure_or_table', 'pdf_page', 'extraction_method']
+  davenport2020_sw30_fig1b.csv  rows=4  tag=A1
+      dataset_id: ['A1']
+      cols: ['source_doi', 'dataset_id', 'membrane', 'layer', 'geometry', 'pressure_hydraulic_bar', 'TMP_bar', 'osmotic_bar', 'temperature_C', 'duration_s', 'quantity', 'value', 'unit', 'uncertainty_SD', 'sample_count', 'classification', 'figure_or_table', 'pdf_page', 'extraction_method']
+  davenport2020_table1_sepro_tfc.csv  rows=28  tag=A2
+      dataset_id: ['A2']
+      cols: ['source_doi', 'dataset_id', 'membrane', 'layer', 'geometry', 'pressure_hydraulic_bar', 'TMP_bar', 'osmotic_bar', 'temperature_C', 'duration_s', 'quantity', 'value', 'unit', 'uncertainty_SD', 'sample_count', 'classification', 'figure_or_table', 'pdf_page', 'extraction_method']
+  davenport2020_transport_path.csv  rows=6  tag=unlabelled
+      dataset_id: (none)
+      cols: ['pressure_bar', 'surface_porosity', 'pore_radius_m', 'dx_m', 'dx_eff_m', 'dx_eff_over_dx', 'A_obs_LMH_bar', 'A_int_calc', 'A_int_reported', 'classification', 'source_doi']
+  davenport_fig1b_permeance_wpd.csv  rows=4  tag=A1
+      dataset_id: ['A1_SW30']
+      cols: ['source_doi', 'source_pdf', 'source_pdf_sha256', 'source_figure', 'source_pdf_page', 'render_dpi', 'dataset_id', 'membrane', 'layer', 'series', 'compaction_pressure_bar', 'pressure_label', 'measurement_state', 'compaction_duration_h', 'permeance_mean_digitized_LMH_bar', 'sd_digitized_from_errorbar_LMH_bar', 'errorbar_upper_digitized_LMH_bar', 'errorbar_lower_digitized_LMH_bar', 'digitization_uncertainty_LMH_bar', 'reported_sample_count', 'marker_x_px_page_400dpi', 'marker_y_px_page_400dpi', 'errorbar_upper_cap_y_px_page_400dpi', 'errorbar_lower_cap_y_px_page_400dpi', 'axis_fit_slope_LMH_bar_per_px', 'axis_fit_intercept_LMH_bar', 'axis_tick_rmse_LMH_bar', 'published_text_anchor_LMH_bar', 'figure_read_minus_text_anchor_LMH_bar', 'extraction_method', 'notes']
+  davenport_fig1b_thickness_wpd.csv  rows=5  tag=A1
+      dataset_id: ['A1_SW30']
+      cols: ['source_doi', 'source_pdf', 'source_pdf_sha256', 'source_figure', 'source_pdf_page', 'dataset_id', 'membrane', 'layer', 'series', 'compaction_pressure_bar', 'pressure_label', 'thickness_mean_digitized_um', 'sd_digitized_from_errorbar_um', 'errorbar_upper_digitized_um', 'errorbar_lower_digitized_um', 'digitization_uncertainty_um', 'reported_sample_count', 'marker_x_px_page_400dpi', 'marker_y_px_page_400dpi', 'errorbar_upper_cap_y_px_page_400dpi', 'errorbar_lower_cap_y_px_page_400dpi', 'axis_fit_slope_um_per_px', 'axis_fit_intercept_um', 'axis_tick_rmse_um', 'render_dpi', 'extraction_method']
+  davenport_fig5_support_permeability_wpd.csv  rows=4  tag=A2
+      dataset_id: ['A2_related_PSF_support_not_A1']
+      cols: ['source_doi', 'source_pdf', 'source_pdf_sha256', 'source_figure', 'source_pdf_page', 'render_dpi', 'dataset_id', 'membrane', 'layer', 'series', 'compaction_pressure_bar', 'pressure_label', 'support_measurement_pressure_bar', 'compaction_duration_h', 'support_permeability_mean_digitized_LMH_bar', 'sd_digitized_from_errorbar_LMH_bar', 'errorbar_upper_digitized_LMH_bar', 'errorbar_lower_digitized_LMH_bar', 'digitization_uncertainty_LMH_bar', 'reported_sample_count', 'marker_x_px_page_400dpi', 'marker_y_px_page_400dpi', 'errorbar_upper_cap_y_px_page_400dpi', 'errorbar_lower_cap_y_px_page_400dpi', 'axis_fit_slope_LMH_bar_per_px', 'axis_fit_intercept_LMH_bar', 'axis_tick_rmse_LMH_bar', 'extraction_method', 'notes']
+  model_equations_register.csv  rows=24  tag=unlabelled
+      dataset_id: (none)
+      cols: ['source_doi', 'model', 'eq_id', 'expression_ascii', 'meaning', 'classification', 'location']
+  path_model_comparison.csv  rows=9  tag=unlabelled
+      dataset_id: (none)
+      cols: ['source', 'pressure_bar', 'eps_s', 'H_aspect', 'path_penalty', 'eps_method']
+  source_discrepancies.csv  rows=9  tag=unlabelled
+      dataset_id: (none)
+      cols: ['source_doi', 'item', 'printed_in_source', 'cross_check', 'assessment', 'location']
+  wu2025.csv  rows=53  tag=unlabelled
+      dataset_id: ['Wu2025']
+      cols: ['source_doi', 'dataset_id', 'membrane', 'layer', 'geometry', 'pressure_hydraulic_bar', 'TMP_bar', 'osmotic_bar', 'temperature_C', 'duration_s', 'quantity', 'value', 'unit', 'uncertainty_SD', 'sample_count', 'classification', 'figure_or_table', 'pdf_page', 'extraction_method']
+  xu2024_model_parameters.csv  rows=69  tag=unlabelled
+      dataset_id: ['Xu2024']
+      cols: ['source_doi', 'dataset_id', 'membrane', 'layer', 'geometry', 'pressure_hydraulic_bar', 'TMP_bar', 'osmotic_bar', 'temperature_C', 'duration_s', 'quantity', 'value', 'unit', 'uncertainty_SD', 'sample_count', 'classification', 'figure_or_table', 'pdf_page', 'extraction_method']
+
+[2] TIER 1 BLOCKED — no explicitly A2-labelled table carries
+    pressure + A_obs + dx_eff + dx.
+    Unlabelled files are NOT eligible until A2 provenance is established.
+    Required source: Davenport 2020 Table 1 (A2, Sepro PS20 TFC).

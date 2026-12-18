@@ -1,0 +1,166 @@
+{
+  "rows": [
+    {
+      "id": "K1",
+      "check": "det(F_v)=1 (isochoric)",
+      "status": "PASS",
+      "detail": "max dev 2.220e-16"
+    },
+    {
+      "id": "K2",
+      "check": "F_v anisotropic diag(e^-ev/2,e^-ev/2,e^ev)",
+      "status": "PASS",
+      "detail": "lat 0.980199 ax 1.040811"
+    },
+    {
+      "id": "E1",
+      "check": "Psi = Psi0(sF;eq)+Psi0(sF Fv^-1;neq)+H_c k^2/2",
+      "status": "PASS",
+      "detail": "rel 0.000e+00"
+    },
+    {
+      "id": "E2",
+      "check": "P = s[P_eq + P_neq Fv^-T] = dPsi/dF",
+      "status": "PASS",
+      "detail": "rel 6.949e-16"
+    },
+    {
+      "id": "E3",
+      "check": "confined P33 axial pull-back e^-ev",
+      "status": "PASS",
+      "detail": "abs 0.000e+00"
+    },
+    {
+      "id": "E4",
+      "check": "confined P11 lateral pull-back e^{+ev/2}",
+      "status": "PASS",
+      "detail": "abs 0.000e+00"
+    },
+    {
+      "id": "E5",
+      "check": "M_eq=Fbar^T P_eq ; M_neq=Fe^T P_neq",
+      "status": "PASS",
+      "detail": "abs 0.000e+00"
+    },
+    {
+      "id": "E6",
+      "check": "A_kappa = -dPsi/dkappa",
+      "status": "PASS",
+      "detail": "rel 1.131e-15 [complex-step]"
+    },
+    {
+      "id": "M1",
+      "check": "ev_dot = (M33-M11)/(3 eta_D)",
+      "status": "PASS",
+      "detail": "got -8.466263e-04 pred -8.466263e-04"
+    },
+    {
+      "id": "M2",
+      "check": "D_v = (M33-M11)^2/(3 eta_D) >= 0",
+      "status": "PASS",
+      "detail": "2.150328e+02 = 2.150328e+02"
+    },
+    {
+      "id": "M3",
+      "check": "ev_dot vanishes when mu_neq=0",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "id": "M4",
+      "check": "hydrostatic M_neq does not drive flow",
+      "status": "PASS",
+      "detail": "|dev| 2.328e-10"
+    },
+    {
+      "id": "M5",
+      "check": "ACTIVE D_k = eta_k kdot^2/(1-k/kmax) > 0",
+      "status": "PASS",
+      "detail": "lam=0.99 D=2.8612e+01 id=2.8612e+01"
+    },
+    {
+      "id": "N1",
+      "check": "rejects dt < 0",
+      "status": "PASS",
+      "detail": "RuntimeError"
+    },
+    {
+      "id": "N2",
+      "check": "dt=0 = frozen-internal elastic predictor",
+      "status": "PASS",
+      "detail": "ev 0.020000 k 0.030000 rn 3.33e-17"
+    },
+    {
+      "id": "N3",
+      "check": "kappa monotone under increasing load",
+      "status": "PASS",
+      "detail": "k=0.0073,0.0261,0.0524,0.0829,0.1174,0.1553"
+    },
+    {
+      "id": "N4",
+      "check": "kappa_n <= kappa <= kmax",
+      "status": "PASS",
+      "detail": "max 0.155320 <= 0.5"
+    },
+    {
+      "id": "N5",
+      "check": "returns iters + scaled residual",
+      "status": "PASS",
+      "detail": "iters 6 rn 1.388e-17"
+    },
+    {
+      "id": "N6",
+      "check": "zero-stress freezing",
+      "status": "PASS",
+      "detail": "0.155320 -> 0.155320"
+    },
+    {
+      "id": "N7",
+      "check": "strain_tangent vs independent FD (P33 via _state)",
+      "status": "PASS",
+      "detail": "rel 4.365e-11"
+    },
+    {
+      "id": "C1",
+      "check": "p_M != P_applied",
+      "status": "PASS",
+      "detail": "ratio 0.075013"
+    },
+    {
+      "id": "C2",
+      "check": "small-strain ratio = (Lam+2mu/3)/(Lam+2mu)",
+      "status": "PASS",
+      "detail": "live 0.809516 theory 0.809524"
+    },
+    {
+      "id": "C3",
+      "check": "p_M/P_app state-dependent on admissible path",
+      "status": "PASS",
+      "detail": "0.37015..0.74967"
+    },
+    {
+      "id": "C4",
+      "check": "p_M > 0 throughout compressive path",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "id": "S.verify_viscoelastic",
+      "check": "tests/verify_viscoelastic.py",
+      "status": "PASS",
+      "detail": "exit 0"
+    },
+    {
+      "id": "S.verify_compaction",
+      "check": "tests/verify_compaction.py",
+      "status": "PASS",
+      "detail": "exit 0"
+    }
+  ],
+  "counts": {
+    "pass": 26,
+    "fail": 0,
+    "not_run": 0
+  },
+  "critical_failures": []
+}

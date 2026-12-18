@@ -1,0 +1,4 @@
+parameter,value,unit
+M_conf,4222222.222222222,Pa
+H_c,100000.0,Pa
+kappa_max,0.9,-

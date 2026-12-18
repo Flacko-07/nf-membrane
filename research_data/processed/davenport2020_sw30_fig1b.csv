@@ -1,0 +1,5 @@
+source_doi,dataset_id,membrane,layer,geometry,pressure_hydraulic_bar,TMP_bar,osmotic_bar,temperature_C,duration_s,quantity,value,unit,uncertainty_SD,sample_count,classification,figure_or_table,pdf_page,extraction_method
+10.1016/j.memsci.2020.118268,A1,SW30-XLE PA/PSf,composite,planar,70,70,0,25,3600,steady_water_permeance,5.555555556e-12,m/(s.Pa),SD_error_bars,n>=3,direct_measurement,Fig 1B + Abstract,pending,prose_open_manuscript
+10.1016/j.memsci.2020.118268,A1,SW30-XLE PA/PSf,composite,planar,150,150,0,25,3600,steady_water_permeance,3.611111111e-12,m/(s.Pa),SD_error_bars,n>=3,direct_measurement,Fig 1B + Abstract,pending,prose_open_manuscript
+10.1016/j.memsci.2020.118268,A1,SW30-XLE PA/PSf,support,planar,0,0,0,25,0,cross_section_thickness,6.3e-05,m,,,direct_measurement,Fig 1C; Sec 3.1.2,pending,prose_open_manuscript
+10.1016/j.memsci.2020.118268,A1,SW30-XLE PA/PSf,support,planar,150,150,0,25,3600,cross_section_thickness,2.6e-05,m,,,direct_measurement,Fig 1G; Sec 3.1.2,pending,prose_open_manuscript

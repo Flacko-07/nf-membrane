@@ -1,0 +1,52 @@
+{
+  "rows": [
+    {
+      "id": "A8",
+      "check": "P11 = s[(P_eq)11 + e^{+ev/2}(P_neq)11]",
+      "status": "PASS",
+      "detail": "pred=1.476171e+05 got=1.476171e+05 rel=0.00e+00"
+    },
+    {
+      "id": "A8b",
+      "check": "Fv^-T = diag(e^{ev/2},e^{ev/2},e^{-ev})",
+      "status": "PASS",
+      "detail": "lat=1.020201 ax=0.960789"
+    },
+    {
+      "id": "A7b",
+      "check": "P33 via pk1_full matches analytic",
+      "status": "PASS",
+      "detail": "pred=-4.187947e+05 got=-4.187947e+05"
+    },
+    {
+      "id": "B7",
+      "check": "strain_tangent vs independent FD",
+      "status": "FAIL",
+      "detail": "P33 slot=0 FD=6.285444e-03 tan=2.188033e+07 rel=1.00e+00"
+    },
+    {
+      "id": "B9a-neg",
+      "check": "rejects dt < 0",
+      "status": "PASS",
+      "detail": "RuntimeError"
+    },
+    {
+      "id": "B9a-zero",
+      "check": "dt=0 semantics = frozen-internal elastic predictor",
+      "status": "PASS",
+      "detail": "ev 0.02->0.020000, k 0.03->0.030000, rn=3.33e-17"
+    },
+    {
+      "id": "C3a",
+      "check": "D_k = A_k*kdot = eta_k*kdot^2/(1-k/kmax) > 0 (active)",
+      "status": "PASS",
+      "detail": "lam=0.99 A=1.6915e+05 kdot=1.6915e-04 D=2.8612e+01 id=2.8612e+01"
+    },
+    {
+      "id": "C6c",
+      "check": "p_M/P_app is state-dependent (no single conversion factor)",
+      "status": "PASS",
+      "detail": "range -200.02810 .. 0.80871 over 42 states"
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+source_doi,model,eq_id,expression_ascii,meaning,classification,location
+10.1021/acs.est.4c01639,Xu2024_KV,12,1-phi_f(t)=[1-phi_f(0)]/[1-eps(t)]^(1-2nu),foam porosity vs strain,derived,SI eq 12
+10.1021/acs.est.4c01639,Xu2024_KV,16,D_sp(t)=D0+D_KV[1-exp(-t/tau)]+t/eta0,full solid-polymer creep compliance,constitutive,SI eq 16
+10.1021/acs.est.4c01639,Xu2024_KV,17,D_sp(t)=D_KV[1-exp(-t/tau)],D0 and dashpot DROPPED -> pure Kelvin-Voigt,constitutive_assumption,SI eq 17
+10.1021/acs.est.4c01639,Xu2024_KV,18,E_fp/E_sp=C1*(rho_fp/rho_sp)^2,Gibson-Ashby foam modulus scaling,constitutive,SI eq 18
+10.1021/acs.est.4c01639,Xu2024_KV,20,D_fp(t)=D_sp(t)[1-phi_f(0)]^-2[1-eps(t)]^(2-4nu),foam compliance,derived,SI eq 20
+10.1021/acs.est.4c01639,Xu2024_KV,22,eps(t)/sigma=D_sp(t)[1-phi_f(0)]^-2[1-eps(t)]^(2-4nu),implicit strain equation,governing,SI eq 22
+10.1021/acs.est.4c01639,Xu2024_KV,27,D_m=D_fp/[1-phi_cp(0)(tau_m-1)/tau_m],Handge tortuosity correction,constitutive,SI eq 27
+10.1021/acs.est.4c01639,Xu2024_KV,28,phi_cp(t)=1-[1-phi_cp(0)][1-D_fp*sigma]^(1-2nu)/[1-D_m*sigma],cylindrical pore fraction,governing,SI eq 28
+10.1021/acs.est.4c01639,Xu2024_KV,force_balance,sigma=dP/(1-phi_cp),support stress amplification,derived,SI S1.2
+10.1021/acs.est.4c01639,Xu2024_KV,29,"P_cp,i=r_i^2/(8mu)",Hagen-Poiseuille cylindrical pore,transport,SI eq 29
+10.1021/acs.est.4c01639,Xu2024_KV,30,P_fp=A_fp*d_fp^2*phi_f^3,Brace foam permeability,transport,SI eq 30
+10.1021/acs.est.4c01639,Xu2024_KV,34,R_Wi=h_Ai/P_Ai+h_Fi/P_Fi+h_CPi/P_CPi,resistance in series along MRTP,transport,SI eq 34
+10.1021/acs.est.4c01639,Xu2024_KV,42,J_W=(1/n)*sum(J_Wi),Monte Carlo flux average,transport,SI eq 42
+10.1021/acs.est.4c01639,Xu2024_KV,RECOVERABILITY,"sigma->0 => eps->0 => phi_f->phi_f(0), phi_cp->phi_cp(0)",NO permanent set: model fully recovers on unloading,derived_check,"eqs 12,22,28"
+10.1021/acs.est.6c02708,Danalou2026_coupled,S8,Permeance ~ S/delta,area-index over thickness scaling,transport,SI S4.1
+10.1021/acs.est.6c02708,Danalou2026_coupled,S9,R_nodule=delta_wall/(P_PA*S_nodule_1),single nodule wall resistance,transport,SI S4.2
+10.1021/acs.est.6c02708,Danalou2026_coupled,S10,R_pore=8*mu*L/(pi*r_p^4),single support pore resistance,transport,SI S4.2
+10.1021/acs.est.6c02708,Danalou2026_coupled,S12,A_smooth=(P_PA/delta_smooth)*S_smooth*K(eps_s),smooth path w/ Ramon-Hoek penalty,transport,SI S4.3
+10.1021/acs.est.6c02708,Danalou2026_coupled,S13,A_nodule=(P_PA/delta_wall)*S_nodule,"nodule path, NO K penalty",transport,SI S4.3
+10.1021/acs.est.6c02708,Danalou2026_coupled,S14,1/A_TFC=1/A_PA+1/A_Support_SC,series composite,transport,SI S4.3
+10.1021/acs.est.6c02708,Danalou2026_coupled,S15,1/A_closed1=1/A_nodule1+1/A_smoothbase1,disconnected nodule series path,transport,SI S4.5
+10.1021/acs.est.6c02708,Danalou2026_coupled,S18,N_nodules=S_nodule/S_nodule_1,nodule number density,derived,SI S4.5
+10.1021/acs.est.6c02708,Danalou2026_coupled,S19,A_PA_eff=A_smooth+N[(1-Q)A_nodule1+Q*A_closed1],Q-weighted PA permeance,transport,SI S4.5
+10.1021/acs.est.6c02708,Danalou2026_coupled,S20,1/A_TFC_Q=1/A_PA_eff+1/A_Support_SC,composite with disconnection,transport,SI S4.5

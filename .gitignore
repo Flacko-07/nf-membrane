@@ -1,0 +1,12 @@
+# Machine-generated Python files
+__pycache__/
+*.py[cod]
+
+# Copyrighted source articles; retain stable URLs and SHA-256 provenance instead
+research_data/raw/*.pdf
+
+# Generated review archives and local recovery bundles
+*.zip
+
+# Windows download markers
+*Zone.Identifier*

@@ -1,0 +1,2 @@
+A1 transport validation BLOCKED due to lack of A1 support transport data.
+Fig 5 and Table 1 belong to A2 (Sepro PS20).

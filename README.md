@@ -1,0 +1,66 @@
+# NF_MEMBRANE research project
+
+This repository studies pressure driven compaction in thin film composite reverse
+osmosis membranes. Its active computational engine is the finite strain hyperelastic,
+Maxwell and compaction implementation under `core/`, assembled in `membrane/`. The
+experimental record keeps Davenport A1 (commercial SW30-XLE) separate from A2
+(laboratory PA/PSf on Sepro PS20).
+
+## Start here
+
+- [Final research report](docs/FINAL_RESEARCH_REPORT.md): current findings, evidence
+  classes, limitations and next experiments.
+- [Source traceability](docs/SOURCE_TRACEABILITY.md): primary sources, equations and
+  dataset mappings.
+- [Constitutive equation audit](docs/M9_EQUATION_AUDIT.md): derivation to implementation
+  checks.
+- [Dataset pairing audit](docs/M9_10_DATASET_PAIRING_AUDIT.md): A1/A2 separation.
+- [Source register](research_data/literature/source_register.csv): literature and access.
+
+The M9.15 report at `docs/M9_FINAL_REPORT.md` is retained as the detailed audit log.
+Its amendment history is subordinate to the consolidated report above where wording
+differs. Rejected foam implementations remain under `prototype/quarantine/` and are not
+part of the active API.
+
+## Reproduce the verification
+
+The verified environment for this checkout is Python 3.14.5 with NumPy 2.4.4.
+Install the declared runtime dependency, then run the exact verification entry points:
+
+```powershell
+py -3.14 -m pip install -r requirements.txt
+py -3.14 tests/verify_core.py
+py -3.14 tests/verify_viscoelastic.py
+py -3.14 tests/verify_compaction.py
+py -3.14 tests/verify_layered.py
+py -3.14 tests/verify_membrane_base.py
+py -3.14 benchmarks/verify_m9_final.py
+py -3.14 benchmarks/check_m9_manifest.py
+```
+
+For A2 transport results, run `benchmarks/calibration/a2_tier2_integration.py`,
+`a2_tier2_assessment.py`, `a2_predictive_test.py` and `a2_null_comparison.py` from the
+repository root. The benchmark scripts document their inputs and write reproducible
+CSV records under `results/calibration/`.
+
+Regenerate the unified, provenance-rich A1/A2 long-form data table with
+`py -3.14 benchmarks/build_davenport_canonical.py`. It combines the original digitized
+and transcribed source tables without changing measurements and preserves state,
+uncertainty type, units and per-row source information.
+
+## Evidence boundary
+
+The constitutive identities and numerical contracts are verified against analytical or
+independent numerical checks. A2's path length is reconstructed from published inputs
+using Ramon et al.'s approximate square array equation and predicts held out A2
+permeance rows from one calibration point. Davenport's effective thickness is itself
+calculated, so this is not independent experimental validation. The coupled quantitative
+A1 mechanics transport model remains unvalidated because the study does not report the
+isolated SW30 support properties it would require.
+
+The Davenport supplementary information was not recovered. The source register and
+SHA-256 records are under `research_data/`; the original papers are not tracked in this
+public repository. Generated ZIP bundles and local recovery archives are also excluded
+from version control. Rebuild the transferable review bundle locally with
+`py -3.14 benchmarks/make_project_review_bundle.py`; use `--with-pdfs` only when making
+a private local bundle from legally obtained source copies.

@@ -1,0 +1,70 @@
+source_doi,dataset_id,membrane,layer,geometry,pressure_hydraulic_bar,TMP_bar,osmotic_bar,temperature_C,duration_s,quantity,value,unit,uncertainty_SD,sample_count,classification,figure_or_table,pdf_page,extraction_method
+10.1021/acs.est.4c01639,Xu2024,NF-90,support,planar,,,,,,phi_cp0,0.1,fraction,,,structural_input,Table S1,S18,direct_table_user_uploaded_PDF
+10.1021/acs.est.4c01639,Xu2024,SW-30,support,planar,,,,,,phi_cp0,0.1,fraction,,,structural_input,Table S1,S18,direct_table_user_uploaded_PDF
+10.1021/acs.est.4c01639,Xu2024,baseline,support,planar,,,,,,phi_cp0,0.1,fraction,,,structural_input,Table S1,S18,direct_table_user_uploaded_PDF
+10.1021/acs.est.4c01639,Xu2024,NF-90,support,planar,,,,,,r_avg_cylindrical_pore,1e-05,m,,,structural_input,Table S1,S18,direct_table_user_uploaded_PDF
+10.1021/acs.est.4c01639,Xu2024,SW-30,support,planar,,,,,,r_avg_cylindrical_pore,1e-05,m,,,structural_input,Table S1,S18,direct_table_user_uploaded_PDF
+10.1021/acs.est.4c01639,Xu2024,baseline,support,planar,,,,,,r_avg_cylindrical_pore,1e-05,m,,,structural_input,Table S1,S18,direct_table_user_uploaded_PDF
+10.1021/acs.est.4c01639,Xu2024,NF-90,support,planar,,,,,,phi_f0_foam_porosity,0.6,fraction,,,structural_input,Table S1,S18,direct_table_user_uploaded_PDF
+10.1021/acs.est.4c01639,Xu2024,SW-30,support,planar,,,,,,phi_f0_foam_porosity,0.6,fraction,,,structural_input,Table S1,S18,direct_table_user_uploaded_PDF
+10.1021/acs.est.4c01639,Xu2024,baseline,support,planar,,,,,,phi_f0_foam_porosity,0.6,fraction,,,structural_input,Table S1,S18,direct_table_user_uploaded_PDF
+10.1021/acs.est.4c01639,Xu2024,NF-90,support,planar,,,,,,phi_t0_total_porosity,0.64,fraction,,,structural_input,Table S1,S18,direct_table_user_uploaded_PDF
+10.1021/acs.est.4c01639,Xu2024,SW-30,support,planar,,,,,,phi_t0_total_porosity,0.64,fraction,,,structural_input,Table S1,S18,direct_table_user_uploaded_PDF
+10.1021/acs.est.4c01639,Xu2024,baseline,support,planar,,,,,,phi_t0_total_porosity,0.64,fraction,,,structural_input,Table S1,S18,direct_table_user_uploaded_PDF
+10.1021/acs.est.4c01639,Xu2024,NF-90,support,planar,,,,,,foam_cell_diameter_d0,1e-07,m,,,structural_input_estimated,Table S1,S18,direct_table_user_uploaded_PDF
+10.1021/acs.est.4c01639,Xu2024,SW-30,support,planar,,,,,,foam_cell_diameter_d0,1e-07,m,,,structural_input_estimated,Table S1,S18,direct_table_user_uploaded_PDF
+10.1021/acs.est.4c01639,Xu2024,baseline,support,planar,,,,,,foam_cell_diameter_d0,1e-07,m,,,structural_input_estimated,Table S1,S18,direct_table_user_uploaded_PDF
+10.1021/acs.est.4c01639,Xu2024,NF-90,support,planar,,,,,,support_thickness_L_incl_PET,0.0002,m,,,structural_input,Table S1,S18,direct_table_user_uploaded_PDF
+10.1021/acs.est.4c01639,Xu2024,SW-30,support,planar,,,,,,support_thickness_L_incl_PET,0.0002,m,,,structural_input,Table S1,S18,direct_table_user_uploaded_PDF
+10.1021/acs.est.4c01639,Xu2024,baseline,support,planar,,,,,,support_thickness_L_incl_PET,0.0002,m,,,structural_input,Table S1,S18,direct_table_user_uploaded_PDF
+10.1021/acs.est.4c01639,Xu2024,NF-90,support,planar,,,,,,poisson_ratio_nu,0.05,-,,,structural_input,Table S1,S18,direct_table_user_uploaded_PDF
+10.1021/acs.est.4c01639,Xu2024,SW-30,support,planar,,,,,,poisson_ratio_nu,0.05,-,,,structural_input,Table S1,S18,direct_table_user_uploaded_PDF
+10.1021/acs.est.4c01639,Xu2024,baseline,support,planar,,,,,,poisson_ratio_nu,0.05,-,,,structural_input,Table S1,S18,direct_table_user_uploaded_PDF
+10.1021/acs.est.4c01639,Xu2024,NF-90,support,planar,,,,,,active_layer_thickness_h,2e-07,m,,,structural_input,Table S1,S18,direct_table_user_uploaded_PDF
+10.1021/acs.est.4c01639,Xu2024,SW-30,support,planar,,,,,,active_layer_thickness_h,2e-07,m,,,structural_input,Table S1,S18,direct_table_user_uploaded_PDF
+10.1021/acs.est.4c01639,Xu2024,baseline,support,planar,,,,,,active_layer_thickness_h,2e-07,m,,,structural_input,Table S1,S18,direct_table_user_uploaded_PDF
+10.1021/acs.est.4c01639,Xu2024,NF-90,support,planar,,,,,,creep_compliance_Dkv,6.4e-08,Pa^-1,,,fitted,Table S1,S18,direct_table_user_uploaded_PDF
+10.1021/acs.est.4c01639,Xu2024,SW-30,support,planar,,,,,,creep_compliance_Dkv,3.3e-08,Pa^-1,,,fitted,Table S1,S18,direct_table_user_uploaded_PDF
+10.1021/acs.est.4c01639,Xu2024,baseline,support,planar,,,,,,creep_compliance_Dkv,5e-08,Pa^-1,,,fitted,Table S1,S18,direct_table_user_uploaded_PDF
+10.1021/acs.est.4c01639,Xu2024,NF-90,support,planar,,,,,,response_time_tau0,1500,s,,,fitted,Table S1,S18,direct_table_user_uploaded_PDF
+10.1021/acs.est.4c01639,Xu2024,SW-30,support,planar,,,,,,response_time_tau0,200,s,,,fitted,Table S1,S18,direct_table_user_uploaded_PDF
+10.1021/acs.est.4c01639,Xu2024,baseline,support,planar,,,,,,response_time_tau0,1800,s,,,fitted,Table S1,S18,direct_table_user_uploaded_PDF
+10.1021/acs.est.4c01639,Xu2024,NF-90,support,planar,,,,,,foam_density_modulus_C1,1,-,,,structural_input,Table S1,S18,direct_table_user_uploaded_PDF
+10.1021/acs.est.4c01639,Xu2024,SW-30,support,planar,,,,,,foam_density_modulus_C1,1,-,,,structural_input,Table S1,S18,direct_table_user_uploaded_PDF
+10.1021/acs.est.4c01639,Xu2024,baseline,support,planar,,,,,,foam_density_modulus_C1,1,-,,,structural_input,Table S1,S18,direct_table_user_uploaded_PDF
+10.1021/acs.est.4c01639,Xu2024,NF-90,support,planar,,,,,,active_layer_permeance_Pa_over_h,6,LMH/bar,,,input,Table S1,S18,direct_table_user_uploaded_PDF
+10.1021/acs.est.4c01639,Xu2024,SW-30,support,planar,,,,,,active_layer_permeance_Pa_over_h,1.32,LMH/bar,,,input,Table S1,S18,direct_table_user_uploaded_PDF
+10.1021/acs.est.4c01639,Xu2024,baseline,support,planar,,,,,,active_layer_permeance_Pa_over_h,1,LMH/bar,,,input,Table S1,S18,direct_table_user_uploaded_PDF
+10.1021/acs.est.4c01639,Xu2024,NF-90,support,planar,,,,,,foam_permeability_coeff_Afp,1,-,,,estimated,Table S1,S18,direct_table_user_uploaded_PDF
+10.1021/acs.est.4c01639,Xu2024,SW-30,support,planar,,,,,,foam_permeability_coeff_Afp,1,-,,,estimated,Table S1,S18,direct_table_user_uploaded_PDF
+10.1021/acs.est.4c01639,Xu2024,baseline,support,planar,,,,,,foam_permeability_coeff_Afp,1,-,,,estimated,Table S1,S18,direct_table_user_uploaded_PDF
+10.1021/acs.est.4c01639,Xu2024,baseline,support,planar,,,,,,MC_convergence_n36_relative_permeance,0.7333,-,4.17,,numerical_convergence,Table S2,S19,direct_table_user_uploaded_PDF
+10.1021/acs.est.4c01639,Xu2024,baseline,support,planar,,,,,,MC_convergence_n100_relative_permeance,0.7182,-,2.66,,numerical_convergence,Table S2,S19,direct_table_user_uploaded_PDF
+10.1021/acs.est.4c01639,Xu2024,baseline,support,planar,,,,,,MC_convergence_n400_relative_permeance,0.7039,-,1.24,,numerical_convergence,Table S2,S19,direct_table_user_uploaded_PDF
+10.1021/acs.est.4c01639,Xu2024,baseline,support,planar,,,,,,MC_convergence_n1024_relative_permeance,0.699,-,0.75,,numerical_convergence,Table S2,S19,direct_table_user_uploaded_PDF
+10.1021/acs.est.4c01639,Xu2024,baseline,support,planar,,,,,,MC_convergence_n4096_relative_permeance,0.6952,-,0.36,,numerical_convergence,Table S2,S19,direct_table_user_uploaded_PDF
+10.1021/acs.est.4c01639,Xu2024,baseline,support,planar,,,,,,MC_convergence_n10000_relative_permeance,0.6938,-,0.22,,numerical_convergence,Table S2,S19,direct_table_user_uploaded_PDF
+10.1021/acs.est.4c01639,Xu2024,baseline,support,planar,,,,,,MC_convergence_n40000_relative_permeance,0.6925,-,0.1,,numerical_convergence,Table S2,S19,direct_table_user_uploaded_PDF
+10.1021/acs.est.4c01639,Xu2024,baseline,support,planar,,,,,,MC_convergence_n1000000_relative_permeance,0.6916,-,0,,numerical_convergence,Table S2,S19,direct_table_user_uploaded_PDF
+10.1021/acs.est.4c01639,Xu2024,TFC generic,support/active,planar,,,,,,P_cp_cylindrical_pore,50 to 1.3e5,L m^-1 h^-1 bar^-1,,,derived_range,Table S3,S20,direct_table_user_uploaded_PDF
+10.1021/acs.est.4c01639,Xu2024,TFC generic,support/active,planar,,,,,,P_fp_foam_polymer,7.8e-6 to 7.8e-2,L m^-1 h^-1 bar^-1,,,derived_range,Table S3,S20,direct_table_user_uploaded_PDF
+10.1021/acs.est.4c01639,Xu2024,TFC generic,support/active,planar,,,,,,P_a_active_layer,2e-7 to 1e-6,L m^-1 h^-1 bar^-1,,,derived_range,Table S3,S20,direct_table_user_uploaded_PDF
+10.1021/acs.est.4c01639,Xu2024,EPS2,support,planar,,,,,,fitted_creep_compliance_Dkv,2.5e-08,Pa^-1,,,fitted,Fig S5/S6c,S22-S23,direct_table_user_uploaded_PDF
+10.1021/acs.est.4c01639,Xu2024,EPS2,support,planar,,,,,,fitted_response_time_tau0,36000,s,,,fitted,Fig S5/S6c,S22-S23,direct_table_user_uploaded_PDF
+10.1021/acs.est.4c01639,Xu2024,EPS2,support,planar,,,,,,source_structural_params,phi_cp=0.189;L=27.5um;permeance=3.72,metadata,,,structural_input,Fig S5/S6c,S22-S23,direct_table_user_uploaded_PDF
+10.1021/acs.est.4c01639,Xu2024,SWC4,support,planar,,,,,,fitted_creep_compliance_Dkv,2.5e-08,Pa^-1,,,fitted,Fig S5/S6c,S22-S23,direct_table_user_uploaded_PDF
+10.1021/acs.est.4c01639,Xu2024,SWC4,support,planar,,,,,,fitted_response_time_tau0,36000,s,,,fitted,Fig S5/S6c,S22-S23,direct_table_user_uploaded_PDF
+10.1021/acs.est.4c01639,Xu2024,SWC4,support,planar,,,,,,source_structural_params,phi_cp=0.128;L=40um;permeance=1.42,metadata,,,structural_input,Fig S5/S6c,S22-S23,direct_table_user_uploaded_PDF
+10.1021/acs.est.4c01639,Xu2024,NF-270,support,planar,,,,,,fitted_creep_compliance_Dkv,5e-08,Pa^-1,,,fitted,Fig S5/S6c,S22-S23,direct_table_user_uploaded_PDF
+10.1021/acs.est.4c01639,Xu2024,NF-270,support,planar,,,,,,fitted_response_time_tau0,600,s,,,fitted,Fig S5/S6c,S22-S23,direct_table_user_uploaded_PDF
+10.1021/acs.est.4c01639,Xu2024,NF-270,support,planar,,,,,,source_structural_params,15bar;tau0=10min,metadata,,,structural_input,Fig S5/S6c,S22-S23,direct_table_user_uploaded_PDF
+10.1021/acs.est.4c01639,Xu2024,baseline,support,planar,,,,,,TMP_range_NF90,"10,20,30",bar,,,experimental_condition,Table S1 / Fig 3 / SI eq16-17,S18,direct_table_user_uploaded_PDF
+10.1021/acs.est.4c01639,Xu2024,baseline,support,planar,,,,,,TMP_range_SW30,30-110,bar,,,experimental_condition,Table S1 / Fig 3 / SI eq16-17,S18,direct_table_user_uploaded_PDF
+10.1021/acs.est.4c01639,Xu2024,baseline,support,planar,,,,,,TMP_baseline,50,bar,,,experimental_condition,Table S1 / Fig 3 / SI eq16-17,S18,direct_table_user_uploaded_PDF
+10.1021/acs.est.4c01639,Xu2024,baseline,support,planar,,,,,,interface_layer_thickness,<2h ~400nm,metadata,,,model_derived,Table S1 / Fig 3 / SI eq16-17,S18,direct_table_user_uploaded_PDF
+10.1021/acs.est.4c01639,Xu2024,baseline,support,planar,,,,,,interface_layer_resistance_share_at_50bar,1pct_to_30pct,metadata,,,model_derived,Table S1 / Fig 3 / SI eq16-17,S18,direct_table_user_uploaded_PDF
+10.1021/acs.est.4c01639,Xu2024,baseline,support,planar,,,,,,optimal_phi_f0,0.73,metadata,,,model_derived,Table S1 / Fig 3 / SI eq16-17,S18,direct_table_user_uploaded_PDF
+10.1021/acs.est.4c01639,Xu2024,baseline,support,planar,,,,,,MODEL_FORM_kelvin_voigt_recoverable,SI_eq16-17_drop_D0_and_dashpot;sigma->0_gives_eps->0_and_porosity_recovery_NO_permanent_set,metadata,,,model_form_verified,Table S1 / Fig 3 / SI eq16-17,S18,direct_table_user_uploaded_PDF
+10.1021/acs.est.4c01639,Xu2024,baseline,support,planar,,,,,,DISCREPANCY_tau0_baseline,main_text_15min(900s)_vs_TableS1_1800s,metadata,,,discrepancy_flag,Table S1 / Fig 3 / SI eq16-17,S18,direct_table_user_uploaded_PDF
+10.1021/acs.est.4c01639,Xu2024,baseline,support,planar,,,,,,SOURCE_ERROR_compliance_direction,text_says_stiffer_with_larger_Dkv;Dkv_is_compliance_so_larger=softer,metadata,,,discrepancy_flag,Table S1 / Fig 3 / SI eq16-17,S18,direct_table_user_uploaded_PDF
+10.1021/acs.est.4c01639,Xu2024,baseline,support,planar,,,,,,DISCREPANCY_validation_range,Fig3_text_70bar_vs_TableS1_SW30_30-110bar,metadata,,,discrepancy_flag,Table S1 / Fig 3 / SI eq16-17,S18,direct_table_user_uploaded_PDF

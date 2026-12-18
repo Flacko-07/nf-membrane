@@ -1,0 +1,70 @@
+==============================================================================
+M9 live-source audit: provenance checks + existing M3/M4 verification
+Repository root: /home/nflacko/nf_membrane
+No source files will be modified.
+==============================================================================
+
+[1] Live source inventory
+  PRESENT  core/hyperelastic.py  sha256=2f0837f9cbec0463dff012b84cbf5b7e846aba69f364f33af6da9af42096ea77
+  PRESENT  core/viscoelastic.py  sha256=66f6e19bc32a2333e12e2f2f703738863f36846b411446d535e18c4c7431ef3c
+  PRESENT  core/visco_compaction.py  sha256=e18872f382739fe398191353635274ceac263ef13f01fe96205437644025728a
+PASS required source files present: all three source files found
+
+[2] Step-0 runtime and equation spot checks
+PASS 0.1/0.2 Fv form and isochoric determinant: max matrix error=0.000e+00; max |det(Fv)-1|=1.110e-16
+PASS 0.3 tensor Piola pull-back and P=dPsi/dF: formula abs err=0.000e+00; complex-step rel err=7.783e-16
+PASS 0.4/0.5 confined _state and rates reduction: worst absolute component difference=2.794e-09
+PASS 0.6 Newton non-convergence raises: _newton: no convergence, |R|=2.000e+00
+PASS 0.7 stress residual scaling: scaled P33 residual found
+
+[3] Maxwell branch exercise in existing tests
+PASS Maxwell branch active in tests/verify_viscoelastic.py: runtime P: mu_neq=1e+06 Pa; lam_neq=5e+06 Pa
+PASS Maxwell branch active in tests/verify_compaction.py: runtime P: mu_neq=1e+06 Pa; lam_neq=5e+06 Pa
+
+[4] Existing suite execution
+
+--- tests/verify_viscoelastic.py ---
+PASS  V1 elastic limits (mu_n=0; eta->inf)           |dP|=0.0e+00, rate0=0.0e+00, D0=0.0e+00, rate_frozen=1.8e-25
+PASS  V2 reference (P33=M=rate=D=0)                  all exactly 0
+PASS  V3 objectivity, M invariance+symmetry, D inv   max rel: psi=3.4e-15, P=6.0e-15, M=4.1e-15, D=3.8e-15, sym=5.9e-16
+PASS  V4 P = dPsi/dF at frozen F_v (cs)              max rel err=1.05e-15
+PASS  V5 discrete D>=0 + exact identity              min D=3.290e-03 W/m^3, identity rel=5.1e-14, total=9.746e+03 J/m^3
+PASS  V6 analytic relaxation (tau=eta/mu_n)          err dt=2/1/0.5: 1.27e-04/6.62e-05/3.59e-05; dt=0.1: 1.15e-05
+PASS  V7 full recovery after rest (15 tau)           ev_res=-1.49e-08, P33_res=2.972e-02 Pa, max|ev|=0.0565
+PASS  V8 algorithmic tangent vs FD (check only)      max rel err=9.26e-11
+PASS  V9 implicit-Euler order ~1                     observed orders: 1.02, 1.04, 1.10
+
+9/9 tests passed
+--- PASS: exit code 0 ---
+
+--- tests/verify_compaction.py ---
+PASS  C1 eta_k->inf == reversible model                max|dev diff|=7.81e-18, kappa=3.43e-23
+PASS  C2 reference state                               P33=0.0e+00, rates=(0.0e+00,-0.0e+00)
+PASS  C3 objectivity (psi,P,M,A,D) with kappa          max rel: psi=2.5e-15, P=3.9e-15, M=4.5e-15, A=7.8e-15, D=1.1e-14
+PASS  C4 P=dPsi/dF and A=-dPsi/dk (cs)                 stress rel=1.11e-15, force rel=6.32e-15
+PASS  C5 kappa monotone+bounded (3000 steps)           min dk=0.00e+00, max k=0.32997 <= 0.55962
+PASS  C6 kappa frozen at zero stress                   k=0.03594, max|dk| during rest=0.00e+00
+PASS  C7 Dv,Dk>=0 cycling + identity                   min Dv=0.00e+00, min Dk=-0.00e+00, ident=4.6e-14, Ek=3.440e+04 J/m^3
+PASS  C8 stress-free compacted state P=0               |P|=0.00e+00, A+H_c*k=0.00e+00
+PASS  C9 implicit-Euler order ~1 (kappa)               orders: 1.10, 1.22
+PASS  C10 algorithmic tangent vs FD (check)            max rel err=6.88e-11
+PASS  C11 confined relaxed target                      |ev-(2/3)ln lam|=2.80e-10, |P33|=7.51e-10 Pa
+
+11/11 tests passed
+--- PASS: exit code 0 ---
+
+[5] Summary
+PASS  required source files present: all three source files found
+PASS  0.1/0.2 Fv form and isochoric determinant: max matrix error=0.000e+00; max |det(Fv)-1|=1.110e-16
+PASS  0.3 tensor Piola pull-back and P=dPsi/dF: formula abs err=0.000e+00; complex-step rel err=7.783e-16
+PASS  0.4/0.5 confined _state and rates reduction: worst absolute component difference=2.794e-09
+PASS  0.6 Newton non-convergence raises: _newton: no convergence, |R|=2.000e+00
+PASS  0.7 stress residual scaling: scaled P33 residual found
+PASS  Maxwell branch active in tests/verify_viscoelastic.py: runtime P: mu_neq=1e+06 Pa; lam_neq=5e+06 Pa
+PASS  Maxwell branch active in tests/verify_compaction.py: runtime P: mu_neq=1e+06 Pa; lam_neq=5e+06 Pa
+PASS  tests/verify_viscoelastic.py: exit code 0
+PASS  tests/verify_compaction.py: exit code 0
+------------------------------------------------------------------------------
+Spot checks: 8/8 passed
+Suites: 2/2 passed
+All live-source spot checks and existing suites passed. Archived/live diff is still a separate provenance task.

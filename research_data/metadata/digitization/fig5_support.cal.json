@@ -1,0 +1,33 @@
+{
+  "figure": "Davenport_2020_Fig5",
+  "dataset": "A3_PSF_SUPPORT",
+  "pdf_page": 7,
+  "quantity": "support_layer_steady_state_water_permeability_coefficient",
+  "measurement_pressure_bar": 10,
+  "compaction_duration_hours": 1,
+  "x_axis": {
+    "scale": "linear",
+    "unit": "bar",
+    "anchor_values": [
+      0,
+      150
+    ]
+  },
+  "y_axis": {
+    "scale": "linear",
+    "side": "right",
+    "unit": "LMH/bar",
+    "anchor_values": [
+      0,
+      400
+    ]
+  },
+  "expected_pressure_bar": [
+    30,
+    70,
+    110,
+    150
+  ],
+  "series_color": "blue",
+  "extract_error_bars": true
+}

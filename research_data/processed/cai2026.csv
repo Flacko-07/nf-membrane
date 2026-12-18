@@ -1,0 +1,128 @@
+source_doi,dataset_id,membrane,layer,geometry,pressure_hydraulic_bar,TMP_bar,osmotic_bar,temperature_C,duration_s,quantity,value,unit,uncertainty_SD,sample_count,classification,figure_or_table,pdf_page,extraction_method
+10.1021/acs.est.5c15525,Cai2026,LBL (PSS/PAH)2.5 A HF NF,composite,hollow_fiber,5,,,,,water_flux,20.33,LMH,0.1,,direct_measurement,Table S2,SI 12,direct_table_user_uploaded_PDF
+10.1021/acs.est.5c15525,Cai2026,LBL (PSS/PAH)2.5 A HF NF,composite,hollow_fiber,5,,,,,saltwater_flux_MgCl2,19.75,LMH,0.3,,direct_measurement,Table S2,SI 12,direct_table_user_uploaded_PDF
+10.1021/acs.est.5c15525,Cai2026,LBL (PSS/PAH)2.5 A HF NF,composite,hollow_fiber,5,,,,,saltwater_flux_Na2SO4,25.75,LMH,0.9,,direct_measurement,Table S2,SI 12,direct_table_user_uploaded_PDF
+10.1021/acs.est.5c15525,Cai2026,LBL (PSS/PAH)2.5 A HF NF,composite,hollow_fiber,5,,,,,rejection_MgCl2,0.991,fraction,0.0032,,direct_measurement,Table S2,SI 12,direct_table_user_uploaded_PDF
+10.1021/acs.est.5c15525,Cai2026,LBL (PSS/PAH)2.5 A HF NF,composite,hollow_fiber,5,,,,,rejection_Na2SO4,0.209,fraction,0.002,,direct_measurement,Table S2,SI 12,direct_table_user_uploaded_PDF
+10.1021/acs.est.5c15525,Cai2026,LBL (PSS/PAH)2.5 A HF NF,composite,hollow_fiber,5,,,,,water_permeance,4.07,LMH/bar,0.02,,direct_measurement,Table S2,SI 12,direct_table_user_uploaded_PDF
+10.1021/acs.est.5c15525,Cai2026,LBL (PSS/PAH)2.5 A HF NF,composite,hollow_fiber,10,,,,,water_flux,43.12,LMH,0.29,,direct_measurement,Table S2,SI 12,direct_table_user_uploaded_PDF
+10.1021/acs.est.5c15525,Cai2026,LBL (PSS/PAH)2.5 A HF NF,composite,hollow_fiber,10,,,,,saltwater_flux_MgCl2,46.8,LMH,1.4,,direct_measurement,Table S2,SI 12,direct_table_user_uploaded_PDF
+10.1021/acs.est.5c15525,Cai2026,LBL (PSS/PAH)2.5 A HF NF,composite,hollow_fiber,10,,,,,saltwater_flux_Na2SO4,56.8,LMH,1,,direct_measurement,Table S2,SI 12,direct_table_user_uploaded_PDF
+10.1021/acs.est.5c15525,Cai2026,LBL (PSS/PAH)2.5 A HF NF,composite,hollow_fiber,10,,,,,rejection_MgCl2,0.996,fraction,0.003,,direct_measurement,Table S2,SI 12,direct_table_user_uploaded_PDF
+10.1021/acs.est.5c15525,Cai2026,LBL (PSS/PAH)2.5 A HF NF,composite,hollow_fiber,10,,,,,rejection_Na2SO4,0.234,fraction,0.0015,,direct_measurement,Table S2,SI 12,direct_table_user_uploaded_PDF
+10.1021/acs.est.5c15525,Cai2026,LBL (PSS/PAH)2.5 A HF NF,composite,hollow_fiber,10,,,,,water_permeance,4.31,LMH/bar,0.03,,direct_measurement,Table S2,SI 12,direct_table_user_uploaded_PDF
+10.1021/acs.est.5c15525,Cai2026,LBL (PSS/PAH)2.5 A HF NF,composite,hollow_fiber,15,,,,,water_flux,123.32,LMH,1.21,,direct_measurement,Table S2,SI 12,direct_table_user_uploaded_PDF
+10.1021/acs.est.5c15525,Cai2026,LBL (PSS/PAH)2.5 A HF NF,composite,hollow_fiber,15,,,,,saltwater_flux_MgCl2,127.51,LMH,1.7,,direct_measurement,Table S2,SI 12,direct_table_user_uploaded_PDF
+10.1021/acs.est.5c15525,Cai2026,LBL (PSS/PAH)2.5 A HF NF,composite,hollow_fiber,15,,,,,saltwater_flux_Na2SO4,138.24,LMH,1.2,,direct_measurement,Table S2,SI 12,direct_table_user_uploaded_PDF
+10.1021/acs.est.5c15525,Cai2026,LBL (PSS/PAH)2.5 A HF NF,composite,hollow_fiber,15,,,,,rejection_MgCl2,0.9818,fraction,0.005,,direct_measurement,Table S2,SI 12,direct_table_user_uploaded_PDF
+10.1021/acs.est.5c15525,Cai2026,LBL (PSS/PAH)2.5 A HF NF,composite,hollow_fiber,15,,,,,rejection_Na2SO4,0.226,fraction,0.002,,direct_measurement,Table S2,SI 12,direct_table_user_uploaded_PDF
+10.1021/acs.est.5c15525,Cai2026,LBL (PSS/PAH)2.5 A HF NF,composite,hollow_fiber,15,,,,,water_permeance,8.22,LMH/bar,0.08,,direct_measurement,Table S2,SI 12,direct_table_user_uploaded_PDF
+10.1021/acs.est.5c15525,Cai2026,LBL (PSS/PAH)2.5 A HF NF,composite,hollow_fiber,18,,,,,water_flux,226.97,LMH,2,,direct_measurement,Table S2,SI 12,direct_table_user_uploaded_PDF
+10.1021/acs.est.5c15525,Cai2026,LBL (PSS/PAH)2.5 A HF NF,composite,hollow_fiber,18,,,,,saltwater_flux_MgCl2,198.85,LMH,4.5,,direct_measurement,Table S2,SI 12,direct_table_user_uploaded_PDF
+10.1021/acs.est.5c15525,Cai2026,LBL (PSS/PAH)2.5 A HF NF,composite,hollow_fiber,18,,,,,saltwater_flux_Na2SO4,208.89,LMH,3,,direct_measurement,Table S2,SI 12,direct_table_user_uploaded_PDF
+10.1021/acs.est.5c15525,Cai2026,LBL (PSS/PAH)2.5 A HF NF,composite,hollow_fiber,18,,,,,rejection_MgCl2,0.6136,fraction,0.02,,direct_measurement,Table S2,SI 12,direct_table_user_uploaded_PDF
+10.1021/acs.est.5c15525,Cai2026,LBL (PSS/PAH)2.5 A HF NF,composite,hollow_fiber,18,,,,,rejection_Na2SO4,0.097,fraction,0.0025,,direct_measurement,Table S2,SI 12,direct_table_user_uploaded_PDF
+10.1021/acs.est.5c15525,Cai2026,LBL (PSS/PAH)2.5 A HF NF,composite,hollow_fiber,18,,,,,water_permeance,12.61,LMH/bar,0.11,,direct_measurement,Table S2,SI 12,direct_table_user_uploaded_PDF
+10.1021/acs.est.5c15525,Cai2026,LBL (PSS/PAH)2.5 A HF NF,composite,hollow_fiber,5,,,,,water_flux_recovery,48.67,LMH,0.5,,direct_measurement,Table S2,SI 12,direct_table_user_uploaded_PDF
+10.1021/acs.est.5c15525,Cai2026,LBL (PSS/PAH)2.5 A HF NF,composite,hollow_fiber,5,,,,,saltwater_flux_MgCl2_recovery,33.87,LMH,1,,direct_measurement,Table S2,SI 12,direct_table_user_uploaded_PDF
+10.1021/acs.est.5c15525,Cai2026,LBL (PSS/PAH)2.5 A HF NF,composite,hollow_fiber,5,,,,,saltwater_flux_Na2SO4_recovery,45.54,LMH,0.45,,direct_measurement,Table S2,SI 12,direct_table_user_uploaded_PDF
+10.1021/acs.est.5c15525,Cai2026,LBL (PSS/PAH)2.5 A HF NF,composite,hollow_fiber,5,,,,,rejection_MgCl2_recovery,0.8218,fraction,0.0054,,direct_measurement,Table S2,SI 12,direct_table_user_uploaded_PDF
+10.1021/acs.est.5c15525,Cai2026,LBL (PSS/PAH)2.5 A HF NF,composite,hollow_fiber,5,,,,,rejection_Na2SO4_recovery,0.1424,fraction,0.0028,,direct_measurement,Table S2,SI 12,direct_table_user_uploaded_PDF
+10.1021/acs.est.5c15525,Cai2026,LBL (PSS/PAH)2.5 A HF NF,composite,hollow_fiber,5,,,,,water_permeance_recovery,9.73,LMH/bar,0.1,,direct_measurement,Table S2,SI 12,direct_table_user_uploaded_PDF
+10.1021/acs.est.5c15525,Cai2026,LBL (PSS/PAH)2.5 B HF NF,composite,hollow_fiber,5,,,,,water_flux,25.36,LMH,0.1,,direct_measurement,Table S3,SI 12,direct_table_user_uploaded_PDF
+10.1021/acs.est.5c15525,Cai2026,LBL (PSS/PAH)2.5 B HF NF,composite,hollow_fiber,5,,,,,saltwater_flux_MgCl2,23.98,LMH,0.05,,direct_measurement,Table S3,SI 12,direct_table_user_uploaded_PDF
+10.1021/acs.est.5c15525,Cai2026,LBL (PSS/PAH)2.5 B HF NF,composite,hollow_fiber,5,,,,,saltwater_flux_Na2SO4,25.89,LMH,0.53,,direct_measurement,Table S3,SI 12,direct_table_user_uploaded_PDF
+10.1021/acs.est.5c15525,Cai2026,LBL (PSS/PAH)2.5 B HF NF,composite,hollow_fiber,5,,,,,rejection_MgCl2,0.9814,fraction,0.0022,,direct_measurement,Table S3,SI 12,direct_table_user_uploaded_PDF
+10.1021/acs.est.5c15525,Cai2026,LBL (PSS/PAH)2.5 B HF NF,composite,hollow_fiber,5,,,,,rejection_Na2SO4,0.1741,fraction,0.0025,,direct_measurement,Table S3,SI 12,direct_table_user_uploaded_PDF
+10.1021/acs.est.5c15525,Cai2026,LBL (PSS/PAH)2.5 B HF NF,composite,hollow_fiber,5,,,,,water_permeance,5.07,LMH/bar,0.02,,direct_measurement,Table S3,SI 12,direct_table_user_uploaded_PDF
+10.1021/acs.est.5c15525,Cai2026,LBL (PSS/PAH)2.5 B HF NF,composite,hollow_fiber,10,,,,,water_flux,48.99,LMH,0.3,,direct_measurement,Table S3,SI 12,direct_table_user_uploaded_PDF
+10.1021/acs.est.5c15525,Cai2026,LBL (PSS/PAH)2.5 B HF NF,composite,hollow_fiber,10,,,,,saltwater_flux_MgCl2,48.01,LMH,0.28,,direct_measurement,Table S3,SI 12,direct_table_user_uploaded_PDF
+10.1021/acs.est.5c15525,Cai2026,LBL (PSS/PAH)2.5 B HF NF,composite,hollow_fiber,10,,,,,saltwater_flux_Na2SO4,48.64,LMH,0.33,,direct_measurement,Table S3,SI 12,direct_table_user_uploaded_PDF
+10.1021/acs.est.5c15525,Cai2026,LBL (PSS/PAH)2.5 B HF NF,composite,hollow_fiber,10,,,,,rejection_MgCl2,0.994,fraction,0.002,,direct_measurement,Table S3,SI 12,direct_table_user_uploaded_PDF
+10.1021/acs.est.5c15525,Cai2026,LBL (PSS/PAH)2.5 B HF NF,composite,hollow_fiber,10,,,,,rejection_Na2SO4,0.227,fraction,0.003,,direct_measurement,Table S3,SI 12,direct_table_user_uploaded_PDF
+10.1021/acs.est.5c15525,Cai2026,LBL (PSS/PAH)2.5 B HF NF,composite,hollow_fiber,10,,,,,water_permeance,4.9,LMH/bar,0.03,,direct_measurement,Table S3,SI 12,direct_table_user_uploaded_PDF
+10.1021/acs.est.5c15525,Cai2026,LBL (PSS/PAH)2.5 B HF NF,composite,hollow_fiber,15,,,,,water_flux,81.49,LMH,0.6,,direct_measurement,Table S3,SI 12,direct_table_user_uploaded_PDF
+10.1021/acs.est.5c15525,Cai2026,LBL (PSS/PAH)2.5 B HF NF,composite,hollow_fiber,15,,,,,saltwater_flux_MgCl2,79.64,LMH,0.36,,direct_measurement,Table S3,SI 12,direct_table_user_uploaded_PDF
+10.1021/acs.est.5c15525,Cai2026,LBL (PSS/PAH)2.5 B HF NF,composite,hollow_fiber,15,,,,,saltwater_flux_Na2SO4,79.22,LMH,0.7,,direct_measurement,Table S3,SI 12,direct_table_user_uploaded_PDF
+10.1021/acs.est.5c15525,Cai2026,LBL (PSS/PAH)2.5 B HF NF,composite,hollow_fiber,15,,,,,rejection_MgCl2,0.9844,fraction,0.008,,direct_measurement,Table S3,SI 12,direct_table_user_uploaded_PDF
+10.1021/acs.est.5c15525,Cai2026,LBL (PSS/PAH)2.5 B HF NF,composite,hollow_fiber,15,,,,,rejection_Na2SO4,0.2541,fraction,0.0033,,direct_measurement,Table S3,SI 12,direct_table_user_uploaded_PDF
+10.1021/acs.est.5c15525,Cai2026,LBL (PSS/PAH)2.5 B HF NF,composite,hollow_fiber,15,,,,,water_permeance,5.43,LMH/bar,0.04,,direct_measurement,Table S3,SI 12,direct_table_user_uploaded_PDF
+10.1021/acs.est.5c15525,Cai2026,LBL (PSS/PAH)2.5 B HF NF,composite,hollow_fiber,18,,,,,water_flux,120.27,LMH,1.45,,direct_measurement,Table S3,SI 12,direct_table_user_uploaded_PDF
+10.1021/acs.est.5c15525,Cai2026,LBL (PSS/PAH)2.5 B HF NF,composite,hollow_fiber,18,,,,,saltwater_flux_MgCl2,99.92,LMH,2,,direct_measurement,Table S3,SI 12,direct_table_user_uploaded_PDF
+10.1021/acs.est.5c15525,Cai2026,LBL (PSS/PAH)2.5 B HF NF,composite,hollow_fiber,18,,,,,saltwater_flux_Na2SO4,112.94,LMH,2.21,,direct_measurement,Table S3,SI 12,direct_table_user_uploaded_PDF
+10.1021/acs.est.5c15525,Cai2026,LBL (PSS/PAH)2.5 B HF NF,composite,hollow_fiber,18,,,,,rejection_MgCl2,0.9604,fraction,0.007,,direct_measurement,Table S3,SI 12,direct_table_user_uploaded_PDF
+10.1021/acs.est.5c15525,Cai2026,LBL (PSS/PAH)2.5 B HF NF,composite,hollow_fiber,18,,,,,rejection_Na2SO4,0.23,fraction,0.0041,,direct_measurement,Table S3,SI 12,direct_table_user_uploaded_PDF
+10.1021/acs.est.5c15525,Cai2026,LBL (PSS/PAH)2.5 B HF NF,composite,hollow_fiber,18,,,,,water_permeance,6.68,LMH/bar,0.08,,direct_measurement,Table S3,SI 12,direct_table_user_uploaded_PDF
+10.1021/acs.est.5c15525,Cai2026,LBL (PSS/PAH)2.5 B HF NF,composite,hollow_fiber,5,,,,,water_flux_recovery,30.5,LMH,0.23,,direct_measurement,Table S3,SI 12,direct_table_user_uploaded_PDF
+10.1021/acs.est.5c15525,Cai2026,LBL (PSS/PAH)2.5 B HF NF,composite,hollow_fiber,5,,,,,saltwater_flux_MgCl2_recovery,28.5,LMH,0.09,,direct_measurement,Table S3,SI 12,direct_table_user_uploaded_PDF
+10.1021/acs.est.5c15525,Cai2026,LBL (PSS/PAH)2.5 B HF NF,composite,hollow_fiber,5,,,,,saltwater_flux_Na2SO4_recovery,30.2,LMH,0.44,,direct_measurement,Table S3,SI 12,direct_table_user_uploaded_PDF
+10.1021/acs.est.5c15525,Cai2026,LBL (PSS/PAH)2.5 B HF NF,composite,hollow_fiber,5,,,,,rejection_MgCl2_recovery,0.9822,fraction,0.0032,,direct_measurement,Table S3,SI 12,direct_table_user_uploaded_PDF
+10.1021/acs.est.5c15525,Cai2026,LBL (PSS/PAH)2.5 B HF NF,composite,hollow_fiber,5,,,,,rejection_Na2SO4_recovery,0.1784,fraction,0.0025,,direct_measurement,Table S3,SI 12,direct_table_user_uploaded_PDF
+10.1021/acs.est.5c15525,Cai2026,LBL (PSS/PAH)2.5 B HF NF,composite,hollow_fiber,5,,,,,water_permeance_recovery,6.1,LMH/bar,0.04,,direct_measurement,Table S3,SI 12,direct_table_user_uploaded_PDF
+10.1021/acs.est.5c15525,Cai2026,LBL (PSS/PAH)2.5 C HF NF,composite,hollow_fiber,5,,,,,water_flux,31.75,LMH,0.67,,direct_measurement,Table S4,SI 12,direct_table_user_uploaded_PDF
+10.1021/acs.est.5c15525,Cai2026,LBL (PSS/PAH)2.5 C HF NF,composite,hollow_fiber,5,,,,,saltwater_flux_MgCl2,25.2,LMH,0.76,,direct_measurement,Table S4,SI 12,direct_table_user_uploaded_PDF
+10.1021/acs.est.5c15525,Cai2026,LBL (PSS/PAH)2.5 C HF NF,composite,hollow_fiber,5,,,,,saltwater_flux_Na2SO4,35.05,LMH,0.95,,direct_measurement,Table S4,SI 12,direct_table_user_uploaded_PDF
+10.1021/acs.est.5c15525,Cai2026,LBL (PSS/PAH)2.5 C HF NF,composite,hollow_fiber,5,,,,,rejection_MgCl2,0.9793,fraction,0.003,,direct_measurement,Table S4,SI 12,direct_table_user_uploaded_PDF
+10.1021/acs.est.5c15525,Cai2026,LBL (PSS/PAH)2.5 C HF NF,composite,hollow_fiber,5,,,,,rejection_Na2SO4,0.4023,fraction,0.007,,direct_measurement,Table S4,SI 12,direct_table_user_uploaded_PDF
+10.1021/acs.est.5c15525,Cai2026,LBL (PSS/PAH)2.5 C HF NF,composite,hollow_fiber,5,,,,,water_permeance,6.35,LMH/bar,0.13,,direct_measurement,Table S4,SI 12,direct_table_user_uploaded_PDF
+10.1021/acs.est.5c15525,Cai2026,LBL (PSS/PAH)2.5 C HF NF,composite,hollow_fiber,10,,,,,water_flux,71.5,LMH,1.7,,direct_measurement,Table S4,SI 12,direct_table_user_uploaded_PDF
+10.1021/acs.est.5c15525,Cai2026,LBL (PSS/PAH)2.5 C HF NF,composite,hollow_fiber,10,,,,,saltwater_flux_MgCl2,69.3,LMH,1,,direct_measurement,Table S4,SI 12,direct_table_user_uploaded_PDF
+10.1021/acs.est.5c15525,Cai2026,LBL (PSS/PAH)2.5 C HF NF,composite,hollow_fiber,10,,,,,saltwater_flux_Na2SO4,73.3,LMH,1.4,,direct_measurement,Table S4,SI 12,direct_table_user_uploaded_PDF
+10.1021/acs.est.5c15525,Cai2026,LBL (PSS/PAH)2.5 C HF NF,composite,hollow_fiber,10,,,,,rejection_MgCl2,0.9839,fraction,0.0032,,direct_measurement,Table S4,SI 12,direct_table_user_uploaded_PDF
+10.1021/acs.est.5c15525,Cai2026,LBL (PSS/PAH)2.5 C HF NF,composite,hollow_fiber,10,,,,,rejection_Na2SO4,0.5357,fraction,0.0094,,direct_measurement,Table S4,SI 12,direct_table_user_uploaded_PDF
+10.1021/acs.est.5c15525,Cai2026,LBL (PSS/PAH)2.5 C HF NF,composite,hollow_fiber,10,,,,,water_permeance,7.15,LMH/bar,0.17,,direct_measurement,Table S4,SI 12,direct_table_user_uploaded_PDF
+10.1021/acs.est.5c15525,Cai2026,LBL (PSS/PAH)2.5 C HF NF,composite,hollow_fiber,15,,,,,water_flux,127.8,LMH,4.5,,direct_measurement,Table S4,SI 12,direct_table_user_uploaded_PDF
+10.1021/acs.est.5c15525,Cai2026,LBL (PSS/PAH)2.5 C HF NF,composite,hollow_fiber,15,,,,,saltwater_flux_MgCl2,112.5,LMH,2.38,,direct_measurement,Table S4,SI 12,direct_table_user_uploaded_PDF
+10.1021/acs.est.5c15525,Cai2026,LBL (PSS/PAH)2.5 C HF NF,composite,hollow_fiber,15,,,,,saltwater_flux_Na2SO4,115.95,LMH,5,,direct_measurement,Table S4,SI 12,direct_table_user_uploaded_PDF
+10.1021/acs.est.5c15525,Cai2026,LBL (PSS/PAH)2.5 C HF NF,composite,hollow_fiber,15,,,,,rejection_MgCl2,0.9601,fraction,0.0038,,direct_measurement,Table S4,SI 12,direct_table_user_uploaded_PDF
+10.1021/acs.est.5c15525,Cai2026,LBL (PSS/PAH)2.5 C HF NF,composite,hollow_fiber,15,,,,,rejection_Na2SO4,0.402,fraction,0.0078,,direct_measurement,Table S4,SI 12,direct_table_user_uploaded_PDF
+10.1021/acs.est.5c15525,Cai2026,LBL (PSS/PAH)2.5 C HF NF,composite,hollow_fiber,15,,,,,water_permeance,8.52,LMH/bar,0.3,,direct_measurement,Table S4,SI 12,direct_table_user_uploaded_PDF
+10.1021/acs.est.5c15525,Cai2026,LBL (PSS/PAH)2.5 C HF NF,composite,hollow_fiber,20,,,,,water_flux,182.4,LMH,7.08,,direct_measurement,Table S4,SI 12,direct_table_user_uploaded_PDF
+10.1021/acs.est.5c15525,Cai2026,LBL (PSS/PAH)2.5 C HF NF,composite,hollow_fiber,20,,,,,saltwater_flux_MgCl2,171.2,LMH,5,,direct_measurement,Table S4,SI 12,direct_table_user_uploaded_PDF
+10.1021/acs.est.5c15525,Cai2026,LBL (PSS/PAH)2.5 C HF NF,composite,hollow_fiber,20,,,,,saltwater_flux_Na2SO4,190.6,LMH,6.11,,direct_measurement,Table S4,SI 12,direct_table_user_uploaded_PDF
+10.1021/acs.est.5c15525,Cai2026,LBL (PSS/PAH)2.5 C HF NF,composite,hollow_fiber,20,,,,,rejection_MgCl2,0.879,fraction,0.0042,,direct_measurement,Table S4,SI 12,direct_table_user_uploaded_PDF
+10.1021/acs.est.5c15525,Cai2026,LBL (PSS/PAH)2.5 C HF NF,composite,hollow_fiber,20,,,,,rejection_Na2SO4,0.277,fraction,0.0072,,direct_measurement,Table S4,SI 12,direct_table_user_uploaded_PDF
+10.1021/acs.est.5c15525,Cai2026,LBL (PSS/PAH)2.5 C HF NF,composite,hollow_fiber,20,,,,,water_permeance,9.12,LMH/bar,0.35,,direct_measurement,Table S4,SI 12,direct_table_user_uploaded_PDF
+10.1021/acs.est.5c15525,Cai2026,LBL (PSS/PAH)2.5 C HF NF,composite,hollow_fiber,5,,,,,water_flux_recovery,40.7,LMH,1.09,,direct_measurement,Table S4,SI 12,direct_table_user_uploaded_PDF
+10.1021/acs.est.5c15525,Cai2026,LBL (PSS/PAH)2.5 C HF NF,composite,hollow_fiber,5,,,,,saltwater_flux_MgCl2_recovery,35.25,LMH,0.6,,direct_measurement,Table S4,SI 12,direct_table_user_uploaded_PDF
+10.1021/acs.est.5c15525,Cai2026,LBL (PSS/PAH)2.5 C HF NF,composite,hollow_fiber,5,,,,,saltwater_flux_Na2SO4_recovery,40.9,LMH,0.8,,direct_measurement,Table S4,SI 12,direct_table_user_uploaded_PDF
+10.1021/acs.est.5c15525,Cai2026,LBL (PSS/PAH)2.5 C HF NF,composite,hollow_fiber,5,,,,,rejection_MgCl2_recovery,0.919,fraction,0.0034,,direct_measurement,Table S4,SI 12,direct_table_user_uploaded_PDF
+10.1021/acs.est.5c15525,Cai2026,LBL (PSS/PAH)2.5 C HF NF,composite,hollow_fiber,5,,,,,rejection_Na2SO4_recovery,0.492,fraction,0.008,,direct_measurement,Table S4,SI 12,direct_table_user_uploaded_PDF
+10.1021/acs.est.5c15525,Cai2026,LBL (PSS/PAH)2.5 C HF NF,composite,hollow_fiber,5,,,,,water_permeance_recovery,8.14,LMH/bar,0.22,,direct_measurement,Table S4,SI 12,direct_table_user_uploaded_PDF
+10.1021/acs.est.5c15525,Cai2026,solute reference,n/a,n/a,,,,,,MW_ethylene_glycol,62,g/mol,,,literature_reference,Table S1,SI 11,direct_table_user_uploaded_PDF
+10.1021/acs.est.5c15525,Cai2026,solute reference,n/a,n/a,,,,,,Stokes_radius_ethylene_glycol,2e-10,m,,,literature_reference,Table S1,SI 11,direct_table_user_uploaded_PDF
+10.1021/acs.est.5c15525,Cai2026,solute reference,n/a,n/a,,,,,,MW_glycerol,92,g/mol,,,literature_reference,Table S1,SI 11,direct_table_user_uploaded_PDF
+10.1021/acs.est.5c15525,Cai2026,solute reference,n/a,n/a,,,,,,Stokes_radius_glycerol,2.6e-10,m,,,literature_reference,Table S1,SI 11,direct_table_user_uploaded_PDF
+10.1021/acs.est.5c15525,Cai2026,solute reference,n/a,n/a,,,,,,MW_xylose,150,g/mol,,,literature_reference,Table S1,SI 11,direct_table_user_uploaded_PDF
+10.1021/acs.est.5c15525,Cai2026,solute reference,n/a,n/a,,,,,,Stokes_radius_xylose,3.2e-10,m,,,literature_reference,Table S1,SI 11,direct_table_user_uploaded_PDF
+10.1021/acs.est.5c15525,Cai2026,solute reference,n/a,n/a,,,,,,MW_glucose,180,g/mol,,,literature_reference,Table S1,SI 11,direct_table_user_uploaded_PDF
+10.1021/acs.est.5c15525,Cai2026,solute reference,n/a,n/a,,,,,,Stokes_radius_glucose,3.6e-10,m,,,literature_reference,Table S1,SI 11,direct_table_user_uploaded_PDF
+10.1021/acs.est.5c15525,Cai2026,solute reference,n/a,n/a,,,,,,MW_sucrose,342,g/mol,,,literature_reference,Table S1,SI 11,direct_table_user_uploaded_PDF
+10.1021/acs.est.5c15525,Cai2026,solute reference,n/a,n/a,,,,,,Stokes_radius_sucrose,4.6e-10,m,,,literature_reference,Table S1,SI 11,direct_table_user_uploaded_PDF
+10.1021/acs.est.5c15525,Cai2026,solute reference,n/a,n/a,,,,,,MW_raffinose,504,g/mol,,,literature_reference,Table S1,SI 11,direct_table_user_uploaded_PDF
+10.1021/acs.est.5c15525,Cai2026,solute reference,n/a,n/a,,,,,,Stokes_radius_raffinose,5.7e-10,m,,,literature_reference,Table S1,SI 11,direct_table_user_uploaded_PDF
+10.1021/acs.est.5c15525,Cai2026,solute reference,n/a,n/a,,,,,,MW_alpha_cyclodextrin,991,g/mol,,,literature_reference,Table S1,SI 11,direct_table_user_uploaded_PDF
+10.1021/acs.est.5c15525,Cai2026,solute reference,n/a,n/a,,,,,,Stokes_radius_alpha_cyclodextrin,7.7e-10,m,,,literature_reference,Table S1,SI 11,direct_table_user_uploaded_PDF
+10.1021/acs.est.5c15525,Cai2026,LBL (PSS/PAH)/PES HF NF,substrate,hollow_fiber_radial,,,,,,crossflow_velocity,1.5,m/s,,,experimental_condition,SI S2,SI,direct_table_user_uploaded_PDF
+10.1021/acs.est.5c15525,Cai2026,LBL (PSS/PAH)/PES HF NF,substrate,hollow_fiber_radial,,,,,,module_inner_diameter,12,mm,,,experimental_condition,SI S2,SI,direct_table_user_uploaded_PDF
+10.1021/acs.est.5c15525,Cai2026,LBL (PSS/PAH)/PES HF NF,substrate,hollow_fiber_radial,,,,,,module_length,28,cm,,,experimental_condition,SI S2,SI,direct_table_user_uploaded_PDF
+10.1021/acs.est.5c15525,Cai2026,LBL (PSS/PAH)/PES HF NF,substrate,hollow_fiber_radial,,,,,,single_salt_feed_concentration,1000,ppm,,,experimental_condition,SI S2,SI,direct_table_user_uploaded_PDF
+10.1021/acs.est.5c15525,Cai2026,LBL (PSS/PAH)/PES HF NF,substrate,hollow_fiber_radial,,,,,,neutral_solute_feed_concentration,100,ppm,,,experimental_condition,SI S3,SI,direct_table_user_uploaded_PDF
+10.1021/acs.est.5c15525,Cai2026,LBL (PSS/PAH)/PES HF NF,substrate,hollow_fiber_radial,,,,,,porosity_substrate_samples,5,count,,,sample_count,SI S1,SI,direct_table_user_uploaded_PDF
+10.1021/acs.est.5c15525,Cai2026,LBL (PSS/PAH)/PES HF NF,substrate,hollow_fiber_radial,,,,,,porosity_sample_length,60,mm,,,experimental_condition,SI S1,SI,direct_table_user_uploaded_PDF
+10.1021/acs.est.5c15525,Cai2026,LBL (PSS/PAH)/PES HF NF,substrate,hollow_fiber_radial,,,,,,porosity_drying_temperature,30,C,,,experimental_condition,SI S1,SI,direct_table_user_uploaded_PDF
+10.1021/acs.est.5c15525,Cai2026,LBL (PSS/PAH)/PES HF NF,substrate,hollow_fiber_radial,,,,,,porosity_drying_time,24,h,,,experimental_condition,SI S1,SI,direct_table_user_uploaded_PDF
+10.1021/acs.est.5c15525,Cai2026,LBL (PSS/PAH)/PES HF NF,substrate,hollow_fiber_radial,,,,,,PES_polymer_density,1350,kg/m^3,,,literature_input,SI S1,SI,direct_table_user_uploaded_PDF
+10.1021/acs.est.5c15525,Cai2026,LBL (PSS/PAH)/PES HF NF,substrate,hollow_fiber_radial,,,,,,PES_substrate_poisson_ratio,0.4,-,,,literature_input,SI S4,SI,direct_table_user_uploaded_PDF
+10.1021/acs.est.5c15525,Cai2026,LBL (PSS/PAH)/PES HF NF,substrate,hollow_fiber_radial,,,,,,PSSPAH_skin_poisson_ratio,0.5,-,,,literature_input,SI S4,SI,direct_table_user_uploaded_PDF
+10.1021/acs.est.5c15525,Cai2026,LBL (PSS/PAH)/PES HF NF,substrate,hollow_fiber_radial,,,,,,PSSPAH_skin_Young_modulus,300000000,Pa,,,literature_input,SI S4,SI,direct_table_user_uploaded_PDF
+10.1021/acs.est.5c15525,Cai2026,LBL (PSS/PAH)/PES HF NF,substrate,hollow_fiber_radial,,,,,,skin_layer_thickness,2e-08,m,,,literature_input,SI S4,SI,direct_table_user_uploaded_PDF
+10.1021/acs.est.5c15525,Cai2026,LBL (PSS/PAH)/PES HF NF,substrate,hollow_fiber_radial,,,,,,substrateA_Young_modulus_range,70-110,MPa,,,model_input,SI S5,SI,direct_table_user_uploaded_PDF
+10.1021/acs.est.5c15525,Cai2026,LBL (PSS/PAH)/PES HF NF,substrate,hollow_fiber_radial,,,,,,circumferential_strain_vs_E,6.39pct@70MPa_to_4.07pct@110MPa,qualitative,,,model_derived,Fig S4c,SI,direct_table_user_uploaded_PDF
+10.1021/acs.est.5c15525,Cai2026,LBL (PSS/PAH)/PES HF NF,substrate,hollow_fiber_radial,,,,,,A_vs_B_interface_circumferential_stress,18.8_vs_11.2_MPa,qualitative,,,model_derived,Fig S4a,SI,direct_table_user_uploaded_PDF
+10.1021/acs.est.5c15525,Cai2026,LBL (PSS/PAH)/PES HF NF,substrate,hollow_fiber_radial,,,,,,A_vs_B_interface_circumferential_strain,6.6_vs_4.0_pct,qualitative,,,model_derived,Fig S4b,SI,direct_table_user_uploaded_PDF
+10.1021/acs.est.5c15525,Cai2026,LBL (PSS/PAH)/PES HF NF,substrate,hollow_fiber_radial,,,,,,critical_tensile_strain_skin,0.05,fraction,,,literature_input_Fruh,SI S5,SI,direct_table_user_uploaded_PDF
+10.1021/acs.est.5c15525,Cai2026,LBL (PSS/PAH)/PES HF NF,substrate,hollow_fiber_radial,,,,,,internal_pressure_modelled,18,bar,,,experimental_condition,SI S5,SI,direct_table_user_uploaded_PDF
+10.1021/acs.est.6c05387,Cai2026_erratum,LBL (PSS/PAH)/PES HF NF,n/a,hollow_fiber,,,,,,erratum_scope,affiliation_only_UCAS_no_data_change,metadata,,,metadata,Erratum,,open_erratum_PDF
+10.1021/acs.est.5c15525,Cai2026,LBL (PSS/PAH)/PES HF NF,composite,hollow_fiber,,,,,,OBSERVATION_recovery_permeance_exceeds_initial,A_4.07to9.73_B_5.07to6.10_C_6.35to8.14_LMH_per_bar,qualitative,,,observation_not_smoothed,Tables S2-S4,SI 12,direct_table_user_uploaded_PDF
+10.1021/acs.est.5c15525,Cai2026,LBL (PSS/PAH)/PES HF NF,substrate,hollow_fiber,,,,,,SOURCE_INCONSISTENCY_modulus_strain_region,FigS3_list_lt0.5pct_vs_FigS3_caption_lt1.0pct,metadata,,,discrepancy_flag,SI list vs Fig S3 caption,SI 2 / SI 9,cross_check

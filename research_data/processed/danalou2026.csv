@@ -1,0 +1,84 @@
+source_doi,dataset_id,membrane,layer,geometry,pressure_hydraulic_bar,TMP_bar,osmotic_bar,temperature_C,duration_s,quantity,value,unit,uncertainty_SD,sample_count,classification,figure_or_table,pdf_page,extraction_method
+10.1021/acs.est.6c02708,Danalou2026,Veolia AD seawater TFC,support,planar,0,,,,,support_permeability_strain_corrected,93.14,LMH/bar,,,derived_from_measurement,Table S3,S19,SI_table_user_uploaded_PDF
+10.1021/acs.est.6c02708,Danalou2026,Veolia AD seawater TFC,composite,planar,0,,,,,TFC_water_permeance_measured,2.44,LMH/bar,,,direct_measurement,Table S3,S19,SI_table_user_uploaded_PDF
+10.1021/acs.est.6c02708,Danalou2026,Veolia AD seawater TFC,support,planar,0,,,,,surface_porosity_eps_s,0.181,fraction,,,direct_measurement,Table S3 / Fig 4B,S19,SI_table_user_uploaded_PDF
+10.1021/acs.est.6c02708,Danalou2026,Veolia AD seawater TFC,support,planar,0,,,,,Ramon_Hoek_correction_K,0.76,-,,,model_derived,Table S3 / Ramon-Hoek 2012 Fig 4 (H=5),S19,SI_table_user_uploaded_PDF
+10.1021/acs.est.6c02708,Danalou2026,Veolia AD seawater TFC,support,planar,0,,,,,disconnected_nodule_fraction_Q,0,fraction,,,fitted_not_measured,Table S3 / Fig S20,S19,SI_table_user_uploaded_PDF
+10.1021/acs.est.6c02708,Danalou2026,Veolia AD seawater TFC,support,planar,55,,,,,support_permeability_strain_corrected,39.99,LMH/bar,,,derived_from_measurement,Table S3,S19,SI_table_user_uploaded_PDF
+10.1021/acs.est.6c02708,Danalou2026,Veolia AD seawater TFC,composite,planar,55,,,,,TFC_water_permeance_measured,1.71,LMH/bar,,,direct_measurement,Table S3,S19,SI_table_user_uploaded_PDF
+10.1021/acs.est.6c02708,Danalou2026,Veolia AD seawater TFC,support,planar,55,,,,,surface_porosity_eps_s,0.11,fraction,,,direct_measurement,Table S3 / Fig 4B,S19,SI_table_user_uploaded_PDF
+10.1021/acs.est.6c02708,Danalou2026,Veolia AD seawater TFC,support,planar,55,,,,,Ramon_Hoek_correction_K,0.67,-,,,model_derived,Table S3 / Ramon-Hoek 2012 Fig 4 (H=5),S19,SI_table_user_uploaded_PDF
+10.1021/acs.est.6c02708,Danalou2026,Veolia AD seawater TFC,support,planar,55,,,,,disconnected_nodule_fraction_Q,0.305,fraction,,,fitted_not_measured,Table S3 / Fig S20,S19,SI_table_user_uploaded_PDF
+10.1021/acs.est.6c02708,Danalou2026,Veolia AD seawater TFC,support,planar,80,,,,,support_permeability_strain_corrected,15.7,LMH/bar,,,derived_from_measurement,Table S3,S19,SI_table_user_uploaded_PDF
+10.1021/acs.est.6c02708,Danalou2026,Veolia AD seawater TFC,composite,planar,80,,,,,TFC_water_permeance_measured,1.44,LMH/bar,,,direct_measurement,Table S3,S19,SI_table_user_uploaded_PDF
+10.1021/acs.est.6c02708,Danalou2026,Veolia AD seawater TFC,support,planar,80,,,,,surface_porosity_eps_s,0.075,fraction,,,direct_measurement,Table S3 / Fig 4B,S19,SI_table_user_uploaded_PDF
+10.1021/acs.est.6c02708,Danalou2026,Veolia AD seawater TFC,support,planar,80,,,,,Ramon_Hoek_correction_K,0.6,-,,,model_derived,Table S3 / Ramon-Hoek 2012 Fig 4 (H=5),S19,SI_table_user_uploaded_PDF
+10.1021/acs.est.6c02708,Danalou2026,Veolia AD seawater TFC,support,planar,80,,,,,disconnected_nodule_fraction_Q,0.385,fraction,,,fitted_not_measured,Table S3 / Fig S20,S19,SI_table_user_uploaded_PDF
+10.1021/acs.est.6c02708,Danalou2026,Veolia AD seawater TFC,support,planar,100,,,,,support_permeability_strain_corrected,9.1,LMH/bar,,,derived_from_measurement,Table S3,S19,SI_table_user_uploaded_PDF
+10.1021/acs.est.6c02708,Danalou2026,Veolia AD seawater TFC,composite,planar,100,,,,,TFC_water_permeance_measured,1.24,LMH/bar,,,direct_measurement,Table S3,S19,SI_table_user_uploaded_PDF
+10.1021/acs.est.6c02708,Danalou2026,Veolia AD seawater TFC,support,planar,100,,,,,surface_porosity_eps_s,0.06,fraction,,,direct_measurement,Table S3 / Fig 4B,S19,SI_table_user_uploaded_PDF
+10.1021/acs.est.6c02708,Danalou2026,Veolia AD seawater TFC,support,planar,100,,,,,Ramon_Hoek_correction_K,0.56,-,,,model_derived,Table S3 / Ramon-Hoek 2012 Fig 4 (H=5),S19,SI_table_user_uploaded_PDF
+10.1021/acs.est.6c02708,Danalou2026,Veolia AD seawater TFC,support,planar,100,,,,,disconnected_nodule_fraction_Q,0.446,fraction,,,fitted_not_measured,Table S3 / Fig S20,S19,SI_table_user_uploaded_PDF
+10.1021/acs.est.6c02708,Danalou2026,Veolia AD seawater TFC,composite,planar,55,29.2,,,,osmotic_pressure,377,psi,,,derived_from_bulk_concentration,Table S1,S3,SI_table_user_uploaded_PDF
+10.1021/acs.est.6c02708,Danalou2026,Veolia AD seawater TFC,composite,planar,55,29.2,,,,feed_NaCl_concentration,32000,ppm,,,experimental_condition,Table S1,S3,SI_table_user_uploaded_PDF
+10.1021/acs.est.6c02708,Danalou2026,Veolia AD seawater TFC,composite,planar,55,29.2,,,,feed_NaCl_molarity,0.5,mol/L,,,experimental_condition,Table S1,S3,SI_table_user_uploaded_PDF
+10.1021/acs.est.6c02708,Danalou2026,Veolia AD seawater TFC,composite,planar,80,29.2,,,,osmotic_pressure,737.3,psi,,,derived_from_bulk_concentration,Table S1,S3,SI_table_user_uploaded_PDF
+10.1021/acs.est.6c02708,Danalou2026,Veolia AD seawater TFC,composite,planar,80,29.2,,,,feed_NaCl_concentration,59609,ppm,,,experimental_condition,Table S1,S3,SI_table_user_uploaded_PDF
+10.1021/acs.est.6c02708,Danalou2026,Veolia AD seawater TFC,composite,planar,80,29.2,,,,feed_NaCl_molarity,1.01,mol/L,,,experimental_condition,Table S1,S3,SI_table_user_uploaded_PDF
+10.1021/acs.est.6c02708,Danalou2026,Veolia AD seawater TFC,composite,planar,100,29.2,,,,osmotic_pressure,1027.4,psi,,,derived_from_bulk_concentration,Table S1,S3,SI_table_user_uploaded_PDF
+10.1021/acs.est.6c02708,Danalou2026,Veolia AD seawater TFC,composite,planar,100,29.2,,,,feed_NaCl_concentration,79433,ppm,,,experimental_condition,Table S1,S3,SI_table_user_uploaded_PDF
+10.1021/acs.est.6c02708,Danalou2026,Veolia AD seawater TFC,composite,planar,100,29.2,,,,feed_NaCl_molarity,1.37,mol/L,,,experimental_condition,Table S1,S3,SI_table_user_uploaded_PDF
+10.1021/acs.est.6c02708,Danalou2026,Veolia AD seawater TFC,composite,planar,120,29.2,,,,osmotic_pressure,1317.5,psi,,,derived_from_bulk_concentration,Table S1,S3,SI_table_user_uploaded_PDF
+10.1021/acs.est.6c02708,Danalou2026,Veolia AD seawater TFC,composite,planar,120,29.2,,,,feed_NaCl_concentration,98179,ppm,,,experimental_condition,Table S1,S3,SI_table_user_uploaded_PDF
+10.1021/acs.est.6c02708,Danalou2026,Veolia AD seawater TFC,composite,planar,120,29.2,,,,feed_NaCl_molarity,1.68,mol/L,,,experimental_condition,Table S1,S3,SI_table_user_uploaded_PDF
+10.1021/acs.est.6c02708,Danalou2026,Veolia AD seawater TFC,composite,planar,150,29.2,,,,osmotic_pressure,1752.6,psi,,,derived_from_bulk_concentration,Table S1,S3,SI_table_user_uploaded_PDF
+10.1021/acs.est.6c02708,Danalou2026,Veolia AD seawater TFC,composite,planar,150,29.2,,,,feed_NaCl_concentration,123695,ppm,,,experimental_condition,Table S1,S3,SI_table_user_uploaded_PDF
+10.1021/acs.est.6c02708,Danalou2026,Veolia AD seawater TFC,composite,planar,150,29.2,,,,feed_NaCl_molarity,2.12,mol/L,,,experimental_condition,Table S1,S3,SI_table_user_uploaded_PDF
+10.1021/acs.est.6c02708,Danalou2026,Veolia AD seawater TFC,composite,planar,,,,,,constant_driving_force,29.2,bar,,,experimental_condition,Table S1,S3,SI_table_user_uploaded_PDF
+10.1021/acs.est.6c02708,Danalou2026,Veolia AD seawater TFC,PA/support,planar,,,,,,intrinsic_PA_permeability_P_PA,4.37e-20,m^2/(s.Pa),,,fitted_to_0bar_ATFC=2.44,Section S4.3,S14-S18,SI_table_user_uploaded_PDF
+10.1021/acs.est.6c02708,Danalou2026,Veolia AD seawater TFC,PA/support,planar,,,,,,smooth_region_thickness,5e-08,m,,,literature_input(Li_et_al),Section S4.1,S14-S18,SI_table_user_uploaded_PDF
+10.1021/acs.est.6c02708,Danalou2026,Veolia AD seawater TFC,PA/support,planar,,,,,,smooth_surface_area_index,0.8,-,,,literature_input(Li_et_al),Section S4.1,S14-S18,SI_table_user_uploaded_PDF
+10.1021/acs.est.6c02708,Danalou2026,Veolia AD seawater TFC,PA/support,planar,,,,,,nodule_wall_thickness,1.7e-08,m,,,literature_input(Li_et_al),Section S4.1,S14-S18,SI_table_user_uploaded_PDF
+10.1021/acs.est.6c02708,Danalou2026,Veolia AD seawater TFC,PA/support,planar,,,,,,nodule_surface_area_index,2.5,-,,,literature_input(Li_et_al),Section S4.1,S14-S18,SI_table_user_uploaded_PDF
+10.1021/acs.est.6c02708,Danalou2026,Veolia AD seawater TFC,PA/support,planar,,,,,,back_side_void_diameter,3.5e-08,m,,,literature_input(Li_et_al),Section S4.1,S14-S18,SI_table_user_uploaded_PDF
+10.1021/acs.est.6c02708,Danalou2026,Veolia AD seawater TFC,PA/support,planar,,,,,,back_side_void_fraction,0.2,fraction,,,literature_input(Li_et_al),Section S4.2,S14-S18,SI_table_user_uploaded_PDF
+10.1021/acs.est.6c02708,Danalou2026,Veolia AD seawater TFC,PA/support,planar,,,,,,nodule_area_multiplication_factor,12.5,-,,,derived,Section S4.2,S14-S18,SI_table_user_uploaded_PDF
+10.1021/acs.est.6c02708,Danalou2026,Veolia AD seawater TFC,PA/support,planar,,,,,,single_nodule_surface_area,1.2e-14,m^2,,,derived,Section S4.2,S14-S18,SI_table_user_uploaded_PDF
+10.1021/acs.est.6c02708,Danalou2026,Veolia AD seawater TFC,PA/support,planar,,,,,,nodules_per_projected_area,2.08e+14,m^-2,,,derived,Section S4.5,S14-S18,SI_table_user_uploaded_PDF
+10.1021/acs.est.6c02708,Danalou2026,Veolia AD seawater TFC,PA/support,planar,,,,,,nodule_transport_fraction_uncompacted,0.9,fraction,,,derived,Section S4.1,S14-S18,SI_table_user_uploaded_PDF
+10.1021/acs.est.6c02708,Danalou2026,Veolia AD seawater TFC,PA/support,planar,,,,,,smooth_transport_fraction_uncompacted,0.1,fraction,,,derived,Section S4.1,S14-S18,SI_table_user_uploaded_PDF
+10.1021/acs.est.6c02708,Danalou2026,Veolia AD seawater TFC,PA/support,planar,,,,,,single_nodule_wall_resistance,3.2e+25,Pa.s.m^-3,,,derived,Section S4.2,S14-S18,SI_table_user_uploaded_PDF
+10.1021/acs.est.6c02708,Danalou2026,Veolia AD seawater TFC,PA/support,planar,,,,,,single_support_pore_resistance,2.9e+22,Pa.s.m^-3,,,derived,Section S4.2,S14-S18,SI_table_user_uploaded_PDF
+10.1021/acs.est.6c02708,Danalou2026,Veolia AD seawater TFC,PA/support,planar,,,,,,uncompacted_support_pore_radius,1.04e-08,m,,,direct_measurement,Section S4.2/S4.4,S14-S18,SI_table_user_uploaded_PDF
+10.1021/acs.est.6c02708,Danalou2026,Veolia AD seawater TFC,PA/support,planar,,,,,,support_skin_thickness_for_pore_resistance,1.5e-07,m,,,literature_input(prior_study),Section S4.2,S14-S18,SI_table_user_uploaded_PDF
+10.1021/acs.est.6c02708,Danalou2026,Veolia AD seawater TFC,PA/support,planar,,,,,,aspect_ratio_H_smooth_thickness_over_pore_radius,5,-,,,derived,Section S4.4,S14-S18,SI_table_user_uploaded_PDF
+10.1021/acs.est.6c02708,Danalou2026,Veolia AD seawater TFC,PA/support,planar,,,,,,mean_pore_constriction_after_150bar,0.41,fraction,,,direct_measurement,Section S4.2,S14-S18,SI_table_user_uploaded_PDF
+10.1021/acs.est.6c02708,Danalou2026,Veolia AD seawater TFC,PA/support,planar,,,,,,R_pore_increase_factor_after_constriction,8.4,-,,,derived,Section S4.2,S14-S18,SI_table_user_uploaded_PDF
+10.1021/acs.est.6c02708,Danalou2026,Veolia AD seawater TFC,PA/support,planar,,,,,,R_nodule_over_R_pore_after_constriction,130,-,,,derived,Section S4.2,S14-S18,SI_table_user_uploaded_PDF
+10.1021/acs.est.6c02708,Danalou2026,Veolia AD seawater TFC,PA/support,planar,,,,,,resistance_equivalence_pore_diameter,4e-09,m,,,derived,Section S4.2,S14-S18,SI_table_user_uploaded_PDF
+10.1021/acs.est.6c02708,Danalou2026,Veolia AD seawater TFC,PA/support,planar,,,,,,SOURCE_INCONSISTENCY_resistance_ratio,S4.2_prints_Rnodule=3.2e25_and_Rpore=2.9e22_but_ratio_paragraph_quotes_2.9e25/3.5e22,metadata,,,discrepancy_flag,Section S4.2,S16,cross_check
+10.1021/acs.est.6c02708,Danalou2026,Veolia AD seawater TFC,composite,planar,150,,,,,TFC_water_permeance_150bar_MAIN_TEXT,0.96,LMH/bar,,,direct_measurement_main_text,Abstract/main Fig,main,abstract_not_TableS3
+10.1021/acs.est.6c02708,Danalou2026,Veolia AD seawater TFC,support,planar,150,,,,,support_density,0.85,g/cm^3,,,direct_measurement,Fig S6,S5,SI_table_user_uploaded_PDF
+10.1021/acs.est.6c02708,Danalou2026,Veolia AD seawater TFC,support,planar,,,,,,thickness_measurement_count,500,count,,,sample_count,Fig S5 / Section S3,S4/S14,SI_table_user_uploaded_PDF
+10.1021/acs.est.6c02708,Danalou2026,Veolia AD seawater TFC,composite,planar,,,,,,applied_pressure_for_29.2bar_driving_force,445,psi,,,experimental_condition,Table S2,S3-S4,table_user_uploaded_PDF
+10.1021/acs.est.6c02708,Danalou2026,Veolia AD seawater TFC,composite,planar,,,,,,feed_NaCl_concentration_TableS2,2000,ppm,,,experimental_condition,Table S2,S3-S4,table_user_uploaded_PDF
+10.1021/acs.est.6c02708,Danalou2026,Veolia AD seawater TFC,composite,planar,,,,,,applied_pressure_for_29.2bar_driving_force,534,psi,,,experimental_condition,Table S2,S3-S4,table_user_uploaded_PDF
+10.1021/acs.est.6c02708,Danalou2026,Veolia AD seawater TFC,composite,planar,,,,,,feed_NaCl_concentration_TableS2,10000,ppm,,,experimental_condition,Table S2,S3-S4,table_user_uploaded_PDF
+10.1021/acs.est.6c02708,Danalou2026,Veolia AD seawater TFC,composite,planar,,,,,,applied_pressure_for_29.2bar_driving_force,650,psi,,,experimental_condition,Table S2,S3-S4,table_user_uploaded_PDF
+10.1021/acs.est.6c02708,Danalou2026,Veolia AD seawater TFC,composite,planar,,,,,,feed_NaCl_concentration_TableS2,20000,ppm,,,experimental_condition,Table S2,S3-S4,table_user_uploaded_PDF
+10.1021/acs.est.6c02708,Danalou2026,Veolia AD seawater TFC,composite,planar,,,,,,applied_pressure_for_29.2bar_driving_force,770,psi,,,experimental_condition,Table S2,S3-S4,table_user_uploaded_PDF
+10.1021/acs.est.6c02708,Danalou2026,Veolia AD seawater TFC,composite,planar,,,,,,feed_NaCl_concentration_TableS2,30000,ppm,,,experimental_condition,Table S2,S3-S4,table_user_uploaded_PDF
+10.1021/acs.est.6c02708,Danalou2026,Veolia AD seawater TFC,composite,planar,,,,,,applied_pressure_for_29.2bar_driving_force,1024,psi,,,experimental_condition,Table S2,S3-S4,table_user_uploaded_PDF
+10.1021/acs.est.6c02708,Danalou2026,Veolia AD seawater TFC,composite,planar,,,,,,feed_NaCl_concentration_TableS2,50000,ppm,,,experimental_condition,Table S2,S3-S4,table_user_uploaded_PDF
+10.1021/acs.est.6c02708,Danalou2026,Veolia AD seawater TFC,composite,planar,,,,,,applied_pressure_for_29.2bar_driving_force,1159,psi,,,experimental_condition,Table S2,S3-S4,table_user_uploaded_PDF
+10.1021/acs.est.6c02708,Danalou2026,Veolia AD seawater TFC,composite,planar,,,,,,feed_NaCl_concentration_TableS2,60000,ppm,,,experimental_condition,Table S2,S3-S4,table_user_uploaded_PDF
+10.1021/acs.est.6c02708,Danalou2026,Veolia AD seawater TFC,composite,planar,,,,,,applied_pressure_for_29.2bar_driving_force,1445,psi,,,experimental_condition,Table S2,S3-S4,table_user_uploaded_PDF
+10.1021/acs.est.6c02708,Danalou2026,Veolia AD seawater TFC,composite,planar,,,,,,feed_NaCl_concentration_TableS2,80000,ppm,,,experimental_condition,Table S2,S3-S4,table_user_uploaded_PDF
+10.1021/acs.est.6c02708,Danalou2026,Veolia AD seawater TFC,composite,planar,,,,,,applied_pressure_for_29.2bar_driving_force,1755,psi,,,experimental_condition,Table S2,S3-S4,table_user_uploaded_PDF
+10.1021/acs.est.6c02708,Danalou2026,Veolia AD seawater TFC,composite,planar,,,,,,feed_NaCl_concentration_TableS2,100000,ppm,,,experimental_condition,Table S2,S3-S4,table_user_uploaded_PDF
+10.1021/acs.est.6c02708,Danalou2026,Veolia AD seawater TFC,support,planar,,,,,,support_permeability_reduction_90pct_occurs_at,100,bar,,,clarification,Table S3,SI,table_user_uploaded_PDF
+10.1021/acs.est.6c02708,Danalou2026,Veolia AD seawater TFC,support,planar,,,,,,observed_rejection_most_conditions,>98,percent,,,direct_measurement,Fig S7,SI,table_user_uploaded_PDF
+10.1021/acs.est.6c02708,Danalou2026,Veolia AD seawater TFC,support,planar,,,,,,observed_rejection_150bar_high_salinity,96,percent,,,direct_measurement,Fig S7,SI,table_user_uploaded_PDF
+10.1021/acs.est.6c02708,Danalou2026,Veolia AD seawater TFC,support,planar,,,,,,Pt_coating_artifact_mean_diameter,3.4,nm,,,method_limitation,Fig S15,SI,table_user_uploaded_PDF
+10.1021/acs.est.6c02708,Danalou2026,Veolia AD seawater TFC,support,planar,,,,,,binarization_exclusion_threshold,20,nm^2,,,method_parameter,Fig S16,SI,table_user_uploaded_PDF
+10.1021/acs.est.6c02708,Danalou2026,Veolia AD seawater TFC,support,planar,,,,,,binarization_equivalent_diameter_cutoff,5,nm,,,method_parameter,Fig S16,SI,table_user_uploaded_PDF

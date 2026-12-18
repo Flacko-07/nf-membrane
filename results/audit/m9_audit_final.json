@@ -1,0 +1,28 @@
+{
+  "rows": [
+    {
+      "id": "B7",
+      "check": "dP33/dlam: strain_tangent vs independent central FD",
+      "status": "PASS",
+      "detail": "rel=4.365e-11"
+    },
+    {
+      "id": "B7b",
+      "check": "FD step refinement stable",
+      "status": "PASS",
+      "detail": "FD(h)=2.188033e+07 FD(h/2)=2.188033e+07"
+    },
+    {
+      "id": "C6d",
+      "check": "p_M/P_app varies along admissible path (no single conversion)",
+      "status": "PASS",
+      "detail": "range 0.37015 .. 0.74967"
+    },
+    {
+      "id": "C6e",
+      "check": "p_M > 0 throughout compressive loading path",
+      "status": "PASS",
+      "detail": "all positive"
+    }
+  ]
+}

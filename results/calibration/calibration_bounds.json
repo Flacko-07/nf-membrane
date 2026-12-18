@@ -1,0 +1,34 @@
+{
+  "M_conf": {
+    "bounds": [
+      1000000.0,
+      50000000.0
+    ],
+    "x0": 7000000.0,
+    "action": "CALIBRATE"
+  },
+  "kappa_max": {
+    "bounds": [
+      0.4,
+      0.6
+    ],
+    "x0": 0.5,
+    "action": "CALIBRATE"
+  },
+  "H_c": {
+    "bounds": [
+      100000.0,
+      10000000.0
+    ],
+    "x0": 1000000.0,
+    "action": "CALIBRATE"
+  },
+  "eta_k": {
+    "bounds": [
+      100000000.0,
+      10000000000.0
+    ],
+    "x0": 1000000000.0,
+    "action": "FIX_SMALL"
+  }
+}

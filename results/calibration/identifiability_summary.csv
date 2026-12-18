@@ -1,0 +1,13 @@
+parameter,identifiable,reason
+mu_eq,NO_as_separate,collinear with lam_eq; only M_conf identifiable
+lam_eq,NO_as_separate,collinear with mu_eq; only M_conf identifiable
+M_conf=mu_eq+lam_eq/2,YES,appears alone in confined closed form
+mu_neq,NO,time-dependent; needs transient relaxation data
+lam_neq,NO,time-dependent; needs transient relaxation data
+eta_D,NO,relaxation time; needs time-resolved data
+H_c,NO_with_2pts,needs residual-vs-pressure curve (Fig 1B)
+eta_k,BOUNDED_ONLY,compaction near-instantaneous; no creep over 12h
+kappa_max,NO_with_2pts,needs residual-vs-pressure curve; tied to phi_min/phi0
+DATA_BUDGET_correction,5 eps_s points (Davenport Table 1) + 4 A_sup points (Danalou Table S3),multi-point curves EXIST without digitization; earlier '2 endpoints only' was wrong
+k(phi)_exponent,NO_from_eps_s,eps_s is SURFACE porosity; KC-with-eps_s errs 2.26-3.53x; inferred constriction contradicts measured 41%; binarization threshold confound
+bulk_phi,REQUIRES_FIGURE_DIGITIZATION,Danalou Fig S6 (density) / Fig S11 (3 methods) + a solid-polymer density value

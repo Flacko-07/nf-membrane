@@ -1,0 +1,58 @@
+{
+  "date": "2026-12-18",
+  "objective": "Audit, clean, verify, and complete the NF_MEMBRANE research project",
+  "baseline": {
+    "git_repository": false,
+    "python_command": "python resolves to unrelated Python 2.7.11; verification used py -3.14",
+    "verified_runtime": "Python 3.14.5 with NumPy 2.4.4",
+    "recovery_archive": "results/backups/nf_membrane_PROJECT_review_pre_rebuild.zip",
+    "recovery_archive_sha256": "77e5706aa661beb806b92bf4a0798de26418ede05d6bb6dbf04a5d5fb128c7bd",
+    "recovery_archive_manifest": "182 entries; all hashes matched; six raw PDFs present"
+  },
+  "changes": [
+    {
+      "change": "Moved the unsupported foam_plasticity implementation and misleading verification suite from active directories into prototype/quarantine with explicit rejected names.",
+      "reason": "Different isotropic viscous kinematics, clipped Newton state, silent best-effort nonconvergence, incomplete residual, tautological dissipation test, missing-data pass and withdrawn kappa_d claim.",
+      "active_imports": "None found outside its former test suite.",
+      "source_files_preserved": true
+    },
+    {
+      "change": "Updated the record-presence checker to verify the active M3/M4 and membrane records and list all quarantined implementations.",
+      "reason": "Do not present rejected foam code as active verification."
+    },
+    {
+      "change": "Added root project entry point, runtime dependency declaration, consolidated research report, source-to-equation traceability, and source-access updates.",
+      "reason": "Make current evidence, verification boundary, reproduction setup, and literature provenance discoverable."
+    },
+    {
+      "change": "Added a reproducible canonical long-form Davenport A1/A2 dataset builder and refreshed the digitization log.",
+      "reason": "Unify A1 digitized results with the A2 Table 1 transcription while retaining dataset identity, state, units, uncertainty classes and source traceability."
+    },
+    {
+      "change": "Layered Stack.step now validates its inputs and raises on exhausted flux iteration; a regression check verifies the accepted state remains unchanged after failure.",
+      "reason": "The previous implementation returned an unconverged hydraulic/solid state as valid after max_inner iterations."
+    }
+  ],
+  "verification": {
+    "verify_core": "9/9 pass",
+    "verify_viscoelastic": "9/9 pass",
+    "verify_compaction": "11/11 pass",
+    "verify_layered": "7/7 pass, including forced inner-solver failure and transactional state check",
+    "verify_membrane_base": "6/6 pass",
+    "verify_m9_final": "26 pass, 0 fail, 0 not run",
+    "reproduce_all": "All five unit suites and four main benchmarks pass; optional --slow studies not run.",
+    "canonical_dataset": "37 rows; A1/A2 separation and required provenance fields checked by builder",
+    "source_pdf_checksums": "6 checked, 0 mismatches",
+    "check_m9_manifest": "complete",
+    "project_review_bundle": "public bundle omits PDFs and ZIPs; internal SHA-256 manifest verified before publication",
+    "public_distribution": "Source papers and generated archives are excluded; links and SHA-256 provenance remain tracked."
+  },
+  "evidence_limitations": [
+    "Davenport supplementary information was not recovered.",
+    "A1 quantitative coupled transport is not experimentally validated or identified.",
+    "Ramon-Hoek square-array path expression is approximate and not independently validated by calculated Davenport effective thickness.",
+    "A1 and A2 must remain separate; no parameter transfer was made.",
+    "No pore-resolved numerical model is claimed because independent spatial morphology data are unavailable.",
+    "Layered history output uses synthetic parameters and is a numerical demonstration, not experimental validation."
+  ]
+}

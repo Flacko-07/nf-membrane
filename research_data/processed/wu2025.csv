@@ -1,0 +1,54 @@
+source_doi,dataset_id,membrane,layer,geometry,pressure_hydraulic_bar,TMP_bar,osmotic_bar,temperature_C,duration_s,quantity,value,unit,uncertainty_SD,sample_count,classification,figure_or_table,pdf_page,extraction_method
+10.1021/acs.est.5c02618,Wu2025,"TFC RO PA/PSU (BWRO,SWRO,handcast)",composite/PA/PSU,planar,,,,,,feed_hydraulic_pressure,60,bar,,,experimental_condition,SI 1.1,SI,SI_user_uploaded_PDF
+10.1021/acs.est.5c02618,Wu2025,"TFC RO PA/PSU (BWRO,SWRO,handcast)",composite/PA/PSU,planar,,,,,,temperature,23,C,,,experimental_condition,SI 1.1,SI,SI_user_uploaded_PDF
+10.1021/acs.est.5c02618,Wu2025,"TFC RO PA/PSU (BWRO,SWRO,handcast)",composite/PA/PSU,planar,,,,,,temperature_tolerance,1,C,,,experimental_condition,SI 1.1,SI,SI_user_uploaded_PDF
+10.1021/acs.est.5c02618,Wu2025,"TFC RO PA/PSU (BWRO,SWRO,handcast)",composite/PA/PSU,planar,,,,,,crossflow_rate,3,L/min,,,experimental_condition,SI 1.1,SI,SI_user_uploaded_PDF
+10.1021/acs.est.5c02618,Wu2025,"TFC RO PA/PSU (BWRO,SWRO,handcast)",composite/PA/PSU,planar,,,,,,cell_width,5,cm,,,apparatus,SI 1.1,SI,SI_user_uploaded_PDF
+10.1021/acs.est.5c02618,Wu2025,"TFC RO PA/PSU (BWRO,SWRO,handcast)",composite/PA/PSU,planar,,,,,,cell_length,8.5,cm,,,apparatus,SI 1.1,SI,SI_user_uploaded_PDF
+10.1021/acs.est.5c02618,Wu2025,"TFC RO PA/PSU (BWRO,SWRO,handcast)",composite/PA/PSU,planar,,,,,,channel_height,1,mm,,,apparatus,SI 1.1,SI,SI_user_uploaded_PDF
+10.1021/acs.est.5c02618,Wu2025,"TFC RO PA/PSU (BWRO,SWRO,handcast)",composite/PA/PSU,planar,,,,,,active_area_per_cell,42.5,cm^2,,,apparatus,SI 1.1,SI,SI_user_uploaded_PDF
+10.1021/acs.est.5c02618,Wu2025,"TFC RO PA/PSU (BWRO,SWRO,handcast)",composite/PA/PSU,planar,,,,,,number_of_cells,3,count,,,apparatus,SI 1.1,SI,SI_user_uploaded_PDF
+10.1021/acs.est.5c02618,Wu2025,"TFC RO PA/PSU (BWRO,SWRO,handcast)",composite/PA/PSU,planar,,,,,,precompaction_pressure,60,bar,,,experimental_condition,SI 1.1,SI,SI_user_uploaded_PDF
+10.1021/acs.est.5c02618,Wu2025,"TFC RO PA/PSU (BWRO,SWRO,handcast)",composite/PA/PSU,planar,,,,,,precompaction_duration,7200,s,,,experimental_condition,SI 1.1,SI,SI_user_uploaded_PDF
+10.1021/acs.est.5c02618,Wu2025,"TFC RO PA/PSU (BWRO,SWRO,handcast)",composite/PA/PSU,planar,,,,,,precompaction_fluid,DI_water,metadata,,,experimental_condition,SI 1.1,SI,SI_user_uploaded_PDF
+10.1021/acs.est.5c02618,Wu2025,"TFC RO PA/PSU (BWRO,SWRO,handcast)",composite/PA/PSU,planar,,,,,,TMP10_feed_salinity,61.11,g/L,,,experimental_condition,SI 1.1,SI,SI_user_uploaded_PDF
+10.1021/acs.est.5c02618,Wu2025,"TFC RO PA/PSU (BWRO,SWRO,handcast)",composite/PA/PSU,planar,,,,,,TMP30_feed_salinity,37.84,g/L,,,experimental_condition,SI 1.1,SI,SI_user_uploaded_PDF
+10.1021/acs.est.5c02618,Wu2025,"TFC RO PA/PSU (BWRO,SWRO,handcast)",composite/PA/PSU,planar,,,,,,TMP50_feed_salinity,13.01,g/L,,,experimental_condition,SI 1.1,SI,SI_user_uploaded_PDF
+10.1021/acs.est.5c02618,Wu2025,"TFC RO PA/PSU (BWRO,SWRO,handcast)",composite/PA/PSU,planar,,,,,,TMP10_osmotic_pressure,50,bar,,,derived_from_concentration,SI 1.1,SI,SI_user_uploaded_PDF
+10.1021/acs.est.5c02618,Wu2025,"TFC RO PA/PSU (BWRO,SWRO,handcast)",composite/PA/PSU,planar,,,,,,TMP30_osmotic_pressure,30,bar,,,derived_from_concentration,SI 1.1,SI,SI_user_uploaded_PDF
+10.1021/acs.est.5c02618,Wu2025,"TFC RO PA/PSU (BWRO,SWRO,handcast)",composite/PA/PSU,planar,,,,,,TMP50_osmotic_pressure,10,bar,,,derived_from_concentration,SI 1.1,SI,SI_user_uploaded_PDF
+10.1021/acs.est.5c02618,Wu2025,"TFC RO PA/PSU (BWRO,SWRO,handcast)",composite/PA/PSU,planar,,,,,,testing_sequences,high-to-low_TMP_and_low-to-high_TMP,protocol,,,experimental_condition,SI 1.1,SI,SI_user_uploaded_PDF
+10.1021/acs.est.5c02618,Wu2025,"TFC RO PA/PSU (BWRO,SWRO,handcast)",composite/PA/PSU,planar,,,,,,flush_pressure,10,bar,,,experimental_condition,SI 1.1,SI,SI_user_uploaded_PDF
+10.1021/acs.est.5c02618,Wu2025,"TFC RO PA/PSU (BWRO,SWRO,handcast)",composite/PA/PSU,planar,,,,,,flush_duration,1800,s,,,experimental_condition,SI 1.1,SI,SI_user_uploaded_PDF
+10.1021/acs.est.5c02618,Wu2025,"TFC RO PA/PSU (BWRO,SWRO,handcast)",composite/PA/PSU,planar,,,,,,flush_conductivity_target,10,uS/cm,,,experimental_condition,SI 1.1,SI,SI_user_uploaded_PDF
+10.1021/acs.est.5c02618,Wu2025,"TFC RO PA/PSU (BWRO,SWRO,handcast)",composite/PA/PSU,planar,,,,,,SEM_measurements_per_image,5,count,,,sample_count,SI 1.2,SI,SI_user_uploaded_PDF
+10.1021/acs.est.5c02618,Wu2025,"TFC RO PA/PSU (BWRO,SWRO,handcast)",composite/PA/PSU,planar,,,,,,MD_PA_thickness,1.5e-08,m,,,MD_input,SI 2.1.1,SI,SI_user_uploaded_PDF
+10.1021/acs.est.5c02618,Wu2025,"TFC RO PA/PSU (BWRO,SWRO,handcast)",composite/PA/PSU,planar,,,,,,MD_crosslink_degree,0.87,fraction,,,MD_input,SI 2.1.1,SI,SI_user_uploaded_PDF
+10.1021/acs.est.5c02618,Wu2025,"TFC RO PA/PSU (BWRO,SWRO,handcast)",composite/PA/PSU,planar,,,,,,MD_target_water_content,23,wt_pct,,,MD_input,SI 2.1.2,SI,SI_user_uploaded_PDF
+10.1021/acs.est.5c02618,Wu2025,"TFC RO PA/PSU (BWRO,SWRO,handcast)",composite/PA/PSU,planar,,,,,,MD_graphene_piston_size,5e-09,m,,,MD_input,SI 2.1.2,SI,SI_user_uploaded_PDF
+10.1021/acs.est.5c02618,Wu2025,"TFC RO PA/PSU (BWRO,SWRO,handcast)",composite/PA/PSU,planar,,,,,,MD_feed_reservoir_distance,6e-09,m,,,MD_input,SI 2.1.2,SI,SI_user_uploaded_PDF
+10.1021/acs.est.5c02618,Wu2025,"TFC RO PA/PSU (BWRO,SWRO,handcast)",composite/PA/PSU,planar,,,,,,MD_permeate_reservoir_distance,3e-09,m,,,MD_input,SI 2.1.2,SI,SI_user_uploaded_PDF
+10.1021/acs.est.5c02618,Wu2025,"TFC RO PA/PSU (BWRO,SWRO,handcast)",composite/PA/PSU,planar,,,,,,MD_feed_salinity,32,g/L,,,MD_input,SI 2.1.3,SI,SI_user_uploaded_PDF
+10.1021/acs.est.5c02618,Wu2025,"TFC RO PA/PSU (BWRO,SWRO,handcast)",composite/PA/PSU,planar,,,,,,MD_target_water_density,1000,kg/m^3,,,MD_input,SI 2.1.3,SI,SI_user_uploaded_PDF
+10.1021/acs.est.5c02618,Wu2025,"TFC RO PA/PSU (BWRO,SWRO,handcast)",composite/PA/PSU,planar,,,,,,PSD_probe_diameter,2.8e-10,m,,,MD_input,SI 2.2.4,SI,SI_user_uploaded_PDF
+10.1021/acs.est.5c02618,Wu2025,"TFC RO PA/PSU (BWRO,SWRO,handcast)",composite/PA/PSU,planar,,,,,,EMD_duration,5e-08,s,,,MD_input,SI 2.2.4,SI,SI_user_uploaded_PDF
+10.1021/acs.est.5c02618,Wu2025,"TFC RO PA/PSU (BWRO,SWRO,handcast)",composite/PA/PSU,planar,,,,,,NEMD_duration,1.5e-07,s,,,MD_input,SI 2.2.4,SI,SI_user_uploaded_PDF
+10.1021/acs.est.5c02618,Wu2025,"TFC RO PA/PSU (BWRO,SWRO,handcast)",composite/PA/PSU,planar,,,,,,MD_equilibration_protocol,21-step,metadata,,,MD_input,SI 2.2.5,SI,SI_user_uploaded_PDF
+10.1021/acs.est.5c02618,Wu2025,"TFC RO PA/PSU (BWRO,SWRO,handcast)",composite/PA/PSU,planar,,,,,,MD_NVT_relaxation,5e-10,s,,,MD_input,SI 2.2.5,SI,SI_user_uploaded_PDF
+10.1021/acs.est.5c02618,Wu2025,"TFC RO PA/PSU (BWRO,SWRO,handcast)",composite/PA/PSU,planar,,,,,,MD_temperature,300,K,,,MD_input,SI 2.2.5,SI,SI_user_uploaded_PDF
+10.1021/acs.est.5c02618,Wu2025,"TFC RO PA/PSU (BWRO,SWRO,handcast)",composite/PA/PSU,planar,,,,,,MD_timestep,2e-16,s,,,MD_input,SI 2.2.5,SI,SI_user_uploaded_PDF
+10.1021/acs.est.5c02618,Wu2025,"TFC RO PA/PSU (BWRO,SWRO,handcast)",composite/PA/PSU,planar,,,,,,MD_compressive_strain_target,0.3,fraction,,,MD_input,SI 2.2.5,SI,SI_user_uploaded_PDF
+10.1021/acs.est.5c02618,Wu2025,"TFC RO PA/PSU (BWRO,SWRO,handcast)",composite/PA/PSU,planar,,,,,,MD_strain_rate_as_printed,10x8 s^-1 (ambiguous typography; likely 1e8),metadata,,,discrepancy_flag,SI 2.2.5,SI,SI_user_uploaded_PDF
+10.1021/acs.est.5c02618,Wu2025,"TFC RO PA/PSU (BWRO,SWRO,handcast)",composite/PA/PSU,planar,,,,,,compaction_at_50bar_TMP,up_to_0.30,fraction,,,direct_measurement,Abstract,SI,SI_user_uploaded_PDF
+10.1021/acs.est.5c02618,Wu2025,"TFC RO PA/PSU (BWRO,SWRO,handcast)",composite/PA/PSU,planar,,,,,,compaction_at_10bar_TMP,<0.10,fraction,,,direct_measurement,Abstract,SI,SI_user_uploaded_PDF
+10.1021/acs.est.5c02618,Wu2025,"TFC RO PA/PSU (BWRO,SWRO,handcast)",composite/PA/PSU,planar,,,,,,pressure_transition_effect,no_notable_change,qualitative,,,direct_measurement,Abstract,SI,SI_user_uploaded_PDF
+10.1021/acs.est.5c02618,Wu2025,"TFC RO PA/PSU (BWRO,SWRO,handcast)",composite/PA/PSU,planar,,,,,,irreversibility,PSU_irreversible_PA_recovers,qualitative,,,direct_measurement,Abstract,SI,SI_user_uploaded_PDF
+10.1021/acs.est.5c02618,Wu2025,"TFC RO PA/PSU (BWRO,SWRO,handcast)",composite/PA/PSU,planar,,,,,,flux_friction,contributes_to_deformation_of_both_layers,qualitative,,,direct_measurement,Abstract,SI,SI_user_uploaded_PDF
+10.1021/acs.est.5c02618,Wu2025,"TFC RO PA/PSU (BWRO,SWRO,handcast)",composite/PA/PSU,planar,,,,,,PROTOCOL_COMPARABILITY,NOT_equivalent_to_A/B/C/D:_TMP_via_osmotic_at_fixed_60bar_hydraulic,metadata,,,comparability_note,SI 1.1,SI,SI_user_uploaded_PDF
+10.1021/acs.est.5c02618,Wu2025,MD PA film,PA,NEMD,,,,,,NEMD_applied_pressure,10,MPa,,,MD_input,SI 2.2.1,S4,SI_user_uploaded_PDF
+10.1021/acs.est.5c02618,Wu2025,MD PA film,PA,NEMD,,,,,,NEMD_applied_pressure,20,MPa,,,MD_input,SI 2.2.1,S4,SI_user_uploaded_PDF
+10.1021/acs.est.5c02618,Wu2025,MD PA film,PA,NEMD,,,,,,NEMD_applied_pressure,30,MPa,,,MD_input,SI 2.2.1,S4,SI_user_uploaded_PDF
+10.1021/acs.est.5c02618,Wu2025,MD PA film,PA,NEMD,,,,,,NEMD_applied_pressure,60,MPa,,,MD_input,SI 2.2.1,S4,SI_user_uploaded_PDF
+10.1021/acs.est.5c02618,Wu2025,MD PA film,PA,NEMD,,,,,,NEMD_applied_pressure,90,MPa,,,MD_input,SI 2.2.1,S4,SI_user_uploaded_PDF
+10.1021/acs.est.5c02618,Wu2025,MD PA film,PA,NEMD,,,,,,NEMD_applied_pressure,120,MPa,,,MD_input,SI 2.2.1,S4,SI_user_uploaded_PDF
+10.1021/acs.est.5c02618,Wu2025,MD PA film,PA,NEMD,,,,,,NEMD_applied_pressure,150,MPa,,,MD_input,SI 2.2.1,S4,SI_user_uploaded_PDF
