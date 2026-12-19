@@ -1,0 +1,2 @@
+dataset_id,classification,seed,parent_graphs,samples,geometry,edge_law,viscosity_Pa_s,nominal_side_m,nominal_radius_m,source_data,notes
+m15_synthetic_pore_v1,synthetic,1515,48,192,4x4x4 cubic pore bodies with seeded face diagonals,cylindrical Poiseuille plus Kirchhoff node balance,0.001,1e-6,7e-8,none,Affine deformation and seeded irreversible conductance loss are synthetic assumptions; not membrane images or validation

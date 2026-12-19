@@ -38,11 +38,17 @@ experimental record keeps Davenport A1 (commercial SW30-XLE) separate from A2
   membrane deformation and transport-resistance evidence, with a held-out bulk-support
   comparison.
 - [M13 transport discrimination and experimental design](docs/M13_TRANSPORT_DISCRIMINATION_AND_EXPERIMENTAL_DESIGN.md): held-out T0/T1 results, why T2 is not identifiable, and a paired measurement protocol.
-- [Milestone completion matrix](docs/MILESTONE_COMPLETION_MATRIX.md): auditable M0–M13 status and project readiness.
+- [Milestone completion matrix](docs/MILESTONE_COMPLETION_MATRIX.md): auditable M0–M15 status and project readiness.
 - [M13 change ledger](docs/M13_CHANGE_LEDGER.md): implementation scope and verification record.
 - [M14 reproduction guide](docs/REPRODUCING_RESEARCH_RESULTS.md): environment setup, full milestone reruns and stored-output comparisons.
 - [M14 release checklist](docs/RELEASE_CHECKLIST.md): scientific readiness, source policy and license/citation actions before a public release.
 - [M14 change ledger](docs/M14_CHANGE_LEDGER.md): final audit, quality gates and release-preparation commit.
+- [M15 scientific report](docs/M15_SCIENTIFIC_REPORT.md): synthetic tensorial pore-network/GNN results, limits and experimental gaps.
+- [M15 tensor derivations](docs/M15_TENSOR_DERIVATIONS.md): configuration-aware kinematics, stress maps, work and tangent transformations.
+- [M15 graph specification](docs/M15_GRAPH_REPRESENTATION.md): pore graph contract, Kirchhoff solver and affine throat assumptions.
+- [M15 GNN architecture](docs/M15_GNN_ARCHITECTURE.md): conventional/equivariant/tensorial models and reproduction configuration.
+- [M15 data provenance](docs/M15_DATA_PROVENANCE.md): synthetic benchmark provenance and compatibility audit for existing experiments.
+- [M15 change ledger](docs/M15_CHANGE_LEDGER.md): baseline, implementation, test record and remaining gates.
 - [Constitutive equation audit](docs/M9_EQUATION_AUDIT.md): derivation to implementation
   checks.
 - [Dataset pairing audit](docs/M9_10_DATASET_PAIRING_AUDIT.md): A1/A2 separation.
@@ -67,6 +73,22 @@ python benchmarks/m14_release_reproducibility.py
 The M14 runner executes the M10/M11 long analyses and the M13 reproduction suite,
 compares regenerated scientific artifacts with stored versions, and retains
 per-command logs under `results/reproduction/m14/` while restoring historical outputs.
+
+## M15 tensorial graph prototype
+
+The M15 models are isolated from `core/` and the active M2 solver. They use optional
+PyTorch dependencies (`research/m15_tensorial_gnn/requirements.txt`) and only synthetic
+pore networks; they do not constitute membrane validation. Reproduce the independent
+tensor/network checks and deterministic graph-learning benchmark from the repository
+root with:
+
+```bash
+py -3.14 -m research.m15_tensorial_gnn.verify_m15
+py -3.14 -m research.m15_tensorial_gnn.train_benchmark
+```
+
+Machine-readable synthetic data, provenance, prediction metrics, bootstrap uncertainty
+and training environment are written to `results/m15/`.
 
 For A2 transport results, run `benchmarks/calibration/a2_tier2_integration.py`,
 `a2_tier2_assessment.py`, `a2_predictive_test.py` and `a2_null_comparison.py` from the
