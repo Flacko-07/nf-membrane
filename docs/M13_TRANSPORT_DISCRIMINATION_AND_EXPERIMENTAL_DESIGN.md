@@ -40,7 +40,7 @@ The reproducible calculation is [`m13_competing_transport_models.py`](../benchma
 
 Run `python benchmarks/m13_reproducibility.py` with the declared Python 3.14 / NumPy 2 environment. It executes the current CI checks for the data contract, constitutive/layered engine, M9 equation audit, M10 optimization and Fisher handling, M11 forward observation model, and M12/M13 transport calculations. It saves one log per command and a machine-readable summary under `results/reproduction/m13/`. The runner preserves the historical M9 audit JSON/CSV by restoring their pre-run contents after those audit scripts execute.
 
-The M13 verification script contains eight calibration/holdout/physical-bound/evidence-gate assertions. A local Windows Python 3.14.5 / NumPy 2.4.4 run passed all fifteen commands in the M13 reproduction set. The workflow adds the M13 verifier to GitHub Actions; remote CI remains pending because this worktree has not been pushed. The long scheduled M11 design workflow was not rerun because M13 changes no M11 implementation and those benchmark scripts rewrite their historical result paths.
+The M13 verification script contains eight calibration/holdout/physical-bound/evidence-gate assertions. A local Windows Python 3.14.5 / NumPy 2.4.4 run passed all fifteen commands in the M13 reproduction set. The M13 commit is on the remote branch and the GitHub “Verify NF membrane” push workflow completed successfully ([run 4](https://github.com/Flacko-07/nf-membrane/actions/runs/50446795063)). The separate scheduled M11 design workflow was not run in M13 because that milestone did not change M11; M14 performs a release-level long-benchmark run with generated outputs isolated from historical records.
 
 ## What each imaging method measures
 

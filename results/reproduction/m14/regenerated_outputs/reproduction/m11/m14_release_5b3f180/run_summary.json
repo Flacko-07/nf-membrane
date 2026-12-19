@@ -1,0 +1,110 @@
+{
+  "label": "m14_release",
+  "tested_commit": "5b3f1807ce843c45fa1e8055fa5494da9f8fd53d",
+  "tested_tree": "b27fc6cfb1a7e4890b01bdfb09863dd294031db8",
+  "branch": "codex/rebuild-nf-membrane",
+  "working_tree_clean_before_tests": false,
+  "status_before_tests": "## codex/rebuild-nf-membrane...origin/codex/rebuild-nf-membrane\n M README.md\n M benchmarks/m13_reproducibility.py\n M docs/FINAL_RESEARCH_REPORT.md\n M docs/M13_CHANGE_LEDGER.md\n M docs/M13_TRANSPORT_DISCRIMINATION_AND_EXPERIMENTAL_DESIGN.md\n M docs/MILESTONE_COMPLETION_MATRIX.md\n M results/audit/m9_final_verification.json\n M results/m10/a2_covariance_loo_summary.csv\n M results/m10/a2_covariance_sensitivity.csv\n M results/m10/a2_leave_one_pressure_out.csv\n M results/m10/poroelastic_alpha_sensitivity.csv\n M results/m10/synthetic_design_rank.csv\n M results/m10/synthetic_identifiability.json\n M results/m11/design_analysis.json\n M results/m11/design_scores.csv\n M results/m11/forward_model_trajectories.csv\n M results/reproduction/m10/windows/01_verify_data_contract.log\n M results/reproduction/m10/windows/02_verify_core.log\n M results/reproduction/m10/windows/03_verify_membrane_base.log\n M results/reproduction/m10/windows/04_verify_viscoelastic.log\n M results/reproduction/m10/windows/05_verify_compaction.log\n M results/reproduction/m10/windows/06_verify_layered.log\n M results/reproduction/m10/windows/07_verify_m10_optimizations.log\n M results/reproduction/m10/windows/08_elastic_two_layer.log\n M results/reproduction/m10/windows/09_visco_relaxation.log\n M results/reproduction/m10/windows/10_history_dependence.log\n M results/reproduction/m10/windows/11_profile_layered_step.log\n M results/reproduction/m10/windows/12_compare_layered_optimization.log\n M results/reproduction/m10/windows/13_layered_history.log\n M results/reproduction/m10/windows/14_verify_m9_final.log\n M results/reproduction/m10/windows/15_check_m9_manifest.log\n M results/reproduction/m10/windows/16_m10_a2_discrimination.log\n M results/reproduction/m10/windows/17_m10_synthetic_identifiability.log\n M results/reproduction/m10/windows/18_m10_poroelastic_sensitivity.log\n M results/reproduction/m10/windows/run_summary.json\n M results/reproduction/m13/09_check_m9_manifest.log\n M results/reproduction/m13/run_summary.json\n?? benchmarks/check_release_docs.py\n?? benchmarks/m14_release_reproducibility.py\n?? docs/M14_CHANGE_LEDGER.md\n?? docs/RELEASE_CHECKLIST.md\n?? docs/REPRODUCING_RESEARCH_RESULTS.md\n?? results/reproduction/m14/",
+  "python": "3.14.5 (tags/v3.14.5:5607950, May 10 2026, 10:43:50) [MSC v.1944 64 bit (AMD64)]",
+  "numpy": "2.4.4",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "cpu_count_logical": 16,
+  "declared_requirements": [
+    "numpy>=2.0,<3"
+  ],
+  "commands": [
+    {
+      "command": "benchmarks/verify_data_contract.py",
+      "exit_code": 0,
+      "status": "PASS",
+      "runtime_seconds": 0.192704,
+      "log": "01_verify_data_contract.log"
+    },
+    {
+      "command": "tests/verify_core.py",
+      "exit_code": 0,
+      "status": "PASS",
+      "runtime_seconds": 0.469529,
+      "log": "02_verify_core.log"
+    },
+    {
+      "command": "tests/verify_membrane_base.py",
+      "exit_code": 0,
+      "status": "PASS",
+      "runtime_seconds": 0.593074,
+      "log": "03_verify_membrane_base.log"
+    },
+    {
+      "command": "tests/verify_viscoelastic.py",
+      "exit_code": 0,
+      "status": "PASS",
+      "runtime_seconds": 5.335622,
+      "log": "04_verify_viscoelastic.log"
+    },
+    {
+      "command": "tests/verify_compaction.py",
+      "exit_code": 0,
+      "status": "PASS",
+      "runtime_seconds": 2.133123,
+      "log": "05_verify_compaction.log"
+    },
+    {
+      "command": "tests/verify_layered.py",
+      "exit_code": 0,
+      "status": "PASS",
+      "runtime_seconds": 1.214613,
+      "log": "06_verify_layered.log"
+    },
+    {
+      "command": "tests/verify_m10_optimizations.py",
+      "exit_code": 0,
+      "status": "PASS",
+      "runtime_seconds": 0.459674,
+      "log": "07_verify_m10_optimizations.log"
+    },
+    {
+      "command": "tests/verify_m10_fisher_identifiability.py",
+      "exit_code": 0,
+      "status": "PASS",
+      "runtime_seconds": 0.374297,
+      "log": "08_verify_m10_fisher_identifiability.log"
+    },
+    {
+      "command": "tests/verify_m11_forward_observation_model.py",
+      "exit_code": 0,
+      "status": "PASS",
+      "runtime_seconds": 1.830463,
+      "log": "09_verify_m11_forward_observation_model.log"
+    },
+    {
+      "command": "benchmarks/m9_constitutive_audit.py",
+      "exit_code": 0,
+      "status": "PASS",
+      "runtime_seconds": 8.091379,
+      "log": "10_m9_constitutive_audit.log"
+    },
+    {
+      "command": "benchmarks/verify_m9_final.py",
+      "exit_code": 0,
+      "status": "PASS",
+      "runtime_seconds": 7.998289,
+      "log": "11_verify_m9_final.log"
+    },
+    {
+      "command": "benchmarks/check_m9_manifest.py",
+      "exit_code": 0,
+      "status": "PASS",
+      "runtime_seconds": 0.358205,
+      "log": "12_check_m9_manifest.log"
+    },
+    {
+      "command": "benchmarks/m10_synthetic_identifiability.py",
+      "exit_code": 0,
+      "status": "PASS",
+      "runtime_seconds": 5.299605,
+      "log": "13_m10_synthetic_identifiability.log"
+    }
+  ],
+  "overall": "PASS",
+  "status_after_tests": "## codex/rebuild-nf-membrane...origin/codex/rebuild-nf-membrane\n M README.md\n M benchmarks/m13_reproducibility.py\n M docs/FINAL_RESEARCH_REPORT.md\n M docs/M13_CHANGE_LEDGER.md\n M docs/M13_TRANSPORT_DISCRIMINATION_AND_EXPERIMENTAL_DESIGN.md\n M docs/MILESTONE_COMPLETION_MATRIX.md\n M results/audit/m9_constitutive_audit.json\n M results/audit/m9_final_verification.json\n M results/m10/a2_covariance_loo_summary.csv\n M results/m10/a2_covariance_sensitivity.csv\n M results/m10/a2_leave_one_pressure_out.csv\n M results/m10/poroelastic_alpha_sensitivity.csv\n M results/m10/synthetic_design_rank.csv\n M results/m10/synthetic_identifiability.json\n M results/m11/design_analysis.json\n M results/m11/design_scores.csv\n M results/m11/forward_model_trajectories.csv\n M results/reproduction/m10/windows/01_verify_data_contract.log\n M results/reproduction/m10/windows/02_verify_core.log\n M results/reproduction/m10/windows/03_verify_membrane_base.log\n M results/reproduction/m10/windows/04_verify_viscoelastic.log\n M results/reproduction/m10/windows/05_verify_compaction.log\n M results/reproduction/m10/windows/06_verify_layered.log\n M results/reproduction/m10/windows/07_verify_m10_optimizations.log\n M results/reproduction/m10/windows/08_elastic_two_layer.log\n M results/reproduction/m10/windows/09_visco_relaxation.log\n M results/reproduction/m10/windows/10_history_dependence.log\n M results/reproduction/m10/windows/11_profile_layered_step.log\n M results/reproduction/m10/windows/12_compare_layered_optimization.log\n M results/reproduction/m10/windows/13_layered_history.log\n M results/reproduction/m10/windows/14_verify_m9_final.log\n M results/reproduction/m10/windows/15_check_m9_manifest.log\n M results/reproduction/m10/windows/16_m10_a2_discrimination.log\n M results/reproduction/m10/windows/17_m10_synthetic_identifiability.log\n M results/reproduction/m10/windows/18_m10_poroelastic_sensitivity.log\n M results/reproduction/m10/windows/run_summary.json\n M results/reproduction/m13/09_check_m9_manifest.log\n M results/reproduction/m13/run_summary.json\n?? benchmarks/check_release_docs.py\n?? benchmarks/m14_release_reproducibility.py\n?? docs/M14_CHANGE_LEDGER.md\n?? docs/RELEASE_CHECKLIST.md\n?? docs/REPRODUCING_RESEARCH_RESULTS.md\n?? results/reproduction/m11/m14_release_5b3f180/\n?? results/reproduction/m14/"
+}

@@ -1,242 +1,93 @@
-# NF_MEMBRANE — consolidated research report
+# NF Membrane — final research report
 
-**Status:** computational verification complete for the implemented M3/M4 engine;
-experimental inference is bounded by available A1/A2 evidence. No coupled A1 model is
-claimed experimentally validated.
+**Scientific readiness: B — computationally complete for the implemented analyses; independent experimental validation remains required.** The evidence supports a verified finite-strain and layered-transport research framework, not a uniquely calibrated or independently validated A1 membrane model. The milestone audit is in [`MILESTONE_COMPLETION_MATRIX.md`](MILESTONE_COMPLETION_MATRIX.md); the M14 release audit is in [`RELEASE_CHECKLIST.md`](RELEASE_CHECKLIST.md).
 
-**Research readiness:** B — computationally complete for the current implemented
-analyses, with independent experimental validation still required. The M0–M13 evidence
-and status audit is in [the milestone completion matrix](MILESTONE_COMPLETION_MATRIX.md).
+## 1. Research question
 
-## Research question
+The project asks how pressure-driven finite-strain deformation, viscoelastic relaxation and irreversible compaction can change transport through thin-film composite nanofiltration and reverse-osmosis membranes, and which parts of that description are supported by observations. The central unresolved question is whether measured support compaction predicts composite water-permeance loss, or whether additional selective-layer or support-interface resistance is needed.
 
-The project asks how pressure driven deformation of the porous support in a thin film
-composite membrane can change composite water transport, and which finite strain,
-viscoelastic and irreversible compaction mechanisms can be justified from the available
-measurements. The implementation provides a verified material point and layered
-calculation framework; the current experiments do not identify a unique A1 constitutive
-or transport model.
+## 2. Constitutive model and numerical implementation
 
-## Active implementation
+The protected active engine uses the multiplicative split
 
-The authoritative constitutive implementation is `core/hyperelastic.py`,
-`core/viscoelastic.py` and `core/visco_compaction.py`, assembled by `membrane/`. The
-kinematics use `F = F_e F_v F_c`, with isochoric anisotropic `F_v` and isotropic
-compaction `F_c = exp(-kappa/3) I`. Stresses and internal forces follow from the
-implemented free energy. The M9 equation audit checks energy derivatives, Mandel
-conjugacy, dissipation identities, tangent consistency, admissible bounds and solver
-failure behavior. The layered flux solver now raises explicitly when its inner
-iteration limit is reached; regression coverage confirms the accepted input state
-remains unchanged on failure. The separate scalar foam diagnostic is phenomenological. It is not
-the active constitutive engine and its fitted pressure scale must not be transferred to
-a Mandel stress yield surface.
+`F = F_e F_v F_c`, with `F_c = exp(-kappa/3) I`.
 
-Older rejected foam code has been moved to `prototype/quarantine/`; it is not imported,
-tested as current science, or included in the active model API.
+Its stored energy is an equilibrium and nonequilibrium compressible hyperelastic energy plus isotropic hardening, `Psi = Psi_0(sF) + Psi_0(sF F_v^-1) + H_c kappa^2/2`, where `s = exp(kappa/3)`. The Maxwell variable has an isochoric, deviatoric driving flow; the scalar irreversible compaction rate is driven by the energy-derived force and is bounded by `kmax`. The one-dimensional confined update solves the implicit material response. `membrane/layered.py` couples material points through effective stress and a scalar porosity/permeability closure to series Darcy resistance.
 
-## Experimental evidence and model results
+The layered solver resolves through-thickness variation. It does not resolve three-dimensional pores, directional permeability, selective-layer defects, support-interface connectivity, module concentration polarization, fouling or scaling. A scalar foam diagnostic and rejected foam implementations are not the active constitutive engine. **No M14 or M13 changes modify `core/`.**
 
-### A1 — commercial SW30-XLE
+## 3. Experimental datasets and source provenance
 
-Davenport et al. (2020) report a decline in loaded composite permeance with pressure and
-substantial residual support thickness reduction after unloading; PALS indicates that
-the selective layer does not irreversibly compact under the examined protocol. This
-supports a qualitative association between support changes and composite loss. It does
-not supply an isolated SW30 support permeability, surface porosity or loaded support
-stretch. Quantitative coupling and mechanical parameter calibration for A1 are therefore
-not identified. The figure digitization and prose values that differ are retained as
-separate records.
+| Dataset/source | Architecture and observations | Evidence boundary |
+|---|---|---|
+| Davenport et al. (2020), [DOI](https://doi.org/10.1016/j.memsci.2020.118268) | A1 is commercial SW30-XLE PA/PSf TFC. Figure 1B support thickness is post-unloading; permeance is measured under hydraulic pressure. PALS reports no irreversible PA free-volume-radius change for the studied protocol. A2 is a separate laboratory PA/PSf TFC on Sepro PS20. | A1 has no isolated support permeability or loaded support morphology. A2 reported geometry can reconstruct a calculated effective thickness, not provide an independent target or a parameter transfer to A1. Davenport SI remains missing. |
+| Xu et al. (2024), [DOI](https://doi.org/10.1021/acs.est.4c01639) | Competing reversible viscoelastic/Kelvin–Voigt interpretation and material/source conditions recorded in the data audit. | The equations return to the initial state on full unloading; they do not provide an irreversible-set law. |
+| Ding et al. (2024), [DOI](https://doi.org/10.1021/acs.est.4c05865) | Dry DMA/EIS/SEM layer-sensitive compaction of multilayer NF/RO membranes up to 300 psi. | Supports backing and interlayer deformation mechanisms, but does not measure water permeance and cannot validate 150-bar transport. |
+| Ranieri et al. (2024), [DOI](https://doi.org/10.1016/j.desal.2024.118037) | OCT tracks membrane-surface and permeate-spacer deformation under 0–55 bar RO operation. | Surface intrusion is not through-thickness support strain or support permeability. Full-text measurement details remain access-limited in this review. |
+| Wu et al. (2025), [DOI](https://doi.org/10.1021/acs.estlett.5c00529) | Commercial BWRO/SWRO/HPRO wet transport and separate dry loaded microscopy/XCT protocols to 120 bar. | The transport and morphology series are not same-state paired data; voxel size and scalar pore-size distributions do not establish nanometre hydraulic connectivity. This source is distinct from the other Wu DOI in the register. |
+| Danalou et al. (2026), [DOI](https://doi.org/10.1021/acs.est.6c02708) | Veolia AD seawater TFC; measured composite permeance, strain-corrected support permeance and surface porosity at 0/55/80/100 bar. | The disconnected-nodule fraction Q is fitted to the composite permeance at each pressure. The proposed interfacial disconnection is not a direct observation. The paper's 150-bar TFC value lacks a matching Table S3 support value. |
 
-### A2 — laboratory PA/PSf on Sepro PS20
+The machine-readable source register and source access records are under `research_data/`. External papers are not tracked in the public tree; provenance links and checksums for supplied source material are recorded. A1, A2, Veolia AD, and the other published membranes remain separate systems and sample states.
 
-The A2 Table 1 surface porosity, modal pore radius and selective layer thickness
-reconstruct Davenport's *calculated* effective thickness using Ramon et al.'s Eq. (7),
-with no fitted geometric coefficient. This is a consistency check against a calculated
-quantity. The one point calibration plus geometry predicts the other measured A2
-permeance rows substantially better than a constant permeance null in the recorded
-comparison. The result is evidence that the geometric path model is a useful A2
-predictor for this dataset, not independent validation of the assumed pore geometry.
+## 4. What has been demonstrated
 
-The A2 support pore geometry is idealized as a square array; the mapping from modal PSD
-radius to the model radius is assumed. Ramon et al. describe Eq. (7) as an approximate
-trend relation and show deviations from numerical solutions, particularly at low
-porosity. The low porosity A2 states and missing Davenport SI limit stronger conclusions.
+### Mathematical verification
 
-## Verification results
+Analytical and independent numerical checks cover reference-state stress, objectivity, isotropy, derivatives of energy/stress, the confined limit, Maxwell dissipation, compaction bounds and evolution, and the layered solver contracts. M9 reports 26/26 constitutive audit probes passing with no not-run rows. M10 checks the scalar solver optimization against an independent retained matrix/Newton reference without changing equations.
 
-The independent checks run on this checkout under Python 3.14.5 and NumPy 2.4.4:
+### Numerical verification
 
-| Check | Result |
-|---|---:|
-| Hyperelastic core | 9/9 pass |
-| Viscoelastic branch | 9/9 pass |
-| Compaction branch | 11/11 pass |
-| Layered assembly | 7/7 pass, including a forced failure and transactional state check |
-| Membrane base | 6/6 pass |
-| M9 equation and numerical contract | 26 pass, 0 fail, 0 not run |
-| M9 record presence manifest | complete |
+The supported tests verify core and layered behavior, solver failure handling, data contracts, constitutive audit, optimization equivalence, Fisher-rank handling and M11 forward-observation operators. The M8 time/cell refinement records convergence for its selected synthetic benchmark, while peak local compaction remains more grid-sensitive than the integrated permeance. M10/M11 reproduction logs preserve runtime and command-level results.
 
-These are mathematical, numerical and code verification results. They are not
-experimental validation. The foam implementation rejected during this audit was
-removed from active imports and retained in quarantine because its internal state
-kinematics and solver behavior contradicted the verified engine contract.
+### Internal computational comparisons
 
-## Parameters and identifiability
+- For A2, the one-calibration-point Ramon–Hoek square-array geometry predicts the four within-series held-out permeance points better than a constant-permeance null (LOO RMSE 0.02387 vs 0.28529 LMH/bar). This is not an external validation: it uses one study, approximate geometry, and missing input covariance.
+- M11 runs M0/M1/M2 through the actual layered solver and evaluates candidate observations and Fisher sensitivity under declared synthetic scenarios/noise assumptions. These results guide experiments; they are not measured membrane behavior or parameter estimates.
+- M13 compares Danalou T0/T1 on three held-out pressures. T1 improves the score but retains systematic error, as reported below.
 
-The A1 residual thickness data alone do not identify equilibrium elastic constants,
-Maxwell parameters, loaded support deformation, the mapping between applied hydraulic
-pressure and mean Mandel stress, or a unique irreversible compaction law. A scalar
-pressure fit remains a phenomenological diagnostic. Parameters inferred from A2 are not
-transferred to A1. The A2 geometry uses reported inputs and no fitted coefficient, but
-its pore radius correspondence and idealized arrangement remain assumptions.
+### Independent experimental validation
 
-## Reproduction and data status
+The literature provides independent mechanism-level measurements: dry layer-resolved compaction, wet module surface intrusion, high-pressure transport, and measured support resistance/morphology. It does **not** provide paired, state-matched measurements sufficient to validate the project's coupled finite-strain M2 mechanics/transport parameters on A1. No A1 constitutive parameter is claimed experimentally calibrated.
 
-Runtime dependency and verification commands are in the root README and
-`requirements.txt`. Input values, digitization logs, source access and SHA-256 provenance
-are under `research_data/`. A full review archive with the six original PDFs is retained
-and regenerated with the project bundle script.
+## 5. Model discrimination and identifiability
 
-## Open limitations and next milestone
+The eight-parameter confined `FullParams` model is not identifiable from A1's small number of residual thickness/permeance observations. A1 support thickness is residual after unloading; composite permeance is measured under pressure. Elastic moduli, Maxwell times, compaction parameters, hydraulic stress mapping, loaded support strain and transport partition cannot be uniquely recovered from those separate states. A2 cannot fill that gap because it is a different membrane.
 
-The Davenport supplementary information, including the original effective-thickness
-calculation, was not recovered. A1 needs independent support transport and surface
-porosity measurements, plus loaded-state mechanical characterization, before a
-quantitative coupled model can be calibrated. A2 would benefit from measured pore
-spatial statistics or pore-resolved imaging, uncertainty covariance for porosity and
-radius, and independent path-length or effective-diffusivity measurements. Until such
-data exist, a pore-scale numerical solution would add assumed geometry rather than
-resolve the experimental identifiability problem.
+M10's actual-solver Fisher calculation covers four grouped support parameters, not the full eight-parameter material record. Full-state synthetic observations improve local rank/conditioning relative to loaded permeance-only or residual-only observations, but remain scenario-dependent. The M11 minimum design's 3-sigma separation is a synthetic model-discrimination result under assumed measurement noise; it does not establish that real instruments achieve that noise or that actual membranes follow the tested parameter scenarios.
 
-The next milestone is a source-complete A2 dataset package and a blinded A2 prediction
-using independently measured morphology, followed by A1-specific support measurements.
-Detailed derivations and audit history remain in the linked documents; source-to-equation
-mapping is in `docs/SOURCE_TRACEABILITY.md`.
+## 6. M12–M13 transport-resistance analysis
 
-## M12 update: external validation and resistance discrimination
+The simplest resistance nulls use the Danalou Veolia AD Table S3 values. All permeance values have units LMH/bar; the 0-bar point calibrates each model and 55/80/100 bar are held out.
 
-Independent studies now provide layer-sensitive dry compaction evidence, in-operando
-membrane/spacer displacement, and high-pressure support morphology and wet transport.
-They are complementary but not same-sample paired validation of the A1 model. A
-one-point-calibrated fixed selective-layer plus measured-support series-resistance
-baseline underpredicts the observed permeance loss in held-out Danalou 55–100 bar data,
-showing that measured bulk support resistance alone is insufficient for that material
-and protocol. The candidate interfacial disconnection explanation remains unverified:
-its pressure-specific fraction is fitted, not measured. No active constitutive equation
-or internal variable was changed. Full evidence, extraction limits and reproducible
-predictions are in [the M12 report](M12_EXTERNAL_VALIDATION_REPORT.md).
+| Pressure | Observed TFC | T0 constant-composite | T1 constant PA + measured support |
+|---:|---:|---:|---:|
+| 0 bar (calibration) | 2.440 | 2.440 | 2.440 |
+| 55 bar | 1.710 | 2.440 | 2.358 |
+| 80 bar | 1.440 | 2.440 | 2.161 |
+| 100 bar | 1.240 | 2.440 | 1.965 |
 
-## M10 update: model discrimination and identifiability
+T0 held-out RMSE is 0.9955 LMH/bar (MAPE 69.6%); T1 RMSE is 0.6987 LMH/bar (MAPE 48.8%). T1 overpredicts all three observed values by 37.9%, 50.1% and 58.4%. This rejects the **constant-selective-layer plus measured-support** baseline for this series; it does not prove an interface mechanism. The table has no reported replicate count or uncertainty, so these are deterministic point metrics, not statistical model-selection evidence.
 
-M10 preserves the current M2 engine as a verified reference and does not add
-unidentified anisotropic or poroelastic parameters. The 8-value `FullParams` model
-cannot be identified from at most four higher-pressure contrasts in A1 residual
-post-unloading thickness; the separate A1 permeance observations were collected under
-applied hydraulic pressure. Local stress,
-loading/recovery timing and loaded strain are also unmeasured. A1's four permeance
-means observe total composite resistance, not support, selective-layer and interface
-parts separately. A2's calculated effective thickness and intrinsic permeance are not
-counted as additional observations.
+The full paper attributes a fraction of loss using its own multi-mechanism resistance model. The M9 audit, M12 one-point series-resistance check and M13 T0/T1 errors use different quantities/assumptions and must not be conflated with that attribution. Surface porosity or pore diameter alone does not establish connected PA/support pathways. A pressure-specific Q fitted to reproduce the same transport data cannot be used as independent morphology input. Therefore T2 (morphology-informed interface resistance) has no independently calibrated regressor and is not fit; T3 additional physics is not justified. The exact equations, machine-readable outputs and source locations are in [`M13_TRANSPORT_DISCRIMINATION_AND_EXPERIMENTAL_DESIGN.md`](M13_TRANSPORT_DISCRIMINATION_AND_EXPERIMENTAL_DESIGN.md) and `results/m13/`.
 
-The stress-partition sensitivity confirms that choosing `alpha=1` materially changes
-the target stress field: in a fixed-geometry 1 MPa synthetic Darcy field, mean target
-stress spans −1.0 MPa at alpha 0 to −0.5 MPa at alpha 1. This is a sensitivity of the
-input mapping, not a deformation prediction or alpha estimate.
+## 7. Experiment needed to move beyond category B
 
-A2 four-fold leave-one-pressure-out prediction gives RMSE 0.02387 LMH/bar for the
-Ramon-Hoek geometry versus 0.28529 for the constant-permeance null. Varying the
-unreported within-pressure porosity-radius correlation changes the median T2 RMSE
-from 0.126 to 0.0867 LMH/bar in 50,000 SD-scale Monte Carlo draws; the wide ranges and
-four-pressure sample mean this remains within-series prediction, not independent
-experimental validation.
+The decisive dataset is a same-lot paired pressure/time series that measures intact-TFC permeance and loaded surface geometry, matched support-only permeability, support thickness/porosity, and three-dimensional PA/support accessibility at the same state. Include pressure holds and post-unloading recovery, independent coupon replicates, blinded segmentation/registration error, pressure and feed chemistry, and covariance. Use OCT for micron-scale loaded surface position and spacer intrusion; it cannot see the interface. Use cross-sectional SEM for local layers, not 3D connectivity; use FIB-SEM/electron tomography or equivalent validated nanoscale 3D imaging for contact/connectivity; micro-XCT only for larger-scale support structure. PA removal to measure support flow requires adjacent matched coupons because removal destroys the interface.
 
-The synthetic recovery-time study uses separate, explicitly synthetic reduced
-equations. Four pressure points at one recovery time have Jacobian rank 4/7 for the
-plateau-plus-relaxation model; four pressures across five recovery times give 7/7 at
-the selected synthetic parameters. In the noisy synthetic example, the known-structure
-M2 model recovers the held-out recovery windows much better than reversible M1. This
-supports measuring time-resolved recovery; it does not identify actual NF membrane
-parameters.
+The M13 protocol proposes a six-block variance-estimation pilot, then power the confirmatory paired sample size from measured variance and a preregistered effect. It sets instrument repeatability targets explicitly as prospective constraints rather than published capabilities. Fit T0/T1 first, reserve a pressure and coupon block as external holdouts, and permit T2 only if an independently measured interface descriptor predicts held-out permeance beyond T1. Category A would require that independent paired validation and parameter uncertainty bounds; the present evidence is not enough.
 
-Profiling found that the confined diagonal material-point update and repeated accepted
-Newton residual evaluations dominated the layered-history runtime. The M10 optimization
-uses scalar algebra exactly equivalent to the existing diagonal matrix law and reuses
-the accepted residual. An independent old-matrix/Newton reference agrees over 80 full
-layered steps to `2.2e-13` relative in state and `2.0e-13` in flux, with identical outer
-iteration counts; the controlled prefix ran 4.06 times faster under WSL and 5.13
-times faster under supported Windows Python 3.14.5 / NumPy 2.4.4. Newton tolerances,
-material equations and benchmark resolution are unchanged. The complete 18-command
-M10 reproduction suite passed in the supported environment; `layered_history.py` took
-156.624 seconds. The native WSL run also passed, but its NumPy 1.26.4 is below the
-declared NumPy 2 requirement and is recorded as a compatibility run.
+## 8. Limitations and next work
 
-Full M10 model, transport, identifiability and experimental-design reports are linked
-from the README. Reproduction logs distinguish the native WSL compatibility run from
-the declared Python 3.14 / NumPy 2 environment in `results/reproduction/m10/`.
+1. No quantitative A1 loaded mechanics/transport validation; no isolated SW30-XLE support permeability or pressure-matched interface accessibility.
+2. Davenport supplementary information remains missing, including original effective-thickness and recovery details.
+3. Danalou Table S3 lacks reported `n`, standard errors and covariance; its interface Q is fitted. The 150-bar support branch is absent.
+4. A2 within-series prediction is not an external membrane validation; morphology geometry and covariance remain assumptions.
+5. M11 model separation and Fisher results use synthetic parameters and assumed noise, not measured instrument performance.
+6. Scalar isotropic transport cannot describe pore connectivity, anisotropy, module-scale pressure/concentration fields or defects.
+7. Repository code has no declared software license or citation metadata at this audit. See [`RELEASE_CHECKLIST.md`](RELEASE_CHECKLIST.md); the project should not claim a reuse license until the owner selects one and confirms authorship/citation details.
 
-## M11 update: forward-model experimental design
+## 9. Reproduction and release state
 
-The M10 phrase “loaded A1 thickness changes” is corrected: A1 SEM support thickness is
-measured after unloading, while A1 composite permeance was measured under applied
-hydraulic pressure. Those observations remain distinct states.
+Use [`REPRODUCING_RESEARCH_RESULTS.md`](REPRODUCING_RESEARCH_RESULTS.md) for environment setup, complete M9–M14 reproduction, output comparison and test commands. The automated release runner isolates regenerated outputs, logs comparisons with stored results, and restores historical result files. The release audit checklist records source attribution, licensing and any remaining release blockers.
 
-M11 runs load, dwell, unload and recovery trajectories through the actual layered
-transport solver and M0/M1/M2 mechanical variants. At 150 bar with a 3,600 s hold,
-simultaneous loaded support thickness, local axial strain and permeance, hold
-deformation, residual thickness/permeance and logarithmically spaced recovery
-observations distinguish the three scenarios with minimum pairwise separation 11.23
-under conservative doubled assumed noise. The result uses a bounded three-case
-scenario ensemble, not A1/A2 calibration or a universal optimum. Pressure-only
-permeance and residual-only endpoints do not distinguish all three model classes.
-
-The actual-forward-model sensitivity study varies four grouped support parameters,
-not the full eight-value M2 parameter set. It reports singular spectra, nullspaces,
-noise sensitivity, correlations and finite CRLBs only for full-rank Fisher matrices.
-Residual-only sensitivity is rank 2/4 with all four coordinate uncertainties
-unbounded; loaded permeance alone is technically full rank but severely ill-conditioned.
-No complete M2 parameter calibration is claimed.
-
-The refreshed M9 live-source audit records full SHA-256 fingerprints for the current
-files and distinguishes analytical equation equivalence from source-code identity after
-the M10 optimization. The exact clean M10 commit 750ae3c was captured and all ten
-baseline checks passed under Python 3.14.5 / NumPy 2.4.4. M11 CI runs supported
-verification on pushes and pull requests; the long history and M11 design runs are
-scheduled weekly and manually dispatchable. See the linked M11 reports and
-results/reproduction/m11/ for reproducible evidence. No changes were pushed.
-
-## M13 update: transport model discrimination and research completion
-
-On Danalou et al.'s Veolia AD series, T1 (constant PA resistance plus measured
-strain-corrected support permeance) improves held-out RMSE from 0.9955 to 0.6987
-LMH/bar versus the T0 constant-composite baseline, but still overpredicts measured
-composite permeance by 38–58% at 55–100 bar. This is a deterministic three-point
-comparison with no reported sample counts or uncertainty; it does not support a
-significance claim or transfer to A1. T2 remains unidentifiable because Q is fitted
-from the same transport data and direct pressure-matched interface connectivity is not
-measured. No new transport state or constitutive parameter was introduced. The model
-equations, errors, imaging limits and paired experimental design are in
-[the M13 report](M13_TRANSPORT_DISCRIMINATION_AND_EXPERIMENTAL_DESIGN.md); benchmark
-outputs are in `results/m13/`.
-
-## Consolidated scientific limits
-
-- Mathematical consistency and numerical solver behavior have extensive historical
-  tests. They do not identify a unique membrane constitutive law.
-- M11 discrimination and Fisher analyses are synthetic design studies; their noise
-  levels and scenario ensembles are assumptions, not instrument calibration or
-  experimental parameter uncertainty.
-- A1/SW30-XLE lacks same-state loaded support morphology, isolated support transport,
-  interface accessibility and paired covariance. A1 quantitative mechanics/transport
-  validation is therefore outstanding.
-- Danalou's pressure-indexed Q is fitted, not independently observed. The support
-  surface pore-size change does not itself measure 3D interfacial connectivity.
-- T0/T1 are point-validated only against three held-out Danalou pressure means, with
-  no reported `n` or uncertainty. T1 still has large systematic prediction errors.
-- The proposed paired experiment and target uncertainties are prospective design
-  criteria. The experiment has not been run and its power is conditional on pilot
-  variance estimates.
-- Davenport supplementary data remain missing; A1 and A2 parameter transfer is not
-  authorized by current evidence. Literature studies from different membranes,
-  pressure states and sample-preparation routes are not pooled as paired observations.
-- Project readiness is category B, not independent experimental completion. See
-  `docs/MILESTONE_COMPLETION_MATRIX.md` for milestone-specific status and blockers.
+**Final scientific assessment: B — computationally complete, experimental validation still required.** The project is a research-software release candidate, not a validated A1 membrane predictor. The one experiment that materially changes this classification is pressure/time-matched independent measurement of support resistance, loaded deformation and 3D PA/support connectivity with held-out coupon/pressure prediction.

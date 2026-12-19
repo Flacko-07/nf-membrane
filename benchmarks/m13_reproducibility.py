@@ -42,9 +42,14 @@ HISTORIC_OUTPUTS = (
 
 
 def wsl_git(*args: str) -> str | None:
+    root_text = ROOT.as_posix()
+    safe_path = (
+        f"%(prefix)///{root_text.lstrip('/')}"
+        if root_text.startswith("//") else root_text
+    )
     try:
         proc = subprocess.run(
-            ["wsl.exe", "-d", "Ubuntu", "--cd", "/home/nflacko/nf_membrane", "--", "git", *args],
+            ["git", "-c", f"safe.directory={safe_path}", "-C", str(ROOT), *args],
             capture_output=True, text=True, check=True,
         )
     except (OSError, subprocess.CalledProcessError):

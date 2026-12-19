@@ -1,0 +1,4 @@
+PASS: 80 synthetic steps; max state relative difference=2.183e-13, max relative q difference=1.968e-13; outer iteration counts identical
+Residual differences normalized by scales: dq/tol=6.040e-04, force/1MPa=6.960e-12, flux-closure/1MPa=2.328e-16
+Legacy matrix+Newton: 6.570s; optimized: 1.325s; speed-up=4.96x
+Same N=4 cells/layer, dt=10s, pressure schedule, tolerance, and flux iteration.

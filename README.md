@@ -40,6 +40,9 @@ experimental record keeps Davenport A1 (commercial SW30-XLE) separate from A2
 - [M13 transport discrimination and experimental design](docs/M13_TRANSPORT_DISCRIMINATION_AND_EXPERIMENTAL_DESIGN.md): held-out T0/T1 results, why T2 is not identifiable, and a paired measurement protocol.
 - [Milestone completion matrix](docs/MILESTONE_COMPLETION_MATRIX.md): auditable M0–M13 status and project readiness.
 - [M13 change ledger](docs/M13_CHANGE_LEDGER.md): implementation scope and verification record.
+- [M14 reproduction guide](docs/REPRODUCING_RESEARCH_RESULTS.md): environment setup, full milestone reruns and stored-output comparisons.
+- [M14 release checklist](docs/RELEASE_CHECKLIST.md): scientific readiness, source policy and license/citation actions before a public release.
+- [M14 change ledger](docs/M14_CHANGE_LEDGER.md): final audit, quality gates and release-preparation commit.
 - [Constitutive equation audit](docs/M9_EQUATION_AUDIT.md): derivation to implementation
   checks.
 - [Dataset pairing audit](docs/M9_10_DATASET_PAIRING_AUDIT.md): A1/A2 separation.
@@ -52,19 +55,18 @@ part of the active API.
 
 ## Reproduce the verification
 
-The verified environment for this checkout is Python 3.14.5 with NumPy 2.4.4.
-Install the declared runtime dependency, then run the exact verification entry points:
+The verified environment is Python 3.14.5 with NumPy 2.4.4. The concise setup and
+supported command set is in [Reproducing research results](docs/REPRODUCING_RESEARCH_RESULTS.md).
+For a complete release-level rerun, use:
 
-```powershell
-py -3.14 -m pip install -r requirements.txt
-py -3.14 tests/verify_core.py
-py -3.14 tests/verify_viscoelastic.py
-py -3.14 tests/verify_compaction.py
-py -3.14 tests/verify_layered.py
-py -3.14 tests/verify_membrane_base.py
-py -3.14 benchmarks/verify_m9_final.py
-py -3.14 benchmarks/check_m9_manifest.py
+```bash
+python benchmarks/check_release_docs.py
+python benchmarks/m14_release_reproducibility.py
 ```
+
+The M14 runner executes the M10/M11 long analyses and the M13 reproduction suite,
+compares regenerated scientific artifacts with stored versions, and retains
+per-command logs under `results/reproduction/m14/` while restoring historical outputs.
 
 For A2 transport results, run `benchmarks/calibration/a2_tier2_integration.py`,
 `a2_tier2_assessment.py`, `a2_predictive_test.py` and `a2_null_comparison.py` from the

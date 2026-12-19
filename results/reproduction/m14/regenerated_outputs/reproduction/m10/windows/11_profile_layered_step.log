@@ -1,0 +1,32 @@
+Synthetic profile slice: 80 loading steps, dt=10 s; 1.910 s (23.88 ms/step); flux iterations mean/max=9.01/10
+         1052419 function calls in 1.910 seconds
+
+   Ordered by: cumulative time
+   List reduced from 66 to 25 due to restriction <25>
+
+   ncalls  tottime  percall  cumtime  percall filename:lineno(function)
+       80    0.009    0.000    1.909    0.024 \\wsl.localhost\Ubuntu\home\nflacko\nf_membrane\membrane\layered.py:57(step)
+      721    0.016    0.000    1.826    0.003 \\wsl.localhost\Ubuntu\home\nflacko\nf_membrane\membrane\layered.py:51(_solve_cells)
+     5768    0.018    0.000    1.809    0.000 \\wsl.localhost\Ubuntu\home\nflacko\nf_membrane\core\visco_compaction.py:154(update_stress)
+     5768    0.380    0.000    1.786    0.000 \\wsl.localhost\Ubuntu\home\nflacko\nf_membrane\core\visco_compaction.py:106(_newton)
+    52232    0.191    0.000    0.843    0.000 \\wsl.localhost\Ubuntu\home\nflacko\nf_membrane\core\visco_compaction.py:158(resid)
+    52872    0.455    0.000    0.455    0.000 \\wsl.localhost\Ubuntu\home\nflacko\nf_membrane\core\visco_compaction.py:76(_state)
+    11616    0.131    0.000    0.293    0.000 C:\Users\Naval Singh\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\numpy\linalg\_linalg.py:363(solve)
+    29000    0.033    0.000    0.189    0.000 C:\Users\Naval Singh\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\numpy\_core\fromnumeric.py:3011(max)
+    29802    0.057    0.000    0.161    0.000 C:\Users\Naval Singh\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\numpy\_core\fromnumeric.py:66(_wrapreduction)
+    52232    0.052    0.000    0.142    0.000 \\wsl.localhost\Ubuntu\home\nflacko\nf_membrane\core\visco_compaction.py:64(kappa_rate)
+    31486    0.101    0.000    0.101    0.000 {method 'reduce' of 'numpy.ufunc' objects}
+    52232    0.066    0.000    0.090    0.000 \\wsl.localhost\Ubuntu\home\nflacko\nf_membrane\core\visco_compaction.py:36(_mac)
+    59602    0.069    0.000    0.069    0.000 {built-in method numpy.array}
+    11616    0.030    0.000    0.062    0.000 C:\Users\Naval Singh\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\numpy\linalg\_linalg.py:189(_commonType)
+    46464    0.044    0.000    0.044    0.000 {method 'astype' of 'numpy.ndarray' objects}
+    11616    0.012    0.000    0.027    0.000 C:\Users\Naval Singh\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\numpy\_core\_ufunc_config.py:472(__enter__)
+    23232    0.016    0.000    0.027    0.000 C:\Users\Naval Singh\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\numpy\linalg\_linalg.py:164(_makearray)
+      722    0.011    0.000    0.026    0.000 \\wsl.localhost\Ubuntu\home\nflacko\nf_membrane\membrane\transport.py:4(solve_flux)
+      801    0.012    0.000    0.025    0.000 \\wsl.localhost\Ubuntu\home\nflacko\nf_membrane\membrane\layered.py:45(geometry)
+    34848    0.011    0.000    0.017    0.000 C:\Users\Naval Singh\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\numpy\linalg\_linalg.py:169(isComplexType)
+    52232    0.016    0.000    0.016    0.000 C:\Users\Naval Singh\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\numpy\lib\_type_check_impl.py:84(real)
+    23232    0.009    0.000    0.016    0.000 C:\Users\Naval Singh\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\numpy\linalg\_linalg.py:183(_realType)
+    11616    0.006    0.000    0.015    0.000 C:\Users\Naval Singh\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\numpy\_core\_ufunc_config.py:488(__exit__)
+      801    0.007    0.000    0.014    0.000 \\wsl.localhost\Ubuntu\home\nflacko\nf_membrane\membrane\transport.py:9(pressure_profile)
+    34848    0.014    0.000    0.014    0.000 C:\Users\Naval Singh\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\numpy\lib\_type_check_impl.py:131(imag)

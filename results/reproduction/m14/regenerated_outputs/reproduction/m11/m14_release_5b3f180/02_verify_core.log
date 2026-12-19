@@ -1,0 +1,11 @@
+PASS  T1 reference state (Psi=0, P=0)            |Psi(I)|=0.00e+00, ||P(I)||=0.00e+00
+PASS  T2 objectivity (energy, P, sigma)          max rel: energy=6.57e-15, P=6.23e-15, sigma=5.81e-15
+PASS  T3 isotropy (Psi(FQ)=Psi(F), S transform)  max rel: energy=3.00e-15, S=1.44e-14
+PASS  T4 P = dPsi/dF (complex-step)              max rel err=9.81e-16
+PASS  T5 A = dP/dF (complex-step)                max rel err=4.77e-16
+PASS  T6 symmetries (S, tau, A major)            max rel: S=2.88e-16, tau=2.43e-16, A=0.00e+00
+PASS  T7 small-strain Lame limit (O(eps) rel)    rel err @1e-2..1e-5: 6.87e-03, 6.90e-04, 6.90e-05, 6.90e-06
+PASS  T8 confined closed form + sigma33=P33      max rel: closed-form=5.11e-16, identity=0.00e+00, cs=9.72e-16
+PASS  T9 volumetric limits & positivity          hydrostatic rel err=6.22e-16; Psi(0.001)=4.288e+07, Psi(10)=2.423e+08 Pa
+
+9/9 tests passed

@@ -1,0 +1,14 @@
+PASS     0.193s benchmarks/verify_data_contract.py
+PASS     0.470s tests/verify_core.py
+PASS     0.593s tests/verify_membrane_base.py
+PASS     5.336s tests/verify_viscoelastic.py
+PASS     2.133s tests/verify_compaction.py
+PASS     1.215s tests/verify_layered.py
+PASS     0.460s tests/verify_m10_optimizations.py
+PASS     0.374s tests/verify_m10_fisher_identifiability.py
+PASS     1.830s tests/verify_m11_forward_observation_model.py
+PASS     8.091s benchmarks/m9_constitutive_audit.py
+PASS     7.998s benchmarks/verify_m9_final.py
+PASS     0.358s benchmarks/check_m9_manifest.py
+PASS     5.300s benchmarks/m10_synthetic_identifiability.py
+Overall: PASS; logs: results\reproduction\m11\m14_release_5b3f180

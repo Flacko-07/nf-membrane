@@ -1,0 +1,149 @@
+{
+  "label": "windows",
+  "baseline_commit": "4aa9186f926b06195a2a205679b4d1e75a371a29",
+  "head_at_run": "5b3f1807ce843c45fa1e8055fa5494da9f8fd53d",
+  "branch": "codex/rebuild-nf-membrane",
+  "status_at_run": "## codex/rebuild-nf-membrane...origin/codex/rebuild-nf-membrane\n M README.md\n M benchmarks/m13_reproducibility.py\n M docs/FINAL_RESEARCH_REPORT.md\n M docs/M13_CHANGE_LEDGER.md\n M docs/M13_TRANSPORT_DISCRIMINATION_AND_EXPERIMENTAL_DESIGN.md\n M docs/MILESTONE_COMPLETION_MATRIX.md\n M results/reproduction/m13/09_check_m9_manifest.log\n M results/reproduction/m13/run_summary.json\n?? benchmarks/check_release_docs.py\n?? benchmarks/m14_release_reproducibility.py\n?? docs/M14_CHANGE_LEDGER.md\n?? docs/RELEASE_CHECKLIST.md\n?? docs/REPRODUCING_RESEARCH_RESULTS.md\n?? results/reproduction/m14/",
+  "python": "3.14.5 (tags/v3.14.5:5607950, May 10 2026, 10:43:50) [MSC v.1944 64 bit (AMD64)]",
+  "numpy": "2.4.4",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "cpu_count_logical": 16,
+  "memory": {
+    "MemTotal": "12250784 kB",
+    "MemAvailable": "10035192 kB",
+    "SwapTotal": "12582912 kB",
+    "SwapFree": "12582912 kB"
+  },
+  "declared_requirements": [
+    "numpy>=2.0,<3"
+  ],
+  "commands": [
+    {
+      "command": "benchmarks/verify_data_contract.py",
+      "exit_code": 0,
+      "status": "PASS",
+      "runtime_seconds": 0.219111,
+      "log": "01_verify_data_contract.log"
+    },
+    {
+      "command": "tests/verify_core.py",
+      "exit_code": 0,
+      "status": "PASS",
+      "runtime_seconds": 0.612092,
+      "log": "02_verify_core.log"
+    },
+    {
+      "command": "tests/verify_membrane_base.py",
+      "exit_code": 0,
+      "status": "PASS",
+      "runtime_seconds": 0.648122,
+      "log": "03_verify_membrane_base.log"
+    },
+    {
+      "command": "tests/verify_viscoelastic.py",
+      "exit_code": 0,
+      "status": "PASS",
+      "runtime_seconds": 7.011507,
+      "log": "04_verify_viscoelastic.log"
+    },
+    {
+      "command": "tests/verify_compaction.py",
+      "exit_code": 0,
+      "status": "PASS",
+      "runtime_seconds": 2.895612,
+      "log": "05_verify_compaction.log"
+    },
+    {
+      "command": "tests/verify_layered.py",
+      "exit_code": 0,
+      "status": "PASS",
+      "runtime_seconds": 1.480047,
+      "log": "06_verify_layered.log"
+    },
+    {
+      "command": "tests/verify_m10_optimizations.py",
+      "exit_code": 0,
+      "status": "PASS",
+      "runtime_seconds": 0.498912,
+      "log": "07_verify_m10_optimizations.log"
+    },
+    {
+      "command": "benchmarks/elastic_two_layer.py",
+      "exit_code": 0,
+      "status": "PASS",
+      "runtime_seconds": 0.629085,
+      "log": "08_elastic_two_layer.log"
+    },
+    {
+      "command": "benchmarks/visco_relaxation.py",
+      "exit_code": 0,
+      "status": "PASS",
+      "runtime_seconds": 6.715386,
+      "log": "09_visco_relaxation.log"
+    },
+    {
+      "command": "benchmarks/history_dependence.py",
+      "exit_code": 0,
+      "status": "PASS",
+      "runtime_seconds": 5.640448,
+      "log": "10_history_dependence.log"
+    },
+    {
+      "command": "benchmarks/profile_layered_step.py --steps 80",
+      "exit_code": 0,
+      "status": "PASS",
+      "runtime_seconds": 2.559543,
+      "log": "11_profile_layered_step.log"
+    },
+    {
+      "command": "benchmarks/compare_layered_optimization.py",
+      "exit_code": 0,
+      "status": "PASS",
+      "runtime_seconds": 8.499722,
+      "log": "12_compare_layered_optimization.log"
+    },
+    {
+      "command": "benchmarks/layered_history.py",
+      "exit_code": 0,
+      "status": "PASS",
+      "runtime_seconds": 67.177694,
+      "log": "13_layered_history.log"
+    },
+    {
+      "command": "benchmarks/verify_m9_final.py",
+      "exit_code": 0,
+      "status": "PASS",
+      "runtime_seconds": 10.213399,
+      "log": "14_verify_m9_final.log"
+    },
+    {
+      "command": "benchmarks/check_m9_manifest.py",
+      "exit_code": 0,
+      "status": "PASS",
+      "runtime_seconds": 0.398759,
+      "log": "15_check_m9_manifest.log"
+    },
+    {
+      "command": "benchmarks/m10_a2_discrimination.py",
+      "exit_code": 0,
+      "status": "PASS",
+      "runtime_seconds": 0.60871,
+      "log": "16_m10_a2_discrimination.log"
+    },
+    {
+      "command": "benchmarks/m10_synthetic_identifiability.py",
+      "exit_code": 0,
+      "status": "PASS",
+      "runtime_seconds": 6.821832,
+      "log": "17_m10_synthetic_identifiability.log"
+    },
+    {
+      "command": "benchmarks/m10_poroelastic_sensitivity.py",
+      "exit_code": 0,
+      "status": "PASS",
+      "runtime_seconds": 0.522787,
+      "log": "18_m10_poroelastic_sensitivity.log"
+    }
+  ],
+  "overall": "PASS"
+}

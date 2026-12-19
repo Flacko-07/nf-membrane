@@ -1,0 +1,202 @@
+{
+  "run_utc": "2026-12-19T05:45:51.934466+00:00",
+  "tested_commit": "5b3f1807ce843c45fa1e8055fa5494da9f8fd53d",
+  "tested_tree": "b27fc6cfb1a7e4890b01bdfb09863dd294031db8",
+  "branch": "codex/rebuild-nf-membrane",
+  "tested_worktree_status_before_run": "M README.md\n M benchmarks/m13_reproducibility.py\n M docs/FINAL_RESEARCH_REPORT.md\n M docs/M13_CHANGE_LEDGER.md\n M docs/M13_TRANSPORT_DISCRIMINATION_AND_EXPERIMENTAL_DESIGN.md\n M docs/MILESTONE_COMPLETION_MATRIX.md\n M results/audit/m9_constitutive_audit.json\n M results/audit/m9_final_verification.json\n M results/m10/a2_covariance_loo_summary.csv\n M results/m10/a2_covariance_sensitivity.csv\n M results/m10/a2_leave_one_pressure_out.csv\n M results/m10/poroelastic_alpha_sensitivity.csv\n M results/m10/synthetic_design_rank.csv\n M results/m10/synthetic_identifiability.json\n M results/m11/design_analysis.json\n M results/m11/design_scores.csv\n M results/m11/forward_model_trajectories.csv\n M results/reproduction/m10/windows/01_verify_data_contract.log\n M results/reproduction/m10/windows/02_verify_core.log\n M results/reproduction/m10/windows/03_verify_membrane_base.log\n M results/reproduction/m10/windows/04_verify_viscoelastic.log\n M results/reproduction/m10/windows/05_verify_compaction.log\n M results/reproduction/m10/windows/06_verify_layered.log\n M results/reproduction/m10/windows/07_verify_m10_optimizations.log\n M results/reproduction/m10/windows/08_elastic_two_layer.log\n M results/reproduction/m10/windows/09_visco_relaxation.log\n M results/reproduction/m10/windows/10_history_dependence.log\n M results/reproduction/m10/windows/11_profile_layered_step.log\n M results/reproduction/m10/windows/12_compare_layered_optimization.log\n M results/reproduction/m10/windows/13_layered_history.log\n M results/reproduction/m10/windows/14_verify_m9_final.log\n M results/reproduction/m10/windows/15_check_m9_manifest.log\n M results/reproduction/m10/windows/16_m10_a2_discrimination.log\n M results/reproduction/m10/windows/17_m10_synthetic_identifiability.log\n M results/reproduction/m10/windows/18_m10_poroelastic_sensitivity.log\n M results/reproduction/m10/windows/run_summary.json\n M results/reproduction/m13/09_check_m9_manifest.log\n M results/reproduction/m13/run_summary.json\n?? benchmarks/check_release_docs.py\n?? benchmarks/m14_release_reproducibility.py\n?? docs/M14_CHANGE_LEDGER.md\n?? docs/RELEASE_CHECKLIST.md\n?? docs/REPRODUCING_RESEARCH_RESULTS.md\n?? results/reproduction/m11/m14_release_5b3f180/\n?? results/reproduction/m14/",
+  "note": "Tests ran against the current working tree, including uncommitted M13 files; tested_commit is its HEAD base, not a commit containing these edits.",
+  "runtime": "3.14.5 (tags/v3.14.5:5607950, May 10 2026, 10:43:50) [MSC v.1944 64 bit (AMD64)]",
+  "numpy": "2.4.4",
+  "commands": [
+    {
+      "name": "verify_data_contract",
+      "command": [
+        "C:\\Users\\Naval Singh\\AppData\\Local\\Python\\pythoncore-3.14-64\\python.exe",
+        "benchmarks/verify_data_contract.py"
+      ],
+      "exit_code": 0,
+      "status": "PASS",
+      "runtime_seconds": 0.16992749995552003,
+      "log": "results/reproduction/m13/01_verify_data_contract.log",
+      "log_sha256": "d80eb8d141bd1e0b5f94386155701fdb33d1f7f9c39067bfe85edf9b75c2fa3e"
+    },
+    {
+      "name": "verify_core",
+      "command": [
+        "C:\\Users\\Naval Singh\\AppData\\Local\\Python\\pythoncore-3.14-64\\python.exe",
+        "tests/verify_core.py"
+      ],
+      "exit_code": 0,
+      "status": "PASS",
+      "runtime_seconds": 0.5291960000758991,
+      "log": "results/reproduction/m13/02_verify_core.log",
+      "log_sha256": "45abdb4fdf2d5ea74c38c6d51867587e1c7177aa42af0d8ff515fe369e8314cc"
+    },
+    {
+      "name": "verify_membrane_base",
+      "command": [
+        "C:\\Users\\Naval Singh\\AppData\\Local\\Python\\pythoncore-3.14-64\\python.exe",
+        "tests/verify_membrane_base.py"
+      ],
+      "exit_code": 0,
+      "status": "PASS",
+      "runtime_seconds": 0.5948210000060499,
+      "log": "results/reproduction/m13/03_verify_membrane_base.log",
+      "log_sha256": "dc215a936db3361d3904a26f4a4e8d3177f278dd1e54f43768d8edc4d7a3c299"
+    },
+    {
+      "name": "verify_viscoelastic",
+      "command": [
+        "C:\\Users\\Naval Singh\\AppData\\Local\\Python\\pythoncore-3.14-64\\python.exe",
+        "tests/verify_viscoelastic.py"
+      ],
+      "exit_code": 0,
+      "status": "PASS",
+      "runtime_seconds": 5.379426299943589,
+      "log": "results/reproduction/m13/04_verify_viscoelastic.log",
+      "log_sha256": "3ac531c391494869f6816e95eaba1c08ac6229249eb6e71a36856761f09ea7ea"
+    },
+    {
+      "name": "verify_compaction",
+      "command": [
+        "C:\\Users\\Naval Singh\\AppData\\Local\\Python\\pythoncore-3.14-64\\python.exe",
+        "tests/verify_compaction.py"
+      ],
+      "exit_code": 0,
+      "status": "PASS",
+      "runtime_seconds": 2.1738136999774724,
+      "log": "results/reproduction/m13/05_verify_compaction.log",
+      "log_sha256": "8f6ea128bc7111f56fd3b051bbf95e27a52e2769c547006dfcccfb47c1ae3b18"
+    },
+    {
+      "name": "verify_layered",
+      "command": [
+        "C:\\Users\\Naval Singh\\AppData\\Local\\Python\\pythoncore-3.14-64\\python.exe",
+        "tests/verify_layered.py"
+      ],
+      "exit_code": 0,
+      "status": "PASS",
+      "runtime_seconds": 1.2240533999865875,
+      "log": "results/reproduction/m13/06_verify_layered.log",
+      "log_sha256": "ea9986f8a2d3584571cc2ff5b7b4eb6050582ea00cd67d31d705bef228a4c9a1"
+    },
+    {
+      "name": "m9_constitutive_audit",
+      "command": [
+        "C:\\Users\\Naval Singh\\AppData\\Local\\Python\\pythoncore-3.14-64\\python.exe",
+        "benchmarks/m9_constitutive_audit.py"
+      ],
+      "exit_code": 0,
+      "status": "PASS",
+      "runtime_seconds": 8.157817999948747,
+      "log": "results/reproduction/m13/07_m9_constitutive_audit.log",
+      "log_sha256": "9ab3f2839cbf29b50521fecb5514ce1777a7aaf718d13ae23042415812b4a11f"
+    },
+    {
+      "name": "verify_m9_final",
+      "command": [
+        "C:\\Users\\Naval Singh\\AppData\\Local\\Python\\pythoncore-3.14-64\\python.exe",
+        "benchmarks/verify_m9_final.py"
+      ],
+      "exit_code": 0,
+      "status": "PASS",
+      "runtime_seconds": 7.946645300020464,
+      "log": "results/reproduction/m13/08_verify_m9_final.log",
+      "log_sha256": "dd2bb0a6d6ea8b48ac393d67e10abbb02d5b99be93b284d99e51cd1bd8910cbb"
+    },
+    {
+      "name": "check_m9_manifest",
+      "command": [
+        "C:\\Users\\Naval Singh\\AppData\\Local\\Python\\pythoncore-3.14-64\\python.exe",
+        "benchmarks/check_m9_manifest.py"
+      ],
+      "exit_code": 0,
+      "status": "PASS",
+      "runtime_seconds": 0.3271515000378713,
+      "log": "results/reproduction/m13/09_check_m9_manifest.log",
+      "log_sha256": "affecdc68f3b18085f71fa72462f5965c13d3a646b8674308cde1f1ff594f8d6"
+    },
+    {
+      "name": "verify_m10_optimizations",
+      "command": [
+        "C:\\Users\\Naval Singh\\AppData\\Local\\Python\\pythoncore-3.14-64\\python.exe",
+        "tests/verify_m10_optimizations.py"
+      ],
+      "exit_code": 0,
+      "status": "PASS",
+      "runtime_seconds": 0.46391390007920563,
+      "log": "results/reproduction/m13/10_verify_m10_optimizations.log",
+      "log_sha256": "1ab47119b63bef6e34d99958be7826507a3c1266d29596c9c169507073a2f10d"
+    },
+    {
+      "name": "verify_m10_fisher_identifiability",
+      "command": [
+        "C:\\Users\\Naval Singh\\AppData\\Local\\Python\\pythoncore-3.14-64\\python.exe",
+        "tests/verify_m10_fisher_identifiability.py"
+      ],
+      "exit_code": 0,
+      "status": "PASS",
+      "runtime_seconds": 0.3833243999397382,
+      "log": "results/reproduction/m13/11_verify_m10_fisher_identifiability.log",
+      "log_sha256": "e957dc9788c962764bf70eada0dd6fa1652d7e8e101aa2d7dffbeed9b4e978a0"
+    },
+    {
+      "name": "verify_m11_forward_observation_model",
+      "command": [
+        "C:\\Users\\Naval Singh\\AppData\\Local\\Python\\pythoncore-3.14-64\\python.exe",
+        "tests/verify_m11_forward_observation_model.py"
+      ],
+      "exit_code": 0,
+      "status": "PASS",
+      "runtime_seconds": 1.7975440999725834,
+      "log": "results/reproduction/m13/12_verify_m11_forward_observation_model.log",
+      "log_sha256": "33a2e00fe7b1bf1248487a64f30ee8efdbafde44e93d5da9e9630803a8be4907"
+    },
+    {
+      "name": "m12_danalou_bulk_resistance",
+      "command": [
+        "C:\\Users\\Naval Singh\\AppData\\Local\\Python\\pythoncore-3.14-64\\python.exe",
+        "benchmarks/m12_danalou_bulk_resistance.py"
+      ],
+      "exit_code": 0,
+      "status": "PASS",
+      "runtime_seconds": 0.14867589995265007,
+      "log": "results/reproduction/m13/13_m12_danalou_bulk_resistance.log",
+      "log_sha256": "933b46505c55912aa2403c8d066c1d9df13e66cd58a6dff0af3ccab1215f148a"
+    },
+    {
+      "name": "m13_competing_transport_models",
+      "command": [
+        "C:\\Users\\Naval Singh\\AppData\\Local\\Python\\pythoncore-3.14-64\\python.exe",
+        "benchmarks/m13_competing_transport_models.py"
+      ],
+      "exit_code": 0,
+      "status": "PASS",
+      "runtime_seconds": 0.15970880002714694,
+      "log": "results/reproduction/m13/14_m13_competing_transport_models.log",
+      "log_sha256": "6f073e0ef26986fb586552c75722cd2553e99a4aba3c0f1eca5e11c986bd5353"
+    },
+    {
+      "name": "verify_m13_transport_models",
+      "command": [
+        "C:\\Users\\Naval Singh\\AppData\\Local\\Python\\pythoncore-3.14-64\\python.exe",
+        "tests/verify_m13_transport_models.py"
+      ],
+      "exit_code": 0,
+      "status": "PASS",
+      "runtime_seconds": 0.1770383999682963,
+      "log": "results/reproduction/m13/15_verify_m13_transport_models.log",
+      "log_sha256": "16e7e9a08dc94ad28be83b51a9750376cc167c4bf39b28e48a1a0d9a21b44f5d"
+    }
+  ],
+  "pass_count": 15,
+  "fail_count": 0,
+  "historical_m9_audit_outputs_restored": [
+    "results/audit/m9_constitutive_audit.json",
+    "results/audit/m9_conjugacy_admissible_path.csv",
+    "results/audit/m9_audit_final.json",
+    "results/audit/m9_final_verification.json",
+    "results/m12/danalou_bulk_only_predictions.csv",
+    "results/m12/danalou_bulk_only_summary.json"
+  ]
+}
