@@ -38,4 +38,4 @@ jobs:
         run: |
           python tests/verify_m10_optimizations.py
           python tests/verify_m10_fisher_identifiability.py
-          python tests/verify_m11_forward_observation_model.py\n
+          python tests/verify_m11_forward_observation_model.py
