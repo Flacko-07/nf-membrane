@@ -1,0 +1,3 @@
+T0: held-out RMSE 0.9955 LMH/bar; MAPE 69.6%
+T1: held-out RMSE 0.6987 LMH/bar; MAPE 48.8%
+Wrote \\wsl.localhost\Ubuntu\home\nflacko\nf_membrane\results\m13\transport_model_predictions.csv and summary JSON

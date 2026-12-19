@@ -1,0 +1,5 @@
+Fitted 0-bar PA permeance: 2.505641 LMH/bar
+55 bar: predicted 2.3579, observed 1.7100 LMH/bar; error 37.9%
+80 bar: predicted 2.1608, observed 1.4400 LMH/bar; error 50.1%
+100 bar: predicted 1.9647, observed 1.2400 LMH/bar; error 58.4%
+Wrote results/m12/danalou_bulk_only_predictions.csv and summary JSON

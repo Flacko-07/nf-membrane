@@ -1,0 +1,64 @@
+========================================================================
+ M9 RECORD MANIFEST CHECK
+========================================================================
+
+[DOC]
+  PRESENT      docs/FINAL_RESEARCH_REPORT.md  (14837 B)
+  PRESENT      docs/SOURCE_TRACEABILITY.md  (4884 B)
+  PRESENT      docs/REBUILD_CHANGE_LEDGER.json  (3816 B)
+  PRESENT      docs/M9_EQUATION_AUDIT.md  (4463 B)
+  PRESENT      docs/M9_CONTRACT_AMENDMENTS.md  (7301 B)
+  PRESENT      docs/M9_FINAL_REPORT.md  (15594 B)
+  PRESENT      docs/M9_10_DATASET_PAIRING_AUDIT.md  (2021 B)
+  PRESENT      docs/FOAM_PLASTICITY_DERIVATION.md  (3345 B)
+  PRESENT      docs/MULTIPLICATIVE_STRESS_DERIVATION.md  (5507 B)
+  PRESENT      docs/PLASTIC_CONJUGACY_DERIVATION.md  (6569 B)
+  PRESENT      docs/MAXWELL_EVOLUTION_DERIVATION.md  (7850 B)
+
+[SCRIPT]
+  PRESENT      benchmarks/m9_constitutive_audit.py  (10666 B)
+  PRESENT      benchmarks/m9_audit_closeout.py  (6287 B)
+  PRESENT      benchmarks/m9_audit_final.py  (3635 B)
+  PRESENT      benchmarks/calibration/compare_foam_models.py  (4275 B)
+  PRESENT      benchmarks/calibration/foam_kappa_d_profile.py  (3146 B)
+  PRESENT      benchmarks/calibration/m9_13_nested_discrimination.py  (12777 B)
+  PRESENT      benchmarks/calibration/a1_coupled_transport.py  (2980 B)
+  PRESENT      core/foam_plasticity_diagnostic.py  (1615 B)
+  PRESENT      tests/verify_viscoelastic.py  (6295 B)
+  PRESENT      tests/verify_compaction.py  (7138 B)
+  PRESENT      benchmarks/calibration/a2_tier2_integration.py  (5734 B)
+  PRESENT      benchmarks/calibration/a2_tier2_assessment.py  (5163 B)
+  PRESENT      benchmarks/calibration/a2_predictive_test.py  (4703 B)
+  PRESENT      benchmarks/calibration/a2_null_comparison.py  (3323 B)
+  PRESENT      benchmarks/build_davenport_canonical.py  (6528 B)
+
+[RECORD]
+  PRESENT      results/audit/m9_constitutive_audit.json  (5302 B)
+  PRESENT      results/audit/m9_audit_closeout.json  (1423 B)
+  PRESENT      results/audit/m9_audit_final.json  (661 B)
+  PRESENT      results/audit/m9_conjugacy_admissible_path.csv  (588 B)
+  PRESENT      results/calibration/foam_model_comparison.csv  (400 B)
+  PRESENT      results/calibration/foam_kappa_d_profile.csv  (449 B)
+  PRESENT      results/calibration/m9_13_nested_discrimination.csv  (752 B)
+  PRESENT      results/calibration/a2_tier2_ramon_hoek_integration.csv  (804 B)
+  PRESENT      results/calibration/a2_tier2_assessment.csv  (906 B)
+  PRESENT      results/calibration/a2_predictive_test.csv  (2372 B)
+  PRESENT      results/calibration/a2_null_comparison.csv  (507 B)
+
+[DATA]
+  PRESENT      research_data/processed/davenport_fig1b_thickness_wpd.csv  (3257 B)
+  PRESENT      research_data/processed/davenport_fig1b_permeance_wpd.csv  (2979 B)
+  PRESENT      research_data/processed/davenport_fig5_support_permeability_wpd.csv  (3741 B)
+  PRESENT      research_data/processed/a2_table1_source.csv  (1014 B)
+  PRESENT      research_data/processed/davenport2020_canonical.csv  (23531 B)
+  PRESENT      research_data/metadata/digitisation_log.md  (2343 B)
+
+[QUARANTINE]
+  PRESENT      prototype/quarantine/README.md  (3933 B)
+  PRESENT      prototype/quarantine/foam_plasticity_rejected.py  (16091 B)
+  PRESENT      prototype/quarantine/verify_foam_plasticity_rejected.py  (7236 B)
+  PRESENT      prototype/quarantine/foam_visco_compaction.py  (13005 B)
+  PRESENT      prototype/quarantine/verify_foam_visco_compaction.py  (7604 B)
+
+========================================================================
+ M9 record complete.

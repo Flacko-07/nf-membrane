@@ -1,0 +1,5 @@
+doi,source_location,pressure_bar,support_permeance_lmh_bar,observed_tfc_permeance_lmh_bar,T0_constant_composite_prediction_lmh_bar,T1_constant_PA_plus_measured_support_prediction_lmh_bar,T0_error_lmh_bar,T1_error_lmh_bar,evaluation
+10.1021/acs.est.6c02708,"SI Table S3, p. S19",0.0,93.14,2.44,2.44,2.44,0.0,0.0,calibration
+10.1021/acs.est.6c02708,"SI Table S3, p. S19",55.0,39.99,1.71,2.44,2.3579022500939586,0.73,0.6479022500939586,held_out
+10.1021/acs.est.6c02708,"SI Table S3, p. S19",80.0,15.7,1.44,2.44,2.160789500521907,1.0,0.7207895005219069,held_out
+10.1021/acs.est.6c02708,"SI Table S3, p. S19",100.0,9.1,1.24,2.44,1.9646764927064702,1.2,0.7246764927064702,held_out

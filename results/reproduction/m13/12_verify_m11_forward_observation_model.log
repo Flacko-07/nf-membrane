@@ -1,0 +1,2 @@
+PASS actual layered load/hold/unload/recovery states and seven observation channels
+PASS M0 elastic recovery, M1 delayed recovery, and M2 persistent compacted set

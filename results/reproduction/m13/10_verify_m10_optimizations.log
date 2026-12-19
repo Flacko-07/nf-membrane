@@ -1,0 +1,3 @@
+PASS closed-form _state vs matrix oracle, including complex-step inputs: 7.670e-15
+PASS loading/unloading implicit updates vs matrix oracle: 2.220e-16
+PASS cached Newton residual: same root/iterations (6), residual calls 21->16

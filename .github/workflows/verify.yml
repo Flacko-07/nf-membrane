@@ -39,3 +39,4 @@ jobs:
           python tests/verify_m10_optimizations.py
           python tests/verify_m10_fisher_identifiability.py
           python tests/verify_m11_forward_observation_model.py
+          python tests/verify_m13_transport_models.py

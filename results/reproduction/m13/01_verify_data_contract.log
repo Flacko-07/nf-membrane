@@ -1,0 +1,4 @@
+PASS: 37 rows; counts={'A1_SW30': 9, 'A2': 28}.
+CSV hash string(s): ['f6473b8a316a449932a0c200436d292bb1e6d7a44dd400e92b368ad4cd64566b']
+raw_sha256.txt hash string: f6473b8a316a449932a0c200436d292bb1e6d7a44dd400e92b368ad4cd64566b
+Recomputed actual PDF SHA-256: f6473b8a316a449932a0c200436d292bb1e6d7a44dd400e92b368ad4cd64566b (matches recorded value).

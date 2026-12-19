@@ -4,6 +4,10 @@
 experimental inference is bounded by available A1/A2 evidence. No coupled A1 model is
 claimed experimentally validated.
 
+**Research readiness:** B — computationally complete for the current implemented
+analyses, with independent experimental validation still required. The M0–M13 evidence
+and status audit is in [the milestone completion matrix](MILESTONE_COMPLETION_MATRIX.md).
+
 ## Research question
 
 The project asks how pressure driven deformation of the porous support in a thin film
@@ -199,3 +203,40 @@ baseline checks passed under Python 3.14.5 / NumPy 2.4.4. M11 CI runs supported
 verification on pushes and pull requests; the long history and M11 design runs are
 scheduled weekly and manually dispatchable. See the linked M11 reports and
 results/reproduction/m11/ for reproducible evidence. No changes were pushed.
+
+## M13 update: transport model discrimination and research completion
+
+On Danalou et al.'s Veolia AD series, T1 (constant PA resistance plus measured
+strain-corrected support permeance) improves held-out RMSE from 0.9955 to 0.6987
+LMH/bar versus the T0 constant-composite baseline, but still overpredicts measured
+composite permeance by 38–58% at 55–100 bar. This is a deterministic three-point
+comparison with no reported sample counts or uncertainty; it does not support a
+significance claim or transfer to A1. T2 remains unidentifiable because Q is fitted
+from the same transport data and direct pressure-matched interface connectivity is not
+measured. No new transport state or constitutive parameter was introduced. The model
+equations, errors, imaging limits and paired experimental design are in
+[the M13 report](M13_TRANSPORT_DISCRIMINATION_AND_EXPERIMENTAL_DESIGN.md); benchmark
+outputs are in `results/m13/`.
+
+## Consolidated scientific limits
+
+- Mathematical consistency and numerical solver behavior have extensive historical
+  tests. They do not identify a unique membrane constitutive law.
+- M11 discrimination and Fisher analyses are synthetic design studies; their noise
+  levels and scenario ensembles are assumptions, not instrument calibration or
+  experimental parameter uncertainty.
+- A1/SW30-XLE lacks same-state loaded support morphology, isolated support transport,
+  interface accessibility and paired covariance. A1 quantitative mechanics/transport
+  validation is therefore outstanding.
+- Danalou's pressure-indexed Q is fitted, not independently observed. The support
+  surface pore-size change does not itself measure 3D interfacial connectivity.
+- T0/T1 are point-validated only against three held-out Danalou pressure means, with
+  no reported `n` or uncertainty. T1 still has large systematic prediction errors.
+- The proposed paired experiment and target uncertainties are prospective design
+  criteria. The experiment has not been run and its power is conditional on pilot
+  variance estimates.
+- Davenport supplementary data remain missing; A1 and A2 parameter transfer is not
+  authorized by current evidence. Literature studies from different membranes,
+  pressure states and sample-preparation routes are not pooled as paired observations.
+- Project readiness is category B, not independent experimental completion. See
+  `docs/MILESTONE_COMPLETION_MATRIX.md` for milestone-specific status and blockers.

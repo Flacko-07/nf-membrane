@@ -37,6 +37,9 @@ experimental record keeps Davenport A1 (commercial SW30-XLE) separate from A2
 - [M12 external validation](docs/M12_EXTERNAL_VALIDATION_REPORT.md): independent
   membrane deformation and transport-resistance evidence, with a held-out bulk-support
   comparison.
+- [M13 transport discrimination and experimental design](docs/M13_TRANSPORT_DISCRIMINATION_AND_EXPERIMENTAL_DESIGN.md): held-out T0/T1 results, why T2 is not identifiable, and a paired measurement protocol.
+- [Milestone completion matrix](docs/MILESTONE_COMPLETION_MATRIX.md): auditable M0–M13 status and project readiness.
+- [M13 change ledger](docs/M13_CHANGE_LEDGER.md): implementation scope and verification record.
 - [Constitutive equation audit](docs/M9_EQUATION_AUDIT.md): derivation to implementation
   checks.
 - [Dataset pairing audit](docs/M9_10_DATASET_PAIRING_AUDIT.md): A1/A2 separation.
@@ -67,6 +70,20 @@ For A2 transport results, run `benchmarks/calibration/a2_tier2_integration.py`,
 `a2_tier2_assessment.py`, `a2_predictive_test.py` and `a2_null_comparison.py` from the
 repository root. The benchmark scripts document their inputs and write reproducible
 CSV records under `results/calibration/`.
+
+Reproduce the M12 and M13 Danalou resistance comparisons from the tracked Table S3
+transcription with:
+
+```bash
+python benchmarks/m12_danalou_bulk_resistance.py
+python benchmarks/m13_competing_transport_models.py
+python tests/verify_m13_transport_models.py
+python benchmarks/m13_reproducibility.py
+```
+
+M13 outputs are written to `results/m13/`. T0/T1 scores are point comparisons because
+the source table does not report replicate counts or uncertainty. T2 is intentionally
+not fit: independent state-matched interface-connectivity data are unavailable.
 
 Run the complete M10 suite, including per-command runtimes and logs, on native WSL with
 `python3 benchmarks/m10_reproducibility.py --label wsl`, or on Windows with

@@ -1,0 +1,52 @@
+{
+  "T0_definition": "A_TFC(p) = A_TFC(0)",
+  "T1_definition": "1/A_TFC(p) = 1/A_PA + 1/A_support(p); A_PA fitted only at 0 bar",
+  "T1_fitted_PA_permeance_lmh_bar": 2.5056405733186327,
+  "T2_status": "not fit: independent interface-connectivity regressor and calibration data absent",
+  "calibration_pressure_bar": 0,
+  "held_out_metrics": {
+    "T0": {
+      "baseline_calibration_permeance_lmh_bar": 2.44,
+      "held_out_prediction_max_lmh_bar": 2.44,
+      "held_out_prediction_min_lmh_bar": 2.44,
+      "mae_lmh_bar": 0.9766666666666666,
+      "mape_percent": 69.63623215745456,
+      "n_held_out": 3,
+      "rmse_lmh_bar": 0.995473086862054
+    },
+    "T1": {
+      "baseline_calibration_permeance_lmh_bar": 2.5056405733186327,
+      "held_out_prediction_max_lmh_bar": 2.3579022500939586,
+      "held_out_prediction_min_lmh_bar": 1.9646764927064702,
+      "mae_lmh_bar": 0.6977894144407785,
+      "mape_percent": 48.7951665120273,
+      "n_held_out": 3,
+      "rmse_lmh_bar": 0.6986822951863948
+    }
+  },
+  "held_out_pressures_bar": [
+    55.0,
+    80.0,
+    100.0
+  ],
+  "identifiability": {
+    "T0": "one baseline observation identifies its single constant permeance; no pressure dependence is predicted",
+    "T1": "given measured support permeance, one baseline observation identifies one positive constant PA resistance; three pressure points are held out",
+    "T2": "not structurally identifiable from available evidence: no independently measured, state-matched interface-connectivity variable; Danalou Q is fitted to TFC transport"
+  },
+  "limitations": [
+    "The resistance model is a simple series baseline, not the full Danalou model.",
+    "No inference transfers to Davenport A1/SW30-XLE.",
+    "150-bar TFC permeance has no paired Table S3 support observation and is excluded.",
+    "No uncertainty interval can be inferred from the reported point values."
+  ],
+  "membrane": "Veolia AD seawater TFC",
+  "source_doi": "10.1021/acs.est.6c02708",
+  "source_location": "Supporting Information, Table S3 (p. S19)",
+  "uncertainty": {
+    "covariance": null,
+    "experimental_standard_errors": null,
+    "note": "Source SI Table S3 provides point values without n or uncertainty; metrics are deterministic point comparisons, not confidence intervals.",
+    "sample_counts": null
+  }
+}
