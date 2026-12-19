@@ -1,0 +1,18 @@
+{
+  "analysis": "constant selective-layer plus measured bulk-support resistance in series",
+  "source_doi": "10.1021/acs.est.6c02708",
+  "source_location": "Supporting Information, Table S3 (p. S19)",
+  "baseline_calibration_pressure_bar": 0,
+  "held_out_pressures_bar": [
+    55.0,
+    80.0,
+    100.0
+  ],
+  "fitted_baseline_PA_permeance_LMH_bar": 2.5056405733186327,
+  "support_permeability_drop_0_to_100_bar_fraction": 0.9022976164913035,
+  "TFC_permeance_drop_0_to_100_bar_fraction": 0.4918032786885246,
+  "bulk_only_fraction_of_observed_permeance_decline_explained_at_100_bar": 0.3961029227446082,
+  "bulk_only_fraction_of_incremental_total_resistance_at_100_bar": 0.24999923703810323,
+  "interpretation": "Bulk-support resistance alone overpredicts held-out TFC permeance. This rejects the constant-PA, bulk-support-only resistance baseline for this membrane; it does not identify an interfacial mechanism or validate transfer to SW30-XLE/A1.",
+  "excluded_from_fit": "55, 80 and 100 bar composite TFC measurements"
+}

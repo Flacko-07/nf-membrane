@@ -34,6 +34,9 @@ experimental record keeps Davenport A1 (commercial SW30-XLE) separate from A2
   forward-model Fisher rank, nullspaces and measurement-noise sensitivity.
 - [M11 change ledger](docs/M11_CHANGE_LEDGER.md): baseline, verification and source
   changes.
+- [M12 external validation](docs/M12_EXTERNAL_VALIDATION_REPORT.md): independent
+  membrane deformation and transport-resistance evidence, with a held-out bulk-support
+  comparison.
 - [Constitutive equation audit](docs/M9_EQUATION_AUDIT.md): derivation to implementation
   checks.
 - [Dataset pairing audit](docs/M9_10_DATASET_PAIRING_AUDIT.md): A1/A2 separation.

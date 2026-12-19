@@ -109,6 +109,19 @@ using independently measured morphology, followed by A1-specific support measure
 Detailed derivations and audit history remain in the linked documents; source-to-equation
 mapping is in `docs/SOURCE_TRACEABILITY.md`.
 
+## M12 update: external validation and resistance discrimination
+
+Independent studies now provide layer-sensitive dry compaction evidence, in-operando
+membrane/spacer displacement, and high-pressure support morphology and wet transport.
+They are complementary but not same-sample paired validation of the A1 model. A
+one-point-calibrated fixed selective-layer plus measured-support series-resistance
+baseline underpredicts the observed permeance loss in held-out Danalou 55–100 bar data,
+showing that measured bulk support resistance alone is insufficient for that material
+and protocol. The candidate interfacial disconnection explanation remains unverified:
+its pressure-specific fraction is fitted, not measured. No active constitutive equation
+or internal variable was changed. Full evidence, extraction limits and reproducible
+predictions are in [the M12 report](M12_EXTERNAL_VALIDATION_REPORT.md).
+
 ## M10 update: model discrimination and identifiability
 
 M10 preserves the current M2 engine as a verified reference and does not add
