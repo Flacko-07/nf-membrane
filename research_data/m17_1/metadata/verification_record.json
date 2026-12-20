@@ -1,0 +1,51 @@
+{
+  "milestone": "M17.1",
+  "baseline": {
+    "branch": "codex/rebuild-nf-membrane",
+    "head": "88003a9b57176d32d56a92d418c7e4288d600420",
+    "worktree": "clean; tracking origin"
+  },
+  "environments": [
+    {
+      "label": "Windows verification/model environment",
+      "python": "3.14.5",
+      "numpy": "2.4.4",
+      "torch": "2.13.0.dev20260516+cu132",
+      "pillow": "12.2.0"
+    },
+    {
+      "label": "WSL schema environment",
+      "python": "3.12.3",
+      "jsonschema": "4.10.3"
+    }
+  ],
+  "commands": [
+    {"command": "py -3.14 -m unittest discover -s tests -p \"test_m17*.py\" -v", "exit_code": 0, "summary": "11 offline integrity and synthetic image-graph tests passed"},
+    {"command": "wsl -d Ubuntu -- bash -lc 'cd /home/nflacko/nf_membrane && python3 tests/validate_m17_1_schema.py'", "exit_code": 0, "summary": "Draft 2020-12 schema, null-only structural fixture and 36 CSV columns validated"},
+    {"command": "py -3.14 research/m17/build_m17_database.py", "exit_code": 0, "summary": "10 sources, 6 candidates, 6 licensed file records; existing originals hash-verified and preserved"},
+    {"command": "py -3.14 tests/verify_core.py", "exit_code": 0, "summary": "9/9 M2 core checks passed"},
+    {"command": "py -3.14 tests/verify_membrane_base.py", "exit_code": 0, "summary": "6/6 membrane-base checks passed"},
+    {"command": "py -3.14 tests/verify_viscoelastic.py", "exit_code": 0, "summary": "9/9 viscoelastic checks passed"},
+    {"command": "py -3.14 tests/verify_compaction.py", "exit_code": 0, "summary": "11/11 compaction checks passed"},
+    {"command": "py -3.14 tests/verify_layered.py", "exit_code": 0, "summary": "7/7 layered checks passed"},
+    {"command": "py -3.14 tests/verify_m10_optimizations.py", "exit_code": 0, "summary": "Closed-form, matrix oracle and cached Newton checks passed"},
+    {"command": "py -3.14 tests/verify_m10_fisher_identifiability.py", "exit_code": 0, "summary": "Rank-deficient and full-rank Fisher checks passed"},
+    {"command": "py -3.14 tests/verify_m11_forward_observation_model.py", "exit_code": 0, "summary": "Layered load/hold/unload/recovery observation checks passed"},
+    {"command": "py -3.14 tests/verify_m13_transport_models.py", "exit_code": 0, "summary": "8/8 M13 transport checks passed"},
+    {"command": "py -3.14 -m research.m15_tensorial_gnn.verify_m15", "exit_code": 0, "summary": "27 M15 checks passed; generated verification output was restored to its historical tracked version"},
+    {"command": "py -3.14 -m research.m16_tensorial_gnn.verify_m16", "exit_code": 0, "summary": "M16 verification status PASS; synthetic mathematical/interface checks only"},
+    {"command": "cd research_data/m17 && sha256sum -c manifests/checksums.sha256", "exit_code": 0, "summary": "All six previously downloaded M17 files matched SHA-256"},
+    {"command": "git diff --check", "exit_code": 0, "summary": "No tracked diff whitespace errors"}
+  ],
+  "not_run": [
+    {
+      "command": "py -3.14 -m research.m16_tensorial_gnn.reproduce_m15",
+      "reason": "Not needed for software verification and would regenerate historical M15 scientific result artifacts."
+    },
+    {
+      "command": "py -3.14 -m research.m16_tensorial_gnn.run_study",
+      "reason": "Not needed for software verification and would regenerate historical M16 scientific result artifacts."
+    }
+  ],
+  "scientific_boundary": "All existing M15/M16 evidence remains synthetic; M17.1 adds no experimental validation."
+}

@@ -1,0 +1,42 @@
+{
+  "target_feature_min_m": 5e-08,
+  "target_feature_note": "Planning threshold only; not a measured NF270 pore size.",
+  "assessments": [
+    {
+      "image_id": "IMG01",
+      "assessment": {
+        "width_px": 1906,
+        "height_px": 962,
+        "modality": "AFM",
+        "image_kind": "line_profile",
+        "physical_scale_m_per_px": null,
+        "target_feature_min_m": 5e-08,
+        "pixels_per_target_feature": null,
+        "quantitative_2d_graph_eligible": false,
+        "reasons": [
+          "one-dimensional profile cannot represent a two-dimensional pore network",
+          "physical pixel scale is unavailable or invalid"
+        ],
+        "evidence_class": "IMAGE_METADATA_ASSESSMENT"
+      }
+    },
+    {
+      "image_id": "IMG02",
+      "assessment": {
+        "width_px": 704,
+        "height_px": 576,
+        "modality": "AFM",
+        "image_kind": "surface",
+        "physical_scale_m_per_px": 1.9e-08,
+        "target_feature_min_m": 5e-08,
+        "pixels_per_target_feature": 2.631578947368421,
+        "quantitative_2d_graph_eligible": false,
+        "reasons": [
+          "target pore/throat feature is below conservative pixel-resolution threshold",
+          "surface topography does not reveal through-thickness support connectivity"
+        ],
+        "evidence_class": "IMAGE_METADATA_ASSESSMENT"
+      }
+    }
+  ]
+}

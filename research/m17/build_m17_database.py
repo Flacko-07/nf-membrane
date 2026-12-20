@@ -35,13 +35,40 @@ def write_csv(name: str, headers: list[str], rows: list[list[object]]) -> None:
     with p.open("w", newline="", encoding="utf-8-sig") as f:
         w = csv.writer(f); w.writerow(headers); w.writerows(rows)
 
-def fetch(url: str, dest: Path) -> bytes:
+def write_json(path: Path, value: object) -> None:
+    """Write stable UTF-8/LF JSON across Windows and POSIX hosts."""
+    path.parent.mkdir(parents=True, exist_ok=True)
+    with path.open("w", encoding="utf-8", newline="\n") as f:
+        json.dump(value, f, indent=2, ensure_ascii=False)
+        f.write("\n")
+
+def fetch_bytes(url: str) -> bytes:
     req = Request(url, headers={"User-Agent": "NF-Membrane-M17-evidence-collector/1.0"})
     with urlopen(req, timeout=60) as response:
-        data = response.read()
+        return response.read()
+
+def validate_download(data: bytes, expected_md5: str, expected_size: int) -> tuple[str, str]:
+    """Validate bytes against repository metadata and return MD5/SHA-256."""
+    md5 = hashlib.md5(data).hexdigest()
+    sha = hashlib.sha256(data).hexdigest()
+    if len(data) != expected_size or md5.lower() != expected_md5.lower():
+        raise ValueError("download size or MD5 does not match repository metadata")
+    return md5, sha
+
+def store_verified_download(dest: Path, data: bytes, expected_md5: str,
+                            expected_size: int) -> tuple[bytes, str, str, str]:
+    """Store only verified bytes; preserve an existing file or fail closed."""
+    if dest.exists():
+        existing = dest.read_bytes()
+        try:
+            md5, sha = validate_download(existing, expected_md5, expected_size)
+        except ValueError as exc:
+            raise RuntimeError(f"Refusing to overwrite existing file with different/corrupt bytes: {dest}") from exc
+        return existing, md5, sha, "EXISTING_FILE_HASH_VERIFY_PASS"
+    md5, sha = validate_download(data, expected_md5, expected_size)
     dest.parent.mkdir(parents=True, exist_ok=True)
     dest.write_bytes(data)
-    return data
+    return data, md5, sha, "DOWNLOAD_AND_HASH_VERIFY_PASS"
 
 def main() -> None:
     (BASE / "raw" / "literature").mkdir(parents=True, exist_ok=True)
@@ -185,7 +212,7 @@ def main() -> None:
         metadata = json.loads(urlopen(api, timeout=30).read().decode("utf-8"))
         if kind == "zenodo":
             items = metadata["files"]
-            license_name = metadata["metadata"]["license"]["id"]
+            license_name = metadata.get("metadata", {}).get("license", {}).get("id")
             license_url = "https://creativecommons.org/licenses/by/4.0/"
             selected = selections[kind]
             files = [(x["key"], x["links"]["self"], x["checksum"].split(":")[-1], x["size"]) for x in items if x["key"] in selected]
@@ -193,27 +220,26 @@ def main() -> None:
             record_doi = metadata["doi"]
         else:
             items = metadata["files"]
-            license_name = metadata.get("license", {}).get("name", "unknown")
+            license_name = metadata.get("license", {}).get("name")
             license_url = metadata.get("license", {}).get("url", "")
             files = [(x["name"], x["download_url"], x["computed_md5"], x["size"]) for x in items]
             record_title = metadata["title"]
             record_doi = metadata.get("doi", "")
         meta_path = BASE / "metadata" / ("zenodo_3974975_api_metadata.json" if kind == "zenodo" else f"figshare_{metadata['id']}_api_metadata.json")
-        meta_path.write_text(json.dumps(metadata, indent=2, ensure_ascii=False)+"\n", encoding="utf-8")
+        write_json(meta_path, metadata)
         if not files:
             raise RuntimeError(f"No files selected for {record_doi}")
+        if not license_name or not license_url:
+            raise RuntimeError(f"Missing explicit reuse-license metadata for {record_doi}; refusing download")
         for filename, url, expected_md5, expected_size in files:
             dest = BASE / "raw" / rel / filename
-            data = fetch(url, dest)
-            md5 = hashlib.md5(data).hexdigest()
-            sha = hashlib.sha256(data).hexdigest()
-            if len(data) != expected_size or md5 != expected_md5:
-                raise RuntimeError(f"Download verification failed for {filename}: size/md5 mismatch")
+            data = dest.read_bytes() if dest.exists() else fetch_bytes(url)
+            data, md5, sha, status = store_verified_download(dest, data, expected_md5, expected_size)
             downloads.append({"record_title":record_title,"record_doi":record_doi,"license":license_name,"license_url":license_url,
                 "filename":str(dest.relative_to(BASE)).replace("\\","/"),"source_url":url,"size_bytes":len(data),
-                "md5":md5,"sha256":sha,"downloaded_utc":datetime.now(timezone.utc).isoformat(),"status":"DOWNLOAD_AND_HASH_VERIFY_PASS"})
+                "md5":md5,"sha256":sha,"verified_utc":datetime.now(timezone.utc).isoformat(),"status":status})
     (BASE/"manifests"/"downloaded_files.json").parent.mkdir(parents=True,exist_ok=True)
-    (BASE/"manifests"/"downloaded_files.json").write_text(json.dumps(downloads,indent=2)+"\n",encoding="utf-8")
+    write_json(BASE/"manifests"/"downloaded_files.json", downloads)
     with (BASE/"manifests"/"checksums.sha256").open("w",encoding="utf-8",newline="\n") as f:
         for x in downloads: f.write(f"{x['sha256']}  {x['filename']}\n")
     print(json.dumps({"sources":len(SOURCES),"candidates":len(candidates),"downloads":len(downloads),"database":str(BASE)},indent=2))
