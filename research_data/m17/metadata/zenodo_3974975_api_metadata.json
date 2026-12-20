@@ -1,0 +1,953 @@
+{
+  "created": "2020-08-09T17:59:36.202117+00:00",
+  "modified": "2024-07-19T17:22:15.156079+00:00",
+  "id": 3974975,
+  "conceptrecid": "3974974",
+  "doi": "10.5281/zenodo.3974975",
+  "conceptdoi": "10.5281/zenodo.3974974",
+  "doi_url": "https://doi.org/10.5281/zenodo.3974975",
+  "metadata": {
+    "title": "Ionization behavior of nanoporous polyamide membranes",
+    "doi": "10.5281/zenodo.3974975",
+    "publication_date": "2020-08-06",
+    "description": "<p>Datasets for manuscript titled, &quot;<em>Ionization behavior of nanoporous polyamide membranes.</em>&quot;</p>",
+    "access_right": "open",
+    "creators": [
+      {
+        "name": "Ritt, Cody L.",
+        "affiliation": "Department of Chemical and Environmental Engineering, Yale University, New Haven, Connecticut 06520-8286",
+        "orcid": "0000-0002-3215-1685"
+      },
+      {
+        "name": "Werber, Jay R.",
+        "affiliation": "Department of Chemical and Environmental Engineering, Yale University, New Haven, Connecticut 06520-8286",
+        "orcid": "0000-0002-6551-5983"
+      },
+      {
+        "name": "Wang, Mengyi",
+        "affiliation": "Department of Chemical Engineering, Massachusetts Institute of Technology, Cambridge, Massachusetts 02139; Department of Materials Science and Engineering, Massachusetts Institute of Technology, Cambridge, Massachusetts 02139",
+        "orcid": "0000-0002-1548-5886"
+      },
+      {
+        "name": "Yang, Zhongyue",
+        "affiliation": "Department of Chemical Engineering, Massachusetts Institute of Technology, Cambridge, Massachusetts 02139",
+        "orcid": "0000-0003-0395-6617"
+      },
+      {
+        "name": "Zhao, Yumeng",
+        "affiliation": "Department of Chemical and Environmental Engineering, Yale University, New Haven, Connecticut 06520-8286",
+        "orcid": "0000-0002-9279-8501"
+      },
+      {
+        "name": "Kulik, Heather J.",
+        "affiliation": "Department of Chemical Engineering, Massachusetts Institute of Technology, Cambridge, Massachusetts 02139",
+        "orcid": "0000-0001-9342-0191"
+      },
+      {
+        "name": "Elimelech, Menachem",
+        "affiliation": "Department of Chemical and Environmental Engineering, Yale University, New Haven, Connecticut 06520-8286",
+        "orcid": "0000-0003-4186-1563"
+      }
+    ],
+    "keywords": [
+      "Desalination, polyamide membranes, charge, nanofluidics, confinement effects"
+    ],
+    "language": "eng",
+    "resource_type": {
+      "title": "Journal article",
+      "type": "publication",
+      "subtype": "article"
+    },
+    "license": {
+      "id": "cc-by-4.0"
+    },
+    "relations": {
+      "version": [
+        {
+          "index": 0,
+          "is_last": true,
+          "parent": {
+            "pid_type": "recid",
+            "pid_value": "3974974"
+          }
+        }
+      ]
+    },
+    "notes": "This work was supported as part of the Center for Enhanced Nanofluidic Transport (CENT), an Energy Frontier Research Center funded by the U.S. Department of Energy, Office of Science, Basic Energy Sciences under Award #DE-SC0019112. We also acknowledge the National Science Foundation Graduate Research Fellowship awarded to C.L.R."
+  },
+  "title": "Ionization behavior of nanoporous polyamide membranes",
+  "links": {
+    "self": "https://zenodo.org/api/records/3974975",
+    "self_html": "https://zenodo.org/records/3974975",
+    "preview_html": "https://zenodo.org/records/3974975?preview=1",
+    "doi": "https://doi.org/10.5281/zenodo.3974975",
+    "self_doi": "https://doi.org/10.5281/zenodo.3974975",
+    "self_doi_html": "https://zenodo.org/doi/10.5281/zenodo.3974975",
+    "reserve_doi": "https://zenodo.org/api/records/3974975/draft/pids/doi",
+    "parent": "https://zenodo.org/api/records/3974974",
+    "parent_html": "https://zenodo.org/records/3974974",
+    "parent_doi": "https://doi.org/10.5281/zenodo.3974974",
+    "parent_doi_html": "https://zenodo.org/doi/10.5281/zenodo.3974974",
+    "self_iiif_manifest": "https://zenodo.org/api/iiif/record:3974975/manifest",
+    "self_iiif_sequence": "https://zenodo.org/api/iiif/record:3974975/sequence/default",
+    "files": "https://zenodo.org/api/records/3974975/files",
+    "media_files": "https://zenodo.org/api/records/3974975/media-files",
+    "thumbnails": {
+      "10": "https://zenodo.org/api/iiif/record:3974975:5L%20Section.jpg/full/%5E10,/0/default.jpg",
+      "50": "https://zenodo.org/api/iiif/record:3974975:5L%20Section.jpg/full/%5E50,/0/default.jpg",
+      "100": "https://zenodo.org/api/iiif/record:3974975:5L%20Section.jpg/full/%5E100,/0/default.jpg",
+      "250": "https://zenodo.org/api/iiif/record:3974975:5L%20Section.jpg/full/%5E250,/0/default.jpg",
+      "750": "https://zenodo.org/api/iiif/record:3974975:5L%20Section.jpg/full/%5E750,/0/default.jpg",
+      "1200": "https://zenodo.org/api/iiif/record:3974975:5L%20Section.jpg/full/%5E1200,/0/default.jpg"
+    },
+    "latest": "https://zenodo.org/api/records/3974975/versions/latest",
+    "latest_html": "https://zenodo.org/records/3974975/latest",
+    "versions": "https://zenodo.org/api/records/3974975/versions",
+    "draft": "https://zenodo.org/api/records/3974975/draft",
+    "access_links": "https://zenodo.org/api/records/3974975/access/links",
+    "access_grants": "https://zenodo.org/api/records/3974975/access/grants",
+    "access_users": "https://zenodo.org/api/records/3974975/access/users",
+    "access_request": "https://zenodo.org/api/records/3974975/access/request",
+    "access": "https://zenodo.org/api/records/3974975/access",
+    "communities": "https://zenodo.org/api/records/3974975/communities",
+    "communities-suggestions": "https://zenodo.org/api/records/3974975/communities-suggestions",
+    "request_deletion": "https://zenodo.org/api/records/3974975/request-deletion",
+    "file_modification": "https://zenodo.org/api/records/3974975/file-modification",
+    "quota_increase": "https://zenodo.org/api/records/3974975/quota-increase",
+    "requests": "https://zenodo.org/api/records/3974975/requests"
+  },
+  "updated": "2024-07-19T17:22:15.156079+00:00",
+  "recid": "3974975",
+  "revision": 5,
+  "files": [
+    {
+      "id": "dbc2b27b-a1e6-4d64-81bd-84817ff0a992",
+      "key": "5L Section.jpg",
+      "size": 47512,
+      "checksum": "md5:08c46a9b556393cb4aa124531a22ccb5",
+      "links": {
+        "self": "https://zenodo.org/api/records/3974975/files/5L%20Section.jpg/content"
+      }
+    },
+    {
+      "id": "7ce0c3ca-e7e7-459a-ad7f-908c0a071a10",
+      "key": "spc-fw_1nm.dat",
+      "size": 458647,
+      "checksum": "md5:c4cd862e09286fcf11f7252671f00303",
+      "links": {
+        "self": "https://zenodo.org/api/records/3974975/files/spc-fw_1nm.dat/content"
+      }
+    },
+    {
+      "id": "be082c72-62b4-45a6-91cf-efc0903f8e3b",
+      "key": "6 cell performance PIP layers (const flux).xlsx",
+      "size": 292322,
+      "checksum": "md5:90dd255d465c1e873fb53e9dbc4ca2df",
+      "links": {
+        "self": "https://zenodo.org/api/records/3974975/files/6%20cell%20performance%20PIP%20layers%20(const%20flux).xlsx/content"
+      }
+    },
+    {
+      "id": "ca1f3a98-9d39-4d7b-95e4-d99c946c3a70",
+      "key": "AFM Averages.xlsx",
+      "size": 10096,
+      "checksum": "md5:4959112425911234ec2880765864b056",
+      "links": {
+        "self": "https://zenodo.org/api/records/3974975/files/AFM%20Averages.xlsx/content"
+      }
+    },
+    {
+      "id": "bd93acc7-0a6e-4486-9fbf-c19adba5eec1",
+      "key": "NF270 - wet.bmp",
+      "size": 7334342,
+      "checksum": "md5:3c682b10c096c404141f3fb797a774d0",
+      "links": {
+        "self": "https://zenodo.org/api/records/3974975/files/NF270%20-%20wet.bmp/content"
+      }
+    },
+    {
+      "id": "65415f35-ea93-4c2f-bab3-840431650dee",
+      "key": "NF Membrane Pore Size - LIP.xls",
+      "size": 1113600,
+      "checksum": "md5:43e0b2bec09d3690699c325a5af11588",
+      "links": {
+        "self": "https://zenodo.org/api/records/3974975/files/NF%20Membrane%20Pore%20Size%20-%20LIP.xls/content"
+      }
+    },
+    {
+      "id": "89404773-2016-455d-b5ca-be41a9baa975",
+      "key": "AFM Depth Profiles.xlsx",
+      "size": 91983,
+      "checksum": "md5:377ba79a5d37453d0d9c35f0d71096ce",
+      "links": {
+        "self": "https://zenodo.org/api/records/3974975/files/AFM%20Depth%20Profiles.xlsx/content"
+      }
+    },
+    {
+      "id": "2a02e0dd-abfb-4966-8fa3-2a21fb30dd80",
+      "key": "AFM SURFACE ROUGHNESS.docx",
+      "size": 2392623,
+      "checksum": "md5:608b43bf18d490707f19c2365c850c51",
+      "links": {
+        "self": "https://zenodo.org/api/records/3974975/files/AFM%20SURFACE%20ROUGHNESS.docx/content"
+      }
+    },
+    {
+      "id": "3707246e-8f13-4fe2-995a-f5fb64b5e642",
+      "key": "Br binding.xlsx",
+      "size": 63081,
+      "checksum": "md5:f665c35b999effaec97f7b5a3d39f520",
+      "links": {
+        "self": "https://zenodo.org/api/records/3974975/files/Br%20binding.xlsx/content"
+      }
+    },
+    {
+      "id": "62f8985f-75ff-405e-bed6-be219f0dc978",
+      "key": "bulk_spce.dat",
+      "size": 35341,
+      "checksum": "md5:b9891feb2fa5b5c7dc72ca9e4016efb7",
+      "links": {
+        "self": "https://zenodo.org/api/records/3974975/files/bulk_spce.dat/content"
+      }
+    },
+    {
+      "id": "ebbf38f9-e48d-4020-be4f-c7543acc254d",
+      "key": "spce_2nm.dat",
+      "size": 458641,
+      "checksum": "md5:089ba0be12db87b03770a5b65cbad035",
+      "links": {
+        "self": "https://zenodo.org/api/records/3974975/files/spce_2nm.dat/content"
+      }
+    },
+    {
+      "id": "120624cb-c241-4bba-8ecf-a546e5266085",
+      "key": "spce_1nm.dat",
+      "size": 458684,
+      "checksum": "md5:eca8cd2290d7458c970a8ec225a9b4b3",
+      "links": {
+        "self": "https://zenodo.org/api/records/3974975/files/spce_1nm.dat/content"
+      }
+    },
+    {
+      "id": "f2479d36-4c5e-47f6-ac0a-44b88cf60b2a",
+      "key": "bulk_spce_new.dat",
+      "size": 589901,
+      "checksum": "md5:01e7d93bdf0ae9700a9c873cb77c290c",
+      "links": {
+        "self": "https://zenodo.org/api/records/3974975/files/bulk_spce_new.dat/content"
+      }
+    },
+    {
+      "id": "59fd109d-7604-4115-83e8-071a19e0a373",
+      "key": "bulk_spc-fw.dat",
+      "size": 106596,
+      "checksum": "md5:d1a7cf156b6705285969634d6aaadf0c",
+      "links": {
+        "self": "https://zenodo.org/api/records/3974975/files/bulk_spc-fw.dat/content"
+      }
+    },
+    {
+      "id": "e90742e7-46c1-4939-be5b-52d493f69c24",
+      "key": "bulk_tip4p-eps.dat",
+      "size": 106640,
+      "checksum": "md5:fe7817c2df651da7f382f70ae1639ddd",
+      "links": {
+        "self": "https://zenodo.org/api/records/3974975/files/bulk_tip4p-eps.dat/content"
+      }
+    },
+    {
+      "id": "6d193d57-1597-4cde-b77f-33330c1b16d3",
+      "key": "Debye length.xlsx",
+      "size": 56327,
+      "checksum": "md5:638071c29f4e69324b0275d79adbed22",
+      "links": {
+        "self": "https://zenodo.org/api/records/3974975/files/Debye%20length.xlsx/content"
+      }
+    },
+    {
+      "id": "d74f541f-f4b5-4fc8-a9ce-29b2bcd640f8",
+      "key": "DFT-pKa.pptx",
+      "size": 683713,
+      "checksum": "md5:59dcb2c0cec4bfeedadbeb423ee19dd3",
+      "links": {
+        "self": "https://zenodo.org/api/records/3974975/files/DFT-pKa.pptx/content"
+      }
+    },
+    {
+      "id": "9f748806-38a8-42d1-9d35-a10f4bcc68fe",
+      "key": "Dowex MAC-3 Titration.xlsx",
+      "size": 9118,
+      "checksum": "md5:800446f25cdbca6e0f3de08e31ed3b44",
+      "links": {
+        "self": "https://zenodo.org/api/records/3974975/files/Dowex%20MAC-3%20Titration.xlsx/content"
+      }
+    },
+    {
+      "id": "91b10a23-1e88-4207-a00c-5e18b22f15f7",
+      "key": "size_benchmarking_spce_bulk.xlsx",
+      "size": 2310878,
+      "checksum": "md5:454fbd27645bd2f1a72274957634a29c",
+      "links": {
+        "self": "https://zenodo.org/api/records/3974975/files/size_benchmarking_spce_bulk.xlsx/content"
+      }
+    },
+    {
+      "id": "552376e8-1e3b-4574-8a96-996eb286cfea",
+      "key": "MD Sims.xlsx",
+      "size": 3296535,
+      "checksum": "md5:045dd06d062fa8d33f4595852a4bada8",
+      "links": {
+        "self": "https://zenodo.org/api/records/3974975/files/MD%20Sims.xlsx/content"
+      }
+    },
+    {
+      "id": "f7828e8a-b933-40e2-bd7b-ad496d9e2946",
+      "key": "NF270.0_00000.spm",
+      "size": 605248,
+      "checksum": "md5:85719f0c178949101f609ebf4d5381d1",
+      "links": {
+        "self": "https://zenodo.org/api/records/3974975/files/NF270.0_00000.spm/content"
+      }
+    },
+    {
+      "id": "be13d539-6790-42de-b954-917003eb5ea7",
+      "key": "NF270.0_00000.spm - NanoScope Analysis.txt",
+      "size": 1579,
+      "checksum": "md5:b743523f4493a22cc3fb4908e260a207",
+      "links": {
+        "self": "https://zenodo.org/api/records/3974975/files/NF270.0_00000.spm%20-%20NanoScope%20Analysis.txt/content"
+      }
+    },
+    {
+      "id": "8c45a81f-60e4-40ef-bdc5-e764286fcbf3",
+      "key": "NF270.bmp",
+      "size": 5984894,
+      "checksum": "md5:9facd82e7e7effb34c7c78f652d78add",
+      "links": {
+        "self": "https://zenodo.org/api/records/3974975/files/NF270.bmp/content"
+      }
+    },
+    {
+      "id": "ca78ff3e-552f-4a2b-be5a-b8de151da286",
+      "key": "10L.002 2 - NanoScope Analysis.txt",
+      "size": 3059,
+      "checksum": "md5:0aec27428fecbd1d29d75793ff19d7b3",
+      "links": {
+        "self": "https://zenodo.org/api/records/3974975/files/10L.002%202%20-%20NanoScope%20Analysis.txt/content"
+      }
+    },
+    {
+      "id": "a546b382-bdf0-4ad2-9f5d-5e86b11b9aaa",
+      "key": "2L PIP.spm - NanoScope Analysis.txt",
+      "size": 1550,
+      "checksum": "md5:0b178e63dddae87b5ad5558c34a9de05",
+      "links": {
+        "self": "https://zenodo.org/api/records/3974975/files/2L%20PIP.spm%20-%20NanoScope%20Analysis.txt/content"
+      }
+    },
+    {
+      "id": "820456d9-40d1-4543-88c3-40cb7cc8db9b",
+      "key": "5L PIP",
+      "size": 1653824,
+      "checksum": "md5:6f5969583006869e0dfa833d35968bf4",
+      "links": {
+        "self": "https://zenodo.org/api/records/3974975/files/5L%20PIP/content"
+      }
+    },
+    {
+      "id": "ef53ee07-ee2f-4881-ab83-097308b67932",
+      "key": "2L PIP.spm - NanoScope Analysis Redo.txt",
+      "size": 1554,
+      "checksum": "md5:ecc25a9a222498df269a4b39db23a9f9",
+      "links": {
+        "self": "https://zenodo.org/api/records/3974975/files/2L%20PIP.spm%20-%20NanoScope%20Analysis%20Redo.txt/content"
+      }
+    },
+    {
+      "id": "ea35ed03-1e68-4300-9bf0-9d9fc4a60fc5",
+      "key": "2L PIP.spm",
+      "size": 605248,
+      "checksum": "md5:1056db32ad79de0b953a88de72ffda2b",
+      "links": {
+        "self": "https://zenodo.org/api/records/3974975/files/2L%20PIP.spm/content"
+      }
+    },
+    {
+      "id": "dfdae240-86b5-48e1-a63f-ca6a5e0fbbb7",
+      "key": "Zeta Potential.xlsx",
+      "size": 23553,
+      "checksum": "md5:dd7e1f42098d5b3541383678f5732206",
+      "links": {
+        "self": "https://zenodo.org/api/records/3974975/files/Zeta%20Potential.xlsx/content"
+      }
+    },
+    {
+      "id": "4e3d08aa-effa-4fad-86cd-b89d850e57a3",
+      "key": "tip4p-eps_2nm.dat",
+      "size": 458642,
+      "checksum": "md5:910c6746fb0a3509eb27203909e79b14",
+      "links": {
+        "self": "https://zenodo.org/api/records/3974975/files/tip4p-eps_2nm.dat/content"
+      }
+    },
+    {
+      "id": "84d4ffdb-0881-4ce4-a071-047666f59fc6",
+      "key": "tip4p-eps_1nm.dat",
+      "size": 458662,
+      "checksum": "md5:50b3df715727741071f6809a17dd3606",
+      "links": {
+        "self": "https://zenodo.org/api/records/3974975/files/tip4p-eps_1nm.dat/content"
+      }
+    },
+    {
+      "id": "751ef867-3ec9-4cce-a48f-6a4a582b4d5a",
+      "key": "spc-fw_2nm.dat",
+      "size": 458651,
+      "checksum": "md5:78a5e1d1fc98ef315c4487a4646ae465",
+      "links": {
+        "self": "https://zenodo.org/api/records/3974975/files/spc-fw_2nm.dat/content"
+      }
+    },
+    {
+      "id": "c1392348-5783-4fc5-a6c3-5a65056821dd",
+      "key": "5L PIP - NanoScope Analysis2.txt",
+      "size": 13982,
+      "checksum": "md5:5cef4f8da1445146dd9184cda79667d6",
+      "links": {
+        "self": "https://zenodo.org/api/records/3974975/files/5L%20PIP%20-%20NanoScope%20Analysis2.txt/content"
+      }
+    },
+    {
+      "id": "804864ee-3e56-4c8b-af75-3c632d295243",
+      "key": "5L PIP - NanoScope Analysis.txt",
+      "size": 15080,
+      "checksum": "md5:b6684008c8aec2bd9cae0367e3c52199",
+      "links": {
+        "self": "https://zenodo.org/api/records/3974975/files/5L%20PIP%20-%20NanoScope%20Analysis.txt/content"
+      }
+    },
+    {
+      "id": "6860e1b3-e363-4b9a-9825-978a7b24a159",
+      "key": "1L PIP",
+      "size": 1653824,
+      "checksum": "md5:a808ad631befe74a2f4c905d894b32ba",
+      "links": {
+        "self": "https://zenodo.org/api/records/3974975/files/1L%20PIP/content"
+      }
+    },
+    {
+      "id": "831ca441-5163-45fa-9f92-a25718d35d7e",
+      "key": "10L.002",
+      "size": 1613824,
+      "checksum": "md5:fa6e191754ea006f4e27e1e9720559e8",
+      "links": {
+        "self": "https://zenodo.org/api/records/3974975/files/10L.002/content"
+      }
+    },
+    {
+      "id": "8e81a1de-342f-4eb5-a921-17d1f67bc864",
+      "key": "10L.002 - NanoScope Analysis Redo.txt",
+      "size": 3097,
+      "checksum": "md5:d25846025053bcfeea0e0c16905addde",
+      "links": {
+        "self": "https://zenodo.org/api/records/3974975/files/10L.002%20-%20NanoScope%20Analysis%20Redo.txt/content"
+      }
+    },
+    {
+      "id": "c57db060-bc94-467f-bc05-0c3955494fb0",
+      "key": "NF270.OPDx",
+      "size": 50337,
+      "checksum": "md5:4698f65f16e92ff136563b99954fdd56",
+      "links": {
+        "self": "https://zenodo.org/api/records/3974975/files/NF270.OPDx/content"
+      }
+    },
+    {
+      "id": "598ec230-50fb-41ea-9857-d756257a8a32",
+      "key": "NF270 - wet2.bmp",
+      "size": 7334342,
+      "checksum": "md5:61d8187d4a8bd7686aaf23ceb37a26fb",
+      "links": {
+        "self": "https://zenodo.org/api/records/3974975/files/NF270%20-%20wet2.bmp/content"
+      }
+    },
+    {
+      "id": "3299bd6f-f2c9-4416-be98-c62dc9887167",
+      "key": "NF270 - wet3.bmp",
+      "size": 7334342,
+      "checksum": "md5:61f65e98bbbb63f9503fedd6c1a5966b",
+      "links": {
+        "self": "https://zenodo.org/api/records/3974975/files/NF270%20-%20wet3.bmp/content"
+      }
+    },
+    {
+      "id": "cbe260cc-b4a6-4341-a6be-dadd1a1667f0",
+      "key": "NF Membrane Pore Size - NF270.xls",
+      "size": 1062400,
+      "checksum": "md5:352ab5320295fad99f56ae532ffcf87e",
+      "links": {
+        "self": "https://zenodo.org/api/records/3974975/files/NF%20Membrane%20Pore%20Size%20-%20NF270.xls/content"
+      }
+    },
+    {
+      "id": "6e868a77-97b3-4ef9-af70-e0d4099f4c09",
+      "key": "1L PIP - NanoScope Analysis.txt",
+      "size": 6132,
+      "checksum": "md5:6c1e4091b7acc16a56e68fbd928e9673",
+      "links": {
+        "self": "https://zenodo.org/api/records/3974975/files/1L%20PIP%20-%20NanoScope%20Analysis.txt/content"
+      }
+    },
+    {
+      "id": "179215ef-25f7-43c4-ae52-8eeddd604fd6",
+      "key": "Permselectivity of NF270.xlsx",
+      "size": 32641,
+      "checksum": "md5:24117b0b3f5cdbdca49a9f3c2799d61b",
+      "links": {
+        "self": "https://zenodo.org/api/records/3974975/files/Permselectivity%20of%20NF270.xlsx/content"
+      }
+    },
+    {
+      "id": "99055b3e-b027-4a23-af99-fbf67cce54ac",
+      "key": "PIP Layers + PSf (190605).xlsx",
+      "size": 69683,
+      "checksum": "md5:6d1509ef52cfd6388e9c081343c09b80",
+      "links": {
+        "self": "https://zenodo.org/api/records/3974975/files/PIP%20Layers%20+%20PSf%20(190605).xlsx/content"
+      }
+    },
+    {
+      "id": "1f0c7a1b-43f8-46d9-97b8-9df5b81158c7",
+      "key": "Roughness.xlsx",
+      "size": 14665,
+      "checksum": "md5:330aabf856ef2faff421a3b2a55f0b40",
+      "links": {
+        "self": "https://zenodo.org/api/records/3974975/files/Roughness.xlsx/content"
+      }
+    },
+    {
+      "id": "53dd315d-9821-45a4-bd94-fcea33f62c01",
+      "key": "2L_PIP_6.tif",
+      "size": 8301668,
+      "checksum": "md5:9828037428111d224012423f0faf2804",
+      "links": {
+        "self": "https://zenodo.org/api/records/3974975/files/2L_PIP_6.tif/content"
+      }
+    },
+    {
+      "id": "6038df1a-3aac-40cf-84ad-e5002b220a65",
+      "key": "2L_PIP_7.tif",
+      "size": 8301668,
+      "checksum": "md5:0647d1ca5ceb719be41d75b3aada1165",
+      "links": {
+        "self": "https://zenodo.org/api/records/3974975/files/2L_PIP_7.tif/content"
+      }
+    },
+    {
+      "id": "9e64f665-8507-421a-b430-4e00de7c0e43",
+      "key": "2L_PIP_8.tif",
+      "size": 8301668,
+      "checksum": "md5:8e4109cb800c630ae58efa12a507b301",
+      "links": {
+        "self": "https://zenodo.org/api/records/3974975/files/2L_PIP_8.tif/content"
+      }
+    },
+    {
+      "id": "86705b45-25dd-4304-951a-0ec6b4061509",
+      "key": "2L PIP.tif",
+      "size": 195802,
+      "checksum": "md5:7e8d4b915fb6213e3c2982bcdb14b62e",
+      "links": {
+        "self": "https://zenodo.org/api/records/3974975/files/2L%20PIP.tif/content"
+      }
+    },
+    {
+      "id": "64254ae0-0bb3-4df8-8578-243b4ed8a5d2",
+      "key": "2L Section.jpg",
+      "size": 60468,
+      "checksum": "md5:fe6967a531f4468e1b4f51677a3a57c1",
+      "links": {
+        "self": "https://zenodo.org/api/records/3974975/files/2L%20Section.jpg/content"
+      }
+    },
+    {
+      "id": "03ca1539-874f-46f4-992c-7971dce80fc3",
+      "key": "5L_PIP_1.tif",
+      "size": 8301668,
+      "checksum": "md5:2c9ef3324366c6b3132f354a6d45aa8a",
+      "links": {
+        "self": "https://zenodo.org/api/records/3974975/files/5L_PIP_1.tif/content"
+      }
+    },
+    {
+      "id": "dc928b81-22bb-4d92-8c54-fa2519930f0e",
+      "key": "5L_PIP_2.tif",
+      "size": 516548,
+      "checksum": "md5:45f1d89d0c561366ad2c677048f5f038",
+      "links": {
+        "self": "https://zenodo.org/api/records/3974975/files/5L_PIP_2.tif/content"
+      }
+    },
+    {
+      "id": "7c238fb1-7bce-4833-8a5d-417b4227f4c9",
+      "key": "2L_PIP_9.tif",
+      "size": 8301668,
+      "checksum": "md5:b38f82d1b64a78f79211671980626eeb",
+      "links": {
+        "self": "https://zenodo.org/api/records/3974975/files/2L_PIP_9.tif/content"
+      }
+    },
+    {
+      "id": "4f39a161-103b-4906-a308-5ae2082efd34",
+      "key": "5L_PIP_3.tif",
+      "size": 8301668,
+      "checksum": "md5:5875809e303d8f0c4cded056b2ee358d",
+      "links": {
+        "self": "https://zenodo.org/api/records/3974975/files/5L_PIP_3.tif/content"
+      }
+    },
+    {
+      "id": "89542796-b6af-48fa-ae89-60105bcf5a16",
+      "key": "5L_PIP_4.tif",
+      "size": 8301668,
+      "checksum": "md5:da98a515ac8ddae652a79be9e7c91719",
+      "links": {
+        "self": "https://zenodo.org/api/records/3974975/files/5L_PIP_4.tif/content"
+      }
+    },
+    {
+      "id": "bf21b99c-048e-4a17-bd05-bbfdddeb2054",
+      "key": "5L_PIP_5.tif",
+      "size": 8301668,
+      "checksum": "md5:d2d02345c0a8ef054e23b79b9fa112f9",
+      "links": {
+        "self": "https://zenodo.org/api/records/3974975/files/5L_PIP_5.tif/content"
+      }
+    },
+    {
+      "id": "3ee1d6f5-dcc0-4a6c-bc69-e8e4b1aafdf5",
+      "key": "5L_PIP_6.tif",
+      "size": 8301668,
+      "checksum": "md5:ece3c512717c12c6eae022b5e1b05deb",
+      "links": {
+        "self": "https://zenodo.org/api/records/3974975/files/5L_PIP_6.tif/content"
+      }
+    },
+    {
+      "id": "903ef83c-2f78-48a1-9a29-bcdf9a12646e",
+      "key": "5L_PIP_7.tif",
+      "size": 8301668,
+      "checksum": "md5:14981b11e9d60a2d638892ad3e78e8ae",
+      "links": {
+        "self": "https://zenodo.org/api/records/3974975/files/5L_PIP_7.tif/content"
+      }
+    },
+    {
+      "id": "6a77b370-3571-4b2c-b5ad-d71768463ac8",
+      "key": "5L PIP.tif",
+      "size": 270342,
+      "checksum": "md5:7260da542dc84545123c922a01c1c3eb",
+      "links": {
+        "self": "https://zenodo.org/api/records/3974975/files/5L%20PIP.tif/content"
+      }
+    },
+    {
+      "id": "35cd8d0a-7338-4bc8-b96a-0a15b0f89667",
+      "key": "SEM - 2L - 1.TIF",
+      "size": 1229038,
+      "checksum": "md5:45183a6ec2221b2b1ce9e2863521c8f8",
+      "links": {
+        "self": "https://zenodo.org/api/records/3974975/files/SEM%20-%202L%20-%201.TIF/content"
+      }
+    },
+    {
+      "id": "4a48acc7-64a5-4e85-a372-4aa69e5635ff",
+      "key": "1L_PIP_1.tif",
+      "size": 8301668,
+      "checksum": "md5:ee52b682ddf61c833a7aa154027f2bb6",
+      "links": {
+        "self": "https://zenodo.org/api/records/3974975/files/1L_PIP_1.tif/content"
+      }
+    },
+    {
+      "id": "559621af-70c2-4822-85fb-beafd2dcb715",
+      "key": "10 L Section.jpg",
+      "size": 48910,
+      "checksum": "md5:d95bccc6943049e82c88835493564fb3",
+      "links": {
+        "self": "https://zenodo.org/api/records/3974975/files/10%20L%20Section.jpg/content"
+      }
+    },
+    {
+      "id": "e30ba3b3-77ad-4241-9c3a-e449bdcb4d72",
+      "key": "10L PIP.tif",
+      "size": 310282,
+      "checksum": "md5:08d95457973652b3b8d1f6cfc8176ab5",
+      "links": {
+        "self": "https://zenodo.org/api/records/3974975/files/10L%20PIP.tif/content"
+      }
+    },
+    {
+      "id": "90d273ac-2ce2-447f-96e5-600693a14870",
+      "key": "10L PIP.png",
+      "size": 895659,
+      "checksum": "md5:48a8301a21d5e803abf3686ddedad7f0",
+      "links": {
+        "self": "https://zenodo.org/api/records/3974975/files/10L%20PIP.png/content"
+      }
+    },
+    {
+      "id": "c632c92c-2ad6-4ee4-af3d-56a3756edb1b",
+      "key": "NF270.tif",
+      "size": 377458,
+      "checksum": "md5:16791320b19af8b5c5c0d918c45b041d",
+      "links": {
+        "self": "https://zenodo.org/api/records/3974975/files/NF270.tif/content"
+      }
+    },
+    {
+      "id": "fb10b449-e611-4ec5-a149-d7c5c119cf51",
+      "key": "2L_PIP_5.tif",
+      "size": 8301668,
+      "checksum": "md5:05a352246b7353e78c567971acdd45a9",
+      "links": {
+        "self": "https://zenodo.org/api/records/3974975/files/2L_PIP_5.tif/content"
+      }
+    },
+    {
+      "id": "cc0d7ca7-b71f-455e-8fed-bcc0bc7cf582",
+      "key": "2L_PIP_4.tif",
+      "size": 8301668,
+      "checksum": "md5:80275640ff93bcc87e4d4bcf0d74b6db",
+      "links": {
+        "self": "https://zenodo.org/api/records/3974975/files/2L_PIP_4.tif/content"
+      }
+    },
+    {
+      "id": "80c0ac0e-9322-4d3d-88fd-a9d51193406e",
+      "key": "2L_PIP_3.tif",
+      "size": 8301668,
+      "checksum": "md5:19c75fa94d0f745412cc72d7cb8ea24f",
+      "links": {
+        "self": "https://zenodo.org/api/records/3974975/files/2L_PIP_3.tif/content"
+      }
+    },
+    {
+      "id": "5e3d0da7-9c5c-4b5a-9cdf-3be9b1bffd0a",
+      "key": "2L_PIP_2.tif",
+      "size": 8301668,
+      "checksum": "md5:0fd3610cb841f7c8f8c7c9c9edb98600",
+      "links": {
+        "self": "https://zenodo.org/api/records/3974975/files/2L_PIP_2.tif/content"
+      }
+    },
+    {
+      "id": "15663836-7cf4-4d85-b559-1a3fabe641d6",
+      "key": "SEM - 5L - 5.TIF",
+      "size": 1229038,
+      "checksum": "md5:bbb8b74cd6b31059b5d9023d206f7ce1",
+      "links": {
+        "self": "https://zenodo.org/api/records/3974975/files/SEM%20-%205L%20-%205.TIF/content"
+      }
+    },
+    {
+      "id": "d631e149-7db7-4112-8fad-6a94d319259b",
+      "key": "SEM - 5L - 4.TIF",
+      "size": 1229038,
+      "checksum": "md5:f75a4133fb31244285bd19605746e37e",
+      "links": {
+        "self": "https://zenodo.org/api/records/3974975/files/SEM%20-%205L%20-%204.TIF/content"
+      }
+    },
+    {
+      "id": "fd1cf152-1a9b-40db-a63f-2c473cc96607",
+      "key": "2L_PIP_1.tif",
+      "size": 8301668,
+      "checksum": "md5:d603057b8561bc17ecc5499c2e2fea46",
+      "links": {
+        "self": "https://zenodo.org/api/records/3974975/files/2L_PIP_1.tif/content"
+      }
+    },
+    {
+      "id": "4a993738-7170-4c98-b1de-bdc002b75889",
+      "key": "2L PIP_1.tif",
+      "size": 238556,
+      "checksum": "md5:ecf8499e3bbcc89da73846d3b187d09a",
+      "links": {
+        "self": "https://zenodo.org/api/records/3974975/files/2L%20PIP_1.tif/content"
+      }
+    },
+    {
+      "id": "3edb4ce8-7670-4fc9-8723-a755ab97588a",
+      "key": "2L_PIP_11.tif",
+      "size": 8301668,
+      "checksum": "md5:7ba636da018c8ce55ab53ffa05798078",
+      "links": {
+        "self": "https://zenodo.org/api/records/3974975/files/2L_PIP_11.tif/content"
+      }
+    },
+    {
+      "id": "1b7156b3-d7e1-49de-82f0-54e7905dba45",
+      "key": "SEM - 5L - 3.TIF",
+      "size": 1229038,
+      "checksum": "md5:b354b8dd034f1c06be6272a4097cafef",
+      "links": {
+        "self": "https://zenodo.org/api/records/3974975/files/SEM%20-%205L%20-%203.TIF/content"
+      }
+    },
+    {
+      "id": "f920d0e6-dd76-4322-bcc7-8293ac4d01f5",
+      "key": "2L_PIP_10.tif",
+      "size": 8301668,
+      "checksum": "md5:b16f2c58c5491551dfc5a30d755302b0",
+      "links": {
+        "self": "https://zenodo.org/api/records/3974975/files/2L_PIP_10.tif/content"
+      }
+    },
+    {
+      "id": "dbc22351-3c9e-44d0-b4a5-c1acc5193098",
+      "key": "SEM - 5L - 2.TIF",
+      "size": 1229038,
+      "checksum": "md5:6fbcb3c93213f89cd969ebcef2c8c018",
+      "links": {
+        "self": "https://zenodo.org/api/records/3974975/files/SEM%20-%205L%20-%202.TIF/content"
+      }
+    },
+    {
+      "id": "acb0cc1a-a44a-4e21-bff0-a4d4cc1442ab",
+      "key": "SEM - 2L - 3.TIF",
+      "size": 1229038,
+      "checksum": "md5:a1c82a8b93a8ecd95844f430705d8894",
+      "links": {
+        "self": "https://zenodo.org/api/records/3974975/files/SEM%20-%202L%20-%203.TIF/content"
+      }
+    },
+    {
+      "id": "b5a38210-727d-4b54-a9c9-edf086ad6a87",
+      "key": "1L Section.jpg",
+      "size": 44557,
+      "checksum": "md5:69a3087f3f2e080f70123d0fe40622fa",
+      "links": {
+        "self": "https://zenodo.org/api/records/3974975/files/1L%20Section.jpg/content"
+      }
+    },
+    {
+      "id": "a5d5f9f3-1602-45d2-a74e-6fb3a0110c36",
+      "key": "1L PIP.tif",
+      "size": 242336,
+      "checksum": "md5:5cd843c4ebf8f0fd6cc2b991094c2b62",
+      "links": {
+        "self": "https://zenodo.org/api/records/3974975/files/1L%20PIP.tif/content"
+      }
+    },
+    {
+      "id": "2f8c46ed-2a0d-49b7-b4e3-180e82288506",
+      "key": "SEM - 2L - 2.TIF",
+      "size": 1229038,
+      "checksum": "md5:e259470493f3e739006892d254904e7e",
+      "links": {
+        "self": "https://zenodo.org/api/records/3974975/files/SEM%20-%202L%20-%202.TIF/content"
+      }
+    },
+    {
+      "id": "d9020f3a-72a9-4bef-afed-7d5cfbea1c74",
+      "key": "1L_PIP_5.tif",
+      "size": 8301668,
+      "checksum": "md5:4a1bd7bf1c47627f2cf8e371ae9ca730",
+      "links": {
+        "self": "https://zenodo.org/api/records/3974975/files/1L_PIP_5.tif/content"
+      }
+    },
+    {
+      "id": "7b57d3b3-312d-4259-a6f2-ea6b58dc4d1f",
+      "key": "1L_PIP_4.tif",
+      "size": 8301668,
+      "checksum": "md5:23ec95115a0c2d0e7910580d1d73eada",
+      "links": {
+        "self": "https://zenodo.org/api/records/3974975/files/1L_PIP_4.tif/content"
+      }
+    },
+    {
+      "id": "ddea9716-4298-4c4a-bcd6-8537eaf82fe1",
+      "key": "1L_PIP_3.tif",
+      "size": 8301668,
+      "checksum": "md5:adefb349a5d55e0d931a411fc69bcc26",
+      "links": {
+        "self": "https://zenodo.org/api/records/3974975/files/1L_PIP_3.tif/content"
+      }
+    },
+    {
+      "id": "8368cd64-2425-4786-9238-68c76a08741d",
+      "key": "SEM - 1L - 1.TIF",
+      "size": 1229038,
+      "checksum": "md5:5ad3f180d0752d5ccb72f540fbc2c959",
+      "links": {
+        "self": "https://zenodo.org/api/records/3974975/files/SEM%20-%201L%20-%201.TIF/content"
+      }
+    },
+    {
+      "id": "d54e9796-d04c-4d8e-90bb-ffb525b4e499",
+      "key": "SEM - 1L - 2.TIF",
+      "size": 1229038,
+      "checksum": "md5:ec29ae8dba1abda8ed67dfcf53d84ddc",
+      "links": {
+        "self": "https://zenodo.org/api/records/3974975/files/SEM%20-%201L%20-%202.TIF/content"
+      }
+    },
+    {
+      "id": "b4db0afd-968e-4321-b778-36500abd2b3a",
+      "key": "SEM - 5L - 1.TIF",
+      "size": 1229038,
+      "checksum": "md5:afc418c36242663af9814aaf67956fed",
+      "links": {
+        "self": "https://zenodo.org/api/records/3974975/files/SEM%20-%205L%20-%201.TIF/content"
+      }
+    },
+    {
+      "id": "27137038-5330-4141-be49-487916af27d1",
+      "key": "SEM - 1L - 3.TIF",
+      "size": 1229038,
+      "checksum": "md5:7c140f9c4b9316a6b5eddf510c4536fd",
+      "links": {
+        "self": "https://zenodo.org/api/records/3974975/files/SEM%20-%201L%20-%203.TIF/content"
+      }
+    },
+    {
+      "id": "6d873948-0aae-4b70-b87d-c87b29a1e67a",
+      "key": "1L_PIP_2.tif",
+      "size": 8301668,
+      "checksum": "md5:1d404c1c764c5b2737f93b4d81d79bc6",
+      "links": {
+        "self": "https://zenodo.org/api/records/3974975/files/1L_PIP_2.tif/content"
+      }
+    },
+    {
+      "id": "69488df7-2080-424d-be89-382bcb0b642e",
+      "key": "SEM - 1L - 4.TIF",
+      "size": 1229038,
+      "checksum": "md5:4c328313dbdf6a2e82823847f127dced",
+      "links": {
+        "self": "https://zenodo.org/api/records/3974975/files/SEM%20-%201L%20-%204.TIF/content"
+      }
+    }
+  ],
+  "swh": {},
+  "owners": [
+    {
+      "id": "119719"
+    }
+  ],
+  "status": "published",
+  "stats": {
+    "downloads": 19115,
+    "unique_downloads": 18662,
+    "views": 718,
+    "unique_views": 679,
+    "version_downloads": 19112,
+    "version_unique_downloads": 18659,
+    "version_unique_views": 677,
+    "version_views": 716
+  },
+  "state": "done",
+  "submitted": true
+}

@@ -1,0 +1,8 @@
+﻿source_id,grade,basis,scope_limit
+S01,A,"Primary peer-reviewed full text, exact membrane identity, methods and conditions, error bars; raw data on request",Strong pressure-dependent transport; weak direct layer attribution
+S02,A-,"Primary peer-reviewed paper, exact NF270/SP475 identity, pressure/time, independent methods; some n absent",Strong dry compaction/creep and layer SEM; no coupled wet transport
+S03,B+,Primary paper and table; same setup across four candidates; table pressure differs by candidate and uncertainty absent,Useful candidate transport comparison; old and not pressure matched
+S04,A-,Primary microscopy paper with imaging resolutions and 3D PA reconstruction; not loaded state and support is not graph-labeled,"Strong SW30HR PA morphology, not hydraulic support graph"
+S06,A repository / B+ model fit,CC BY dataset and file-level checksums; mixed commercial and LIP product scope,Raw NF270-labelled images and tables; inspect each workbook/metadata before deriving product measurements
+S07-S08,C for independent validation,Official manufacturer product specifications with explicit standard test conditions,Use for product selection and operating bounds only
+S09,B for abstract claims / A for SI provenance,Peer-reviewed ACS article; main paper purchase restricted; public CC BY-NC SI,Abstract claims allowed; do not treat inaccessible full text as inspected

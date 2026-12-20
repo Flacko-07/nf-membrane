@@ -1,0 +1,10 @@
+﻿requirement,candidate,needed_evidence,current_gap,priority
+M2 constitutive calibration,NF270; SP475; all candidates,Independent layer-resolved wet mechanical stress-strain curve and Poisson response,Not found; dry whole-composite compression does not identify M2 constituent moduli,Critical
+Viscoelastic relaxation,NF270; SP475,Long-hold pressure/deformation histories paired with same-state water flux and recovery,"Some dry creep/recovery evidence for NF270/SP475, but no wet transport coupling or identified layer parameters",High
+Irreversible compaction,NF270; SP475; NF270/SW30 transport studies,Residual thickness and permeability after controlled unload/reload on the same coupon/lot,Partial evidence exists but states and methods differ across sources,High
+Graph reconstruction,NF270; SW30HR,"Pressure-matched 3D pore/support volume, segmentation uncertainty, connected network and interface",NF270 Zenodo contains labelled 2D/raw files; SW30HR has PA-layer FIB-SEM. No pressure-matched 3D support graph found,Critical
+Tensorial GNN labels,All candidates,Directional aqueous K tensor measured on same morphology and deformation state,No independent directional tensor labels found,Critical
+Continuum coupling,NF270 primary,"F, loaded-state pore morphology, pressure and aqueous transport measured together",No single source combines all observables at same state,Critical
+Experimental uncertainty/replication,All candidates,"Independent coupons and lots, calibrated pressure/thickness/flux uncertainty, sample identifiers",Several papers do not report exact independent sample n or lot; manufacturer specs are not validation,High
+Polyamide-support interface,NF270; SW30HR,Wet pressure-state interface/accessibility and morphology,No compatible measurement found,High
+Pore size/porosity/connectivity/tortuosity,NF270; SW30HR,"Same-state 3D support distributions, not PA-only or unrelated synthetic material",Only partial or method-specific morphology; no complete measured graph descriptors,Critical

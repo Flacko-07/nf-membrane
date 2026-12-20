@@ -1,0 +1,80 @@
+[
+  {
+    "record_title": "Ionization behavior of nanoporous polyamide membranes",
+    "record_doi": "10.5281/zenodo.3974975",
+    "license": "cc-by-4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "filename": "raw/datasets/zenodo_3974975/NF270 - wet.bmp",
+    "source_url": "https://zenodo.org/api/records/3974975/files/NF270%20-%20wet.bmp/content",
+    "size_bytes": 7334342,
+    "md5": "3c682b10c096c404141f3fb797a774d0",
+    "sha256": "216ef316cf05643983e0d2833f16ca64f2a859d78a50682c4dcf5fd71c7af4a7",
+    "downloaded_utc": "2026-12-20T04:31:45.007163+00:00",
+    "status": "DOWNLOAD_AND_HASH_VERIFY_PASS"
+  },
+  {
+    "record_title": "Ionization behavior of nanoporous polyamide membranes",
+    "record_doi": "10.5281/zenodo.3974975",
+    "license": "cc-by-4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "filename": "raw/datasets/zenodo_3974975/NF Membrane Pore Size - NF270.xls",
+    "source_url": "https://zenodo.org/api/records/3974975/files/NF%20Membrane%20Pore%20Size%20-%20NF270.xls/content",
+    "size_bytes": 1062400,
+    "md5": "352ab5320295fad99f56ae532ffcf87e",
+    "sha256": "c3fb6b9c0b91e005f64e050699c1757a028ea592f643c703e6b3741a4d255e52",
+    "downloaded_utc": "2026-12-20T04:31:47.387721+00:00",
+    "status": "DOWNLOAD_AND_HASH_VERIFY_PASS"
+  },
+  {
+    "record_title": "Ionization behavior of nanoporous polyamide membranes",
+    "record_doi": "10.5281/zenodo.3974975",
+    "license": "cc-by-4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "filename": "raw/datasets/zenodo_3974975/Permselectivity of NF270.xlsx",
+    "source_url": "https://zenodo.org/api/records/3974975/files/Permselectivity%20of%20NF270.xlsx/content",
+    "size_bytes": 32641,
+    "md5": "24117b0b3f5cdbdca49a9f3c2799d61b",
+    "sha256": "ef38fecc9e7cc16037d062ee2cf53cae4871cbc2ec46936b81eb7fb58a6f3281",
+    "downloaded_utc": "2026-12-20T04:31:48.065245+00:00",
+    "status": "DOWNLOAD_AND_HASH_VERIFY_PASS"
+  },
+  {
+    "record_title": "Ionization behavior of nanoporous polyamide membranes",
+    "record_doi": "10.5281/zenodo.3974975",
+    "license": "cc-by-4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "filename": "raw/datasets/zenodo_3974975/NF270.tif",
+    "source_url": "https://zenodo.org/api/records/3974975/files/NF270.tif/content",
+    "size_bytes": 377458,
+    "md5": "16791320b19af8b5c5c0d918c45b041d",
+    "sha256": "2f2ba027dda7a0ea0058a0b1c16aef971d323533abe62bf82010843fcb3c2d0f",
+    "downloaded_utc": "2026-12-20T04:31:49.609100+00:00",
+    "status": "DOWNLOAD_AND_HASH_VERIFY_PASS"
+  },
+  {
+    "record_title": "Compaction of Pressure-Driven\nWater Treatment Membranes:\nReal-Time Quantification and Analysis",
+    "record_doi": "10.1021/acs.est.4c05865.s001",
+    "license": "CC BY-NC 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-nc/4.0/",
+    "filename": "raw/supplementary/figshare_27161529/es4c05865_si_001.pdf",
+    "source_url": "https://ndownloader.figshare.com/files/49589514",
+    "size_bytes": 313010,
+    "md5": "1c480ffe9ad305d29732a307caab9a2d",
+    "sha256": "308e38a0b7cb6e5cd056b0bc2fa4691a94863f1b008416b228ab4bbd158c5af7",
+    "downloaded_utc": "2026-12-20T04:31:52.059849+00:00",
+    "status": "DOWNLOAD_AND_HASH_VERIFY_PASS"
+  },
+  {
+    "record_title": "High-Pressure Nanofiltration\nfor Brine Concentration:\nThe Critical Role of Support-Layer Compaction",
+    "record_doi": "10.1021/acs.est.6c05116.s001",
+    "license": "CC BY-NC 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-nc/4.0/",
+    "filename": "raw/supplementary/figshare_33086962/es6c05116_si_001.pdf",
+    "source_url": "https://ndownloader.figshare.com/files/66977092",
+    "size_bytes": 1538456,
+    "md5": "70253c5b4966fa257cfa5565a28d1a40",
+    "sha256": "4a406bbf3b00dd6883fe2ffc9a77529b4520116644a26725f8d7c39ea285204f",
+    "downloaded_utc": "2026-12-20T04:31:54.849113+00:00",
+    "status": "DOWNLOAD_AND_HASH_VERIFY_PASS"
+  }
+]

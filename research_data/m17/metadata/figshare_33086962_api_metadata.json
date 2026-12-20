@@ -1,0 +1,262 @@
+{
+  "files": [
+    {
+      "id": 66977092,
+      "name": "es6c05116_si_001.pdf",
+      "size": 1538456,
+      "is_link_only": false,
+      "download_url": "https://ndownloader.figshare.com/files/66977092",
+      "supplied_md5": "70253c5b4966fa257cfa5565a28d1a40",
+      "computed_md5": "70253c5b4966fa257cfa5565a28d1a40",
+      "mimetype": "application/pdf"
+    }
+  ],
+  "folder_structure": {},
+  "authors": [
+    {
+      "id": 5863370,
+      "full_name": "Zhixing Yang",
+      "first_name": "Zhixing",
+      "last_name": "Yang",
+      "is_active": false,
+      "url_name": "_",
+      "orcid_id": ""
+    },
+    {
+      "id": 4485070,
+      "full_name": "Yuanmiaoliang Chen",
+      "first_name": "Yuanmiaoliang",
+      "last_name": "Chen",
+      "is_active": false,
+      "url_name": "_",
+      "orcid_id": ""
+    },
+    {
+      "id": 1347993,
+      "full_name": "Menachem Elimelech",
+      "first_name": "Menachem",
+      "last_name": "Elimelech",
+      "is_active": false,
+      "url_name": "_",
+      "orcid_id": ""
+    },
+    {
+      "id": 808784,
+      "full_name": "Zhangxin Wang",
+      "first_name": "Zhangxin",
+      "last_name": "Wang",
+      "is_active": false,
+      "url_name": "_",
+      "orcid_id": ""
+    }
+  ],
+  "custom_fields": [],
+  "figshare_url": "https://acs.figshare.com/articles/journal_contribution/High-Pressure_Nanofiltration_for_Brine_Concentration_The_Critical_Role_of_Support-Layer_Compaction/33086962",
+  "download_disabled": false,
+  "description": "Nanofiltration (NF) membranes have emerged as promising\ncandidates\nfor use in low-salt-rejection reverse osmosis (LSRRO) for high-salinity\nbrine concentration, yet their performance under high operating pressures\nremains poorly understood. Here, we systematically evaluate the feasibility\nof NF membranes for LSRRO under elevated pressures using a commercial\nstate-of-the-art membrane. Experimental results and structural characterization\nshow that, while the selective active layer remains structurally and\nfunctionally stable, the porous support layer undergoes severe compaction,\nleading to a pronounced decline in water permeance. To elucidate this\nbehavior, we develop a framework that integrates polymer-network thermodynamics,\nfinite-deformation kinematics, and porous-media transport. The framework\nquantitatively predicts the pressure-dependent permeance of the membrane\nand clarifies transport limitations under high-pressure operation.\nSensitivity analysis further reveals that membrane performance at\nhigh pressures is governed primarily by the mechanical robustness\nof the support layer, rather than its initial porosity or hydrophilicity.\nOur results indicate that membrane design for LSRRO should prioritize\nresistance to compaction. Overall, this study establishes a predictive\nand mechanistically informed framework for evaluating and designing\nNF membranes for minimal or zero liquid discharge (MLD/ZLD) applications.",
+  "funding": null,
+  "funding_list": [],
+  "version": 1,
+  "status": "public",
+  "size": 1538456,
+  "created_date": "2026-07-25T14:25:00Z",
+  "modified_date": "2026-07-25T14:25:00Z",
+  "is_public": true,
+  "is_confidential": false,
+  "is_metadata_record": false,
+  "confidential_reason": "",
+  "metadata_reason": "",
+  "license": {
+    "value": 10,
+    "name": "CC BY-NC 4.0",
+    "url": "https://creativecommons.org/licenses/by-nc/4.0/"
+  },
+  "tags": [
+    "zero liquid discharge",
+    "structural characterization show",
+    "rejection reverse osmosis",
+    "elevated pressures using",
+    "clarifies transport limitations",
+    "mechanistically informed framework",
+    "framework quantitatively predicts",
+    "salinity brine concentration",
+    "layer compaction nanofiltration",
+    "designing nf membranes",
+    "brine concentration",
+    "media transport",
+    "pressure nanofiltration",
+    "water permeance",
+    "systematically evaluate",
+    "support layer",
+    "study establishes",
+    "sensitivity analysis",
+    "results indicate",
+    "pronounced decline",
+    "promising candidates",
+    "prioritize resistance",
+    "nf membranes",
+    "network thermodynamics",
+    "mechanical robustness",
+    "integrates polymer",
+    "initial porosity",
+    "governed primarily",
+    "functionally stable",
+    "experimental results",
+    "dependent permeance",
+    "deformation kinematics",
+    "critical role",
+    "commercial state"
+  ],
+  "keywords": [
+    "zero liquid discharge",
+    "structural characterization show",
+    "rejection reverse osmosis",
+    "elevated pressures using",
+    "clarifies transport limitations",
+    "mechanistically informed framework",
+    "framework quantitatively predicts",
+    "salinity brine concentration",
+    "layer compaction nanofiltration",
+    "designing nf membranes",
+    "brine concentration",
+    "media transport",
+    "pressure nanofiltration",
+    "water permeance",
+    "systematically evaluate",
+    "support layer",
+    "study establishes",
+    "sensitivity analysis",
+    "results indicate",
+    "pronounced decline",
+    "promising candidates",
+    "prioritize resistance",
+    "nf membranes",
+    "network thermodynamics",
+    "mechanical robustness",
+    "integrates polymer",
+    "initial porosity",
+    "governed primarily",
+    "functionally stable",
+    "experimental results",
+    "dependent permeance",
+    "deformation kinematics",
+    "critical role",
+    "commercial state"
+  ],
+  "categories": [
+    {
+      "id": 1,
+      "title": "Biophysics",
+      "parent_id": 48,
+      "path": "",
+      "source_id": "",
+      "taxonomy_id": 10
+    },
+    {
+      "id": 4,
+      "title": "Biochemistry",
+      "parent_id": 38,
+      "path": "",
+      "source_id": "",
+      "taxonomy_id": 10
+    },
+    {
+      "id": 146,
+      "title": "Space Science",
+      "parent_id": 43,
+      "path": "",
+      "source_id": "",
+      "taxonomy_id": 10
+    },
+    {
+      "id": 7,
+      "title": "Medicine",
+      "parent_id": 48,
+      "path": "",
+      "source_id": "",
+      "taxonomy_id": 10
+    },
+    {
+      "id": 12,
+      "title": "Cell Biology",
+      "parent_id": 48,
+      "path": "",
+      "source_id": "",
+      "taxonomy_id": 10
+    },
+    {
+      "id": 14,
+      "title": "Molecular Biology",
+      "parent_id": 48,
+      "path": "",
+      "source_id": "",
+      "taxonomy_id": 10
+    },
+    {
+      "id": 272,
+      "title": "Environmental Sciences not elsewhere classified",
+      "parent_id": 33,
+      "path": "",
+      "source_id": "",
+      "taxonomy_id": 10
+    },
+    {
+      "id": 734,
+      "title": "Biological Sciences not elsewhere classified",
+      "parent_id": 48,
+      "path": "",
+      "source_id": "",
+      "taxonomy_id": 10
+    },
+    {
+      "id": 106,
+      "title": "Science Policy",
+      "parent_id": 40,
+      "path": "",
+      "source_id": "",
+      "taxonomy_id": 10
+    }
+  ],
+  "references": [
+    "https://doi.org/10.1021/acs.est.6c05116"
+  ],
+  "has_linked_file": false,
+  "citation": "Yang, Zhixing; Chen, Yuanmiaoliang; Elimelech, Menachem; Wang, Zhangxin (2026). High-Pressure Nanofiltration\nfor Brine Concentration:\nThe Critical Role of Support-Layer Compaction. ACS Publications. Journal contribution. https://doi.org/10.1021/acs.est.6c05116.s001",
+  "related_materials": [
+    {
+      "id": 283433566,
+      "identifier": "10.1021/acs.est.6c05116",
+      "title": "High-Pressure Nanofiltration\nfor Brine Concentration:\nThe Critical Role of Support-Layer Compaction",
+      "relation": "IsSupplementTo",
+      "identifier_type": "DOI",
+      "is_linkout": true,
+      "link": "https://doi.org/10.1021/acs.est.6c05116"
+    }
+  ],
+  "is_embargoed": false,
+  "embargo_date": null,
+  "embargo_type": null,
+  "embargo_title": "",
+  "embargo_reason": "",
+  "embargo_options": [],
+  "id": 33086962,
+  "title": "High-Pressure Nanofiltration\nfor Brine Concentration:\nThe Critical Role of Support-Layer Compaction",
+  "doi": "10.1021/acs.est.6c05116.s001",
+  "handle": "",
+  "url": "https://api.figshare.com/v2/articles/33086962",
+  "published_date": "2026-07-25T14:25:00Z",
+  "thumb": "https://s3-eu-west-1.amazonaws.com/ppreviews-acs-4898564/66977092/thumb.png",
+  "defined_type": 6,
+  "defined_type_name": "journal contribution",
+  "group_id": 2493,
+  "url_private_api": "https://api.figshare.com/v2/account/articles/33086962",
+  "url_public_api": "https://api.figshare.com/v2/articles/33086962",
+  "url_private_html": "https://figshare.com/account/articles/33086962",
+  "url_public_html": "https://acs.figshare.com/articles/journal_contribution/High-Pressure_Nanofiltration_for_Brine_Concentration_The_Critical_Role_of_Support-Layer_Compaction/33086962",
+  "timeline": {
+    "posted": "2026-07-25T14:25:00",
+    "publisherPublication": "2026-07-25T00:00:00"
+  },
+  "resource_title": "High-Pressure Nanofiltration\nfor Brine Concentration:\nThe Critical Role of Support-Layer Compaction",
+  "resource_doi": "10.1021/acs.est.6c05116"
+}

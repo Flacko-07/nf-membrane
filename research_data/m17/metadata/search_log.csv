@@ -1,0 +1,7 @@
+﻿date_utc,channel,query_or_target,result
+2026-12-20,Publisher and DOI searches,NF270 NF90 BW30 ESPA2 SW30HR SP475 commercial transport morphology compaction support layer,10 primary/official source records registered; candidate variants kept distinct
+2026-12-20,ACS/ScienceDirect/PubMed/open repository pages,NF270 pressure cycling; NF270/SP475 compaction; SW30HR FIB-SEM,Full texts and SI inspected where publicly accessible; no abstract treated as full-text evidence
+2026-12-20,Zenodo record API,"record 3974975, DOI 10.5281/zenodo.3974975",License CC BY 4.0; selected files and checksums verified
+2026-12-20,ACS Figshare public API,10.1021/acs.est.4c05865.s001; 10.1021/acs.est.6c05116.s001,"Two public supporting PDFs, CC BY-NC 4.0; hashes verified"
+2026-12-20,Crossref API,DOI metadata checks,Requests rate-limited (HTTP 429); DOI/authors/year cross-checked on publisher pages; no Crossref API data downloaded
+2026-12-20,Scientific repository search,"Zenodo, Figshare, Dryad, Mendeley Data, Dataverse, public GitHub",One relevant Zenodo record and two ACS Figshare records located; no additional product-matched 3D loaded morphology/transport deposit located in this bounded search
