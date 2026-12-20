@@ -1,0 +1,37 @@
+{
+  "status": "PASS",
+  "check_count": 27,
+  "checks": {
+    "C_B_E_symmetric": true,
+    "C_B_positive_definite": true,
+    "rejects_nonpositive_J": true,
+    "PK1_objective_error": 8.881784197001252e-16,
+    "PK2_material_invariance_error": 1.0547118733938987e-15,
+    "Cauchy_objective_error": 7.771561172376096e-16,
+    "energy_stress_derivative_error": 2.220446049250313e-16,
+    "core_tangent_independent_CS_error": 1.7763568394002505e-15,
+    "material_tangent_major_symmetry_error": 8.881784197001252e-16,
+    "isotropic_material_stress_symmetry_error": 4.163336342344337e-17,
+    "spatial_tangent_rotation_error": 1.2434497875801753e-14,
+    "work_conjugacy_error": 0.0,
+    "anisotropic_energy_stress_error": 4.440892098500626e-16,
+    "anisotropic_objectivity_error": 6.106226635438361e-16,
+    "transverse_material_symmetry_error": 1.27675647831893e-15,
+    "fiber_reference_energy": 0.0,
+    "network_analytic_relative_error": 1.597785919358349e-15,
+    "network_off_diagonal_max_m2": 1.0947644252537618e-32,
+    "network_mass_residual_relative": 0.0,
+    "network_global_mass_balance": 2.8698592549372254e-42,
+    "poiseuille_radius_fourth_power_error": 0.0,
+    "permeability_viscosity_cancellation_error": 0.0,
+    "network_rotation_covariance_error": 8.628166150854817e-32,
+    "group_split_parent_counts": {
+      "train": 8,
+      "validation": 2,
+      "test": 2
+    },
+    "equivariant_rotation_equivariance_error_untrained_m2": 8.912407846622663e-24,
+    "tensorial_rotation_equivariance_error_untrained_m2": 4.979542345985181e-24,
+    "conventional_scalar_rotation_invariance_error": 0.0
+  }
+}

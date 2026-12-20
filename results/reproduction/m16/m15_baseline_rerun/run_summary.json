@@ -1,0 +1,48 @@
+{
+  "baseline_m15_head": "dc3e55bf5fe80b10616d3c40cee826b166cc3e27",
+  "commands": [
+    {
+      "exit_code": 0,
+      "log": "results/reproduction/m16/m15_baseline_rerun/m15_verification.log",
+      "log_sha256": "d05f55df2a2db75071249a067f9b52c01ffc04c96e90a8920d05d31404eec781",
+      "module": "research.m15_tensorial_gnn.verify_m15",
+      "name": "m15_verification",
+      "status": "PASS"
+    },
+    {
+      "exit_code": 0,
+      "log": "results/reproduction/m16/m15_baseline_rerun/m15_training_benchmark.log",
+      "log_sha256": "cd1cb9dc142138d19abff92cbb5eec243b18c7c0f129910e2dd06772c85f458a",
+      "module": "research.m15_tensorial_gnn.train_benchmark",
+      "name": "m15_training_benchmark",
+      "status": "PASS"
+    }
+  ],
+  "m15_baseline_sha256": {
+    "benchmark_results.json": "7255b7e5bb82b9d5ac03576feb25fc01495aa213b3489912f9536d732290399a",
+    "dataset_manifest.json": "3e481994f5b0076098d8dd7aee9de46a73a21468ed526aed95a08a797e36064f",
+    "synthetic_pore_benchmark.npz": "76f05ae832ecdfa9e0d85aeca11b42d9d854f4cfae1d03cde5f2dc7afe89dd7f",
+    "test_predictions.csv": "df1592e2d6022a810a0557e8cdd8d1079d205002f73d69776b72277ce2d881de",
+    "verification.json": "73af5459f373ea56493d3f74d9e4598448eeaf7884edf4cd28373ecdb8ac8fc8"
+  },
+  "m15_restored_sha256": {
+    "benchmark_results.json": "7255b7e5bb82b9d5ac03576feb25fc01495aa213b3489912f9536d732290399a",
+    "dataset_manifest.json": "3e481994f5b0076098d8dd7aee9de46a73a21468ed526aed95a08a797e36064f",
+    "synthetic_pore_benchmark.npz": "76f05ae832ecdfa9e0d85aeca11b42d9d854f4cfae1d03cde5f2dc7afe89dd7f",
+    "test_predictions.csv": "df1592e2d6022a810a0557e8cdd8d1079d205002f73d69776b72277ce2d881de",
+    "verification.json": "73af5459f373ea56493d3f74d9e4598448eeaf7884edf4cd28373ecdb8ac8fc8"
+  },
+  "m15_results_restored_byte_exactly": true,
+  "m15_verification": {
+    "check_count": 27,
+    "status": "PASS"
+  },
+  "overall": "PASS",
+  "python": "3.14.5 (tags/v3.14.5:5607950, May 10 2026, 10:43:50) [MSC v.1944 64 bit (AMD64)]",
+  "regenerated_outputs": "results/reproduction/m16/m15_baseline_rerun/regenerated_m15_outputs",
+  "run_utc": "2026-12-20T03:38:09.777848+00:00",
+  "stored_m15_metrics_reproduced_exactly": true,
+  "stored_manifest_reproduced_exactly": true,
+  "stored_npz_arrays_reproduced_exactly": true,
+  "stored_test_predictions_reproduced_byte_exactly": true
+}

@@ -1,0 +1,52 @@
+{
+  "metrics": {
+    "conventional_scalar_mpnn": {
+      "tensor_rmse_normalized": 1.073945164680481,
+      "tensor_relative_rmse": 0.6259055137634277,
+      "trace_mean_relative_rmse": 0.41938459873199463
+    },
+    "equivariant_tensor_mpnn": {
+      "tensor_rmse_normalized": 0.7795333862304688,
+      "tensor_relative_rmse": 0.4543195068836212,
+      "trace_mean_relative_rmse": 0.1501532644033432
+    },
+    "tensorial_mpnn": {
+      "tensor_rmse_normalized": 0.6684339642524719,
+      "tensor_relative_rmse": 0.3895696997642517,
+      "trace_mean_relative_rmse": 0.14843599498271942
+    },
+    "tensorial_mpnn_validation_selected": {
+      "tensor_rmse_normalized": 0.6520962715148926,
+      "tensor_relative_rmse": 0.38004791736602783,
+      "trace_mean_relative_rmse": 0.15783698856830597
+    },
+    "isotropic_projection_oracle_not_predictive": {
+      "tensor_rmse_normalized": 0.8781716180816994,
+      "tensor_relative_rmse": 0.5118068017179469,
+      "trace_mean_relative_rmse": 2.275016456110711e-08
+    }
+  },
+  "equivariance": {
+    "equivariant_tensor_mpnn": [
+      {
+        "max_abs_error_normalized": 1.864262119122273e-07,
+        "max_relative_error": 2.9429594596450354e-07
+      }
+    ],
+    "tensorial_mpnn": [
+      {
+        "max_abs_error_normalized": 7.138054824995521e-08,
+        "max_relative_error": 1.1877980568362814e-07
+      },
+      {
+        "max_abs_error_normalized": 2.613480629687359e-07,
+        "max_relative_error": 4.5647074436981984e-07
+      },
+      {
+        "max_abs_error_normalized": 1.6341559960775243e-07,
+        "max_relative_error": 3.1869604491326453e-07
+      }
+    ]
+  },
+  "test_samples": 32
+}

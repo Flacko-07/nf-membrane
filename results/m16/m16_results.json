@@ -1,0 +1,1551 @@
+{
+  "study": "M16 synthetic tensorial GNN generalisation and coupling",
+  "seed": 1601,
+  "python": "3.14.5 (tags/v3.14.5:5607950, May 10 2026, 10:43:50) [MSC v.1944 64 bit (AMD64)]",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "numpy": "2.4.4",
+  "torch": "2.13.0.dev20260516+cu132",
+  "physical_consistency": {
+    "solver_tensor_symmetric": true,
+    "solver_tensor_positive_definite": true,
+    "solver_eigenvalues_m2": [
+      1.1253777273049972e-16,
+      4.013329934100352e-16,
+      2.391521698353469e-15
+    ],
+    "direct_solver_rotation_relative_error": 7.0648167391402685e-16,
+    "reference_spatial_roundtrip_relative_error": 1.6501230338325422e-16,
+    "darcy_flux_mapping_relative_error": 1.1776410038367294e-16,
+    "darcy_sign_opposes_gradient": true,
+    "spatial_dissipation_positive": true,
+    "reference_tensor_min_eigenvalue_m2": 1.3797335798307203e-16,
+    "one_ppm_geometry_relative_delta": 4.1242494020955204e-06,
+    "status": "PASS"
+  },
+  "generalisation": {
+    "synthetic_only": true,
+    "parent_graphs_per_shift": 6,
+    "shift_groups_independent": true,
+    "test_groups": {
+      "smaller_graph_3x3x3": {
+        "parent_ids": [
+          "size_small-parent-00",
+          "size_small-parent-01",
+          "size_small-parent-02",
+          "size_small-parent-03",
+          "size_small-parent-04",
+          "size_small-parent-05"
+        ],
+        "metrics": {
+          "scalar_mpnn": {
+            "samples": 6,
+            "absolute_tensor_rmse_m2": 6.083246449071804e-17,
+            "relative_tensor_rmse": 0.9752149197470398,
+            "eigenvalue_relative_abs_mean": 1.0233802389982098,
+            "principal_direction_error_deg_mean_non_degenerate": 60.732972406897964,
+            "direction_samples_non_degenerate": 6,
+            "predicted_min_eigenvalue_m2": 2.1043668012740116e-16,
+            "uncertainty": "ensemble standard deviation across the three tensorial members; zero for single models",
+            "mean_ensemble_std_over_truth_rms": 0.0,
+            "parent_cluster_bootstrap_95pct": {
+              "replicates": 1000,
+              "parent_clusters": 6,
+              "relative_tensor_rmse_p2_5": 0.918285027477868,
+              "relative_tensor_rmse_median": 0.9752149197470398,
+              "relative_tensor_rmse_p97_5": 1.0202681891232128,
+              "uncertainty_type": "cluster bootstrap over synthetic parent graphs"
+            }
+          },
+          "equivariant_mpnn": {
+            "samples": 6,
+            "absolute_tensor_rmse_m2": 4.041574271752806e-17,
+            "relative_tensor_rmse": 0.647911203676534,
+            "eigenvalue_relative_abs_mean": 0.6697582397939686,
+            "principal_direction_error_deg_mean_non_degenerate": 13.195949919311287,
+            "direction_samples_non_degenerate": 6,
+            "predicted_min_eigenvalue_m2": 1.5159044254544794e-16,
+            "uncertainty": "ensemble standard deviation across the three tensorial members; zero for single models",
+            "mean_ensemble_std_over_truth_rms": 0.0,
+            "parent_cluster_bootstrap_95pct": {
+              "replicates": 1000,
+              "parent_clusters": 6,
+              "relative_tensor_rmse_p2_5": 0.5795302122519157,
+              "relative_tensor_rmse_median": 0.6473338567013301,
+              "relative_tensor_rmse_p97_5": 0.7044016806861326,
+              "uncertainty_type": "cluster bootstrap over synthetic parent graphs"
+            }
+          },
+          "tensorial_gnn": {
+            "samples": 6,
+            "absolute_tensor_rmse_m2": 3.4895655040671515e-17,
+            "relative_tensor_rmse": 0.5594177996060204,
+            "eigenvalue_relative_abs_mean": 0.5794262654173105,
+            "principal_direction_error_deg_mean_non_degenerate": 5.190642186983504,
+            "direction_samples_non_degenerate": 6,
+            "predicted_min_eigenvalue_m2": 1.4165277407557467e-16,
+            "uncertainty": "ensemble standard deviation across the three tensorial members; zero for single models",
+            "mean_ensemble_std_over_truth_rms": 0.06810653209686279,
+            "parent_cluster_bootstrap_95pct": {
+              "replicates": 1000,
+              "parent_clusters": 6,
+              "relative_tensor_rmse_p2_5": 0.5009537181087621,
+              "relative_tensor_rmse_median": 0.5594177996060206,
+              "relative_tensor_rmse_p97_5": 0.604489132040473,
+              "uncertainty_type": "cluster bootstrap over synthetic parent graphs"
+            }
+          }
+        }
+      },
+      "larger_graph_5x5x5": {
+        "parent_ids": [
+          "size_large-parent-00",
+          "size_large-parent-01",
+          "size_large-parent-02",
+          "size_large-parent-03",
+          "size_large-parent-04",
+          "size_large-parent-05"
+        ],
+        "metrics": {
+          "scalar_mpnn": {
+            "samples": 6,
+            "absolute_tensor_rmse_m2": 5.3217323606691097e-17,
+            "relative_tensor_rmse": 0.30956509192970144,
+            "eigenvalue_relative_abs_mean": 0.2879907037474052,
+            "principal_direction_error_deg_mean_non_degenerate": 57.095498085853905,
+            "direction_samples_non_degenerate": 6,
+            "predicted_min_eigenvalue_m2": 2.0889167879671952e-16,
+            "uncertainty": "ensemble standard deviation across the three tensorial members; zero for single models",
+            "mean_ensemble_std_over_truth_rms": 0.0,
+            "parent_cluster_bootstrap_95pct": {
+              "replicates": 1000,
+              "parent_clusters": 6,
+              "relative_tensor_rmse_p2_5": 0.29111850650153176,
+              "relative_tensor_rmse_median": 0.3094320414242465,
+              "relative_tensor_rmse_p97_5": 0.3296235810986535,
+              "uncertainty_type": "cluster bootstrap over synthetic parent graphs"
+            }
+          },
+          "equivariant_mpnn": {
+            "samples": 6,
+            "absolute_tensor_rmse_m2": 1.3878760164875558e-17,
+            "relative_tensor_rmse": 0.08073272714845416,
+            "eigenvalue_relative_abs_mean": 0.059767426232831725,
+            "principal_direction_error_deg_mean_non_degenerate": 9.297258020207268,
+            "direction_samples_non_degenerate": 6,
+            "predicted_min_eigenvalue_m2": 2.5785257866307203e-16,
+            "uncertainty": "ensemble standard deviation across the three tensorial members; zero for single models",
+            "mean_ensemble_std_over_truth_rms": 0.0,
+            "parent_cluster_bootstrap_95pct": {
+              "replicates": 1000,
+              "parent_clusters": 6,
+              "relative_tensor_rmse_p2_5": 0.06165115735592144,
+              "relative_tensor_rmse_median": 0.08026306158475803,
+              "relative_tensor_rmse_p97_5": 0.10344768740079878,
+              "uncertainty_type": "cluster bootstrap over synthetic parent graphs"
+            }
+          },
+          "tensorial_gnn": {
+            "samples": 6,
+            "absolute_tensor_rmse_m2": 1.2262067457349266e-17,
+            "relative_tensor_rmse": 0.07132842808361863,
+            "eigenvalue_relative_abs_mean": 0.05264547734866676,
+            "principal_direction_error_deg_mean_non_degenerate": 8.215345313621155,
+            "direction_samples_non_degenerate": 6,
+            "predicted_min_eigenvalue_m2": 2.630634459452417e-16,
+            "uncertainty": "ensemble standard deviation across the three tensorial members; zero for single models",
+            "mean_ensemble_std_over_truth_rms": 0.014518268406391144,
+            "parent_cluster_bootstrap_95pct": {
+              "replicates": 1000,
+              "parent_clusters": 6,
+              "relative_tensor_rmse_p2_5": 0.05719109790158604,
+              "relative_tensor_rmse_median": 0.07118051005951165,
+              "relative_tensor_rmse_p97_5": 0.0908893885721467,
+              "uncertainty_type": "cluster bootstrap over synthetic parent graphs"
+            }
+          }
+        }
+      },
+      "sparse_connectivity": {
+        "parent_ids": [
+          "connect_sparse-parent-00",
+          "connect_sparse-parent-01",
+          "connect_sparse-parent-02",
+          "connect_sparse-parent-03",
+          "connect_sparse-parent-04",
+          "connect_sparse-parent-05"
+        ],
+        "metrics": {
+          "scalar_mpnn": {
+            "samples": 6,
+            "absolute_tensor_rmse_m2": 2.2897454313852543e-17,
+            "relative_tensor_rmse": 0.2309384585911912,
+            "eigenvalue_relative_abs_mean": 0.227286835531504,
+            "principal_direction_error_deg_mean_non_degenerate": 1.983191745676769,
+            "direction_samples_non_degenerate": 1,
+            "predicted_min_eigenvalue_m2": 2.0949292660548226e-16,
+            "uncertainty": "ensemble standard deviation across the three tensorial members; zero for single models",
+            "mean_ensemble_std_over_truth_rms": 0.0,
+            "parent_cluster_bootstrap_95pct": {
+              "replicates": 1000,
+              "parent_clusters": 6,
+              "relative_tensor_rmse_p2_5": 0.1958945436336309,
+              "relative_tensor_rmse_median": 0.22996776785582507,
+              "relative_tensor_rmse_p97_5": 0.26515873938796075,
+              "uncertainty_type": "cluster bootstrap over synthetic parent graphs"
+            }
+          },
+          "equivariant_mpnn": {
+            "samples": 6,
+            "absolute_tensor_rmse_m2": 3.1138357724647894e-17,
+            "relative_tensor_rmse": 0.3140543152712328,
+            "eigenvalue_relative_abs_mean": 0.31438652610598783,
+            "principal_direction_error_deg_mean_non_degenerate": 1.983191745676769,
+            "direction_samples_non_degenerate": 1,
+            "predicted_min_eigenvalue_m2": 2.067090601801024e-16,
+            "uncertainty": "ensemble standard deviation across the three tensorial members; zero for single models",
+            "mean_ensemble_std_over_truth_rms": 0.0,
+            "parent_cluster_bootstrap_95pct": {
+              "replicates": 1000,
+              "parent_clusters": 6,
+              "relative_tensor_rmse_p2_5": 0.29806543295246657,
+              "relative_tensor_rmse_median": 0.3140543152712328,
+              "relative_tensor_rmse_p97_5": 0.3275003776347074,
+              "uncertainty_type": "cluster bootstrap over synthetic parent graphs"
+            }
+          },
+          "tensorial_gnn": {
+            "samples": 6,
+            "absolute_tensor_rmse_m2": 3.013811041015988e-17,
+            "relative_tensor_rmse": 0.3039660508794095,
+            "eigenvalue_relative_abs_mean": 0.3049260892292478,
+            "principal_direction_error_deg_mean_non_degenerate": 1.983191745676769,
+            "direction_samples_non_degenerate": 1,
+            "predicted_min_eigenvalue_m2": 2.0565848786260085e-16,
+            "uncertainty": "ensemble standard deviation across the three tensorial members; zero for single models",
+            "mean_ensemble_std_over_truth_rms": 0.016833024099469185,
+            "parent_cluster_bootstrap_95pct": {
+              "replicates": 1000,
+              "parent_clusters": 6,
+              "relative_tensor_rmse_p2_5": 0.2919564966692344,
+              "relative_tensor_rmse_median": 0.3039507675411629,
+              "relative_tensor_rmse_p97_5": 0.31499033353136613,
+              "uncertainty_type": "cluster bootstrap over synthetic parent graphs"
+            }
+          }
+        }
+      },
+      "dense_connectivity": {
+        "parent_ids": [
+          "connect_dense-parent-00",
+          "connect_dense-parent-01",
+          "connect_dense-parent-02",
+          "connect_dense-parent-03",
+          "connect_dense-parent-04",
+          "connect_dense-parent-05"
+        ],
+        "metrics": {
+          "scalar_mpnn": {
+            "samples": 6,
+            "absolute_tensor_rmse_m2": 7.271581601579746e-17,
+            "relative_tensor_rmse": 0.40662720632649924,
+            "eigenvalue_relative_abs_mean": 0.2314488237232024,
+            "principal_direction_error_deg_mean_non_degenerate": 54.0764017667654,
+            "direction_samples_non_degenerate": 6,
+            "predicted_min_eigenvalue_m2": 2.0972871940217418e-16,
+            "uncertainty": "ensemble standard deviation across the three tensorial members; zero for single models",
+            "mean_ensemble_std_over_truth_rms": 0.0,
+            "parent_cluster_bootstrap_95pct": {
+              "replicates": 1000,
+              "parent_clusters": 6,
+              "relative_tensor_rmse_p2_5": 0.3645414272360046,
+              "relative_tensor_rmse_median": 0.4065219305936521,
+              "relative_tensor_rmse_p97_5": 0.44323166745688514,
+              "uncertainty_type": "cluster bootstrap over synthetic parent graphs"
+            }
+          },
+          "equivariant_mpnn": {
+            "samples": 6,
+            "absolute_tensor_rmse_m2": 5.1396379884934726e-17,
+            "relative_tensor_rmse": 0.28740881300659765,
+            "eigenvalue_relative_abs_mean": 0.21654830049358503,
+            "principal_direction_error_deg_mean_non_degenerate": 2.6164910028937505,
+            "direction_samples_non_degenerate": 6,
+            "predicted_min_eigenvalue_m2": 1.8300508137920722e-16,
+            "uncertainty": "ensemble standard deviation across the three tensorial members; zero for single models",
+            "mean_ensemble_std_over_truth_rms": 0.0,
+            "parent_cluster_bootstrap_95pct": {
+              "replicates": 1000,
+              "parent_clusters": 6,
+              "relative_tensor_rmse_p2_5": 0.25187278259282364,
+              "relative_tensor_rmse_median": 0.28701778677486206,
+              "relative_tensor_rmse_p97_5": 0.3187458783816963,
+              "uncertainty_type": "cluster bootstrap over synthetic parent graphs"
+            }
+          },
+          "tensorial_gnn": {
+            "samples": 6,
+            "absolute_tensor_rmse_m2": 5.31165794693248e-17,
+            "relative_tensor_rmse": 0.2970281776737366,
+            "eigenvalue_relative_abs_mean": 0.22361524926219023,
+            "principal_direction_error_deg_mean_non_degenerate": 2.0965443389692657,
+            "direction_samples_non_degenerate": 6,
+            "predicted_min_eigenvalue_m2": 1.8155608593914093e-16,
+            "uncertainty": "ensemble standard deviation across the three tensorial members; zero for single models",
+            "mean_ensemble_std_over_truth_rms": 0.02027435228228569,
+            "parent_cluster_bootstrap_95pct": {
+              "replicates": 1000,
+              "parent_clusters": 6,
+              "relative_tensor_rmse_p2_5": 0.263264414603596,
+              "relative_tensor_rmse_median": 0.2957140626606975,
+              "relative_tensor_rmse_p97_5": 0.3278349880900001,
+              "uncertainty_type": "cluster bootstrap over synthetic parent graphs"
+            }
+          }
+        }
+      },
+      "small_throats": {
+        "parent_ids": [
+          "throat_small-parent-00",
+          "throat_small-parent-01",
+          "throat_small-parent-02",
+          "throat_small-parent-03",
+          "throat_small-parent-04",
+          "throat_small-parent-05"
+        ],
+        "metrics": {
+          "scalar_mpnn": {
+            "samples": 6,
+            "absolute_tensor_rmse_m2": 1.1457095928862499e-16,
+            "relative_tensor_rmse": 17.28052492568968,
+            "eigenvalue_relative_abs_mean": 17.60684843136183,
+            "principal_direction_error_deg_mean_non_degenerate": 58.52769835331822,
+            "direction_samples_non_degenerate": 6,
+            "predicted_min_eigenvalue_m2": 2.0973002965626446e-16,
+            "uncertainty": "ensemble standard deviation across the three tensorial members; zero for single models",
+            "mean_ensemble_std_over_truth_rms": 0.0,
+            "parent_cluster_bootstrap_95pct": {
+              "replicates": 1000,
+              "parent_clusters": 6,
+              "relative_tensor_rmse_p2_5": 17.256137975246045,
+              "relative_tensor_rmse_median": 17.282073106558354,
+              "relative_tensor_rmse_p97_5": 17.3034218704372,
+              "uncertainty_type": "cluster bootstrap over synthetic parent graphs"
+            }
+          },
+          "equivariant_mpnn": {
+            "samples": 6,
+            "absolute_tensor_rmse_m2": 1.2440217741291875e-17,
+            "relative_tensor_rmse": 1.876334928974838,
+            "eigenvalue_relative_abs_mean": 1.9183492346797628,
+            "principal_direction_error_deg_mean_non_degenerate": 4.596086804279087,
+            "direction_samples_non_degenerate": 6,
+            "predicted_min_eigenvalue_m2": 3.2593821192900577e-17,
+            "uncertainty": "ensemble standard deviation across the three tensorial members; zero for single models",
+            "mean_ensemble_std_over_truth_rms": 0.0,
+            "parent_cluster_bootstrap_95pct": {
+              "replicates": 1000,
+              "parent_clusters": 6,
+              "relative_tensor_rmse_p2_5": 1.8530882831214543,
+              "relative_tensor_rmse_median": 1.877533817425725,
+              "relative_tensor_rmse_p97_5": 1.8990975642385126,
+              "uncertainty_type": "cluster bootstrap over synthetic parent graphs"
+            }
+          },
+          "tensorial_gnn": {
+            "samples": 6,
+            "absolute_tensor_rmse_m2": 1.4616151289715067e-17,
+            "relative_tensor_rmse": 2.204526943370449,
+            "eigenvalue_relative_abs_mean": 2.2535018276574648,
+            "principal_direction_error_deg_mean_non_degenerate": 8.881281724066719,
+            "direction_samples_non_degenerate": 6,
+            "predicted_min_eigenvalue_m2": 3.653276593437194e-17,
+            "uncertainty": "ensemble standard deviation across the three tensorial members; zero for single models",
+            "mean_ensemble_std_over_truth_rms": 0.5830972790718079,
+            "parent_cluster_bootstrap_95pct": {
+              "replicates": 1000,
+              "parent_clusters": 6,
+              "relative_tensor_rmse_p2_5": 2.182012338831436,
+              "relative_tensor_rmse_median": 2.2059303727407493,
+              "relative_tensor_rmse_p97_5": 2.2261842764386772,
+              "uncertainty_type": "cluster bootstrap over synthetic parent graphs"
+            }
+          }
+        }
+      },
+      "large_throats": {
+        "parent_ids": [
+          "throat_large-parent-00",
+          "throat_large-parent-01",
+          "throat_large-parent-02",
+          "throat_large-parent-03",
+          "throat_large-parent-04",
+          "throat_large-parent-05"
+        ],
+        "metrics": {
+          "scalar_mpnn": {
+            "samples": 6,
+            "absolute_tensor_rmse_m2": 1.4124897510275492e-15,
+            "relative_tensor_rmse": 0.9215407572033393,
+            "eigenvalue_relative_abs_mean": 0.9194527776245659,
+            "principal_direction_error_deg_mean_non_degenerate": 54.52957553021042,
+            "direction_samples_non_degenerate": 6,
+            "predicted_min_eigenvalue_m2": 2.0956941103364137e-16,
+            "uncertainty": "ensemble standard deviation across the three tensorial members; zero for single models",
+            "mean_ensemble_std_over_truth_rms": 0.0,
+            "parent_cluster_bootstrap_95pct": {
+              "replicates": 1000,
+              "parent_clusters": 6,
+              "relative_tensor_rmse_p2_5": 0.8879638667107143,
+              "relative_tensor_rmse_median": 0.9216151557308045,
+              "relative_tensor_rmse_p97_5": 0.9567277319982799,
+              "uncertainty_type": "cluster bootstrap over synthetic parent graphs"
+            }
+          },
+          "equivariant_mpnn": {
+            "samples": 6,
+            "absolute_tensor_rmse_m2": 1.1485873830603568e-15,
+            "relative_tensor_rmse": 0.7493647907389303,
+            "eigenvalue_relative_abs_mean": 0.7445445152599086,
+            "principal_direction_error_deg_mean_non_degenerate": 17.949440957147072,
+            "direction_samples_non_degenerate": 6,
+            "predicted_min_eigenvalue_m2": 6.381384229562736e-16,
+            "uncertainty": "ensemble standard deviation across the three tensorial members; zero for single models",
+            "mean_ensemble_std_over_truth_rms": 0.0,
+            "parent_cluster_bootstrap_95pct": {
+              "replicates": 1000,
+              "parent_clusters": 6,
+              "relative_tensor_rmse_p2_5": 0.7156423189061605,
+              "relative_tensor_rmse_median": 0.7499227774646443,
+              "relative_tensor_rmse_p97_5": 0.7846716825125524,
+              "uncertainty_type": "cluster bootstrap over synthetic parent graphs"
+            }
+          },
+          "tensorial_gnn": {
+            "samples": 6,
+            "absolute_tensor_rmse_m2": 1.1549466585434012e-15,
+            "relative_tensor_rmse": 0.7535137281309688,
+            "eigenvalue_relative_abs_mean": 0.7485348321191665,
+            "principal_direction_error_deg_mean_non_degenerate": 17.48086269192396,
+            "direction_samples_non_degenerate": 6,
+            "predicted_min_eigenvalue_m2": 6.309982528482751e-16,
+            "uncertainty": "ensemble standard deviation across the three tensorial members; zero for single models",
+            "mean_ensemble_std_over_truth_rms": 0.015970656648278236,
+            "parent_cluster_bootstrap_95pct": {
+              "replicates": 1000,
+              "parent_clusters": 6,
+              "relative_tensor_rmse_p2_5": 0.7197184499176292,
+              "relative_tensor_rmse_median": 0.7541065739678482,
+              "relative_tensor_rmse_p97_5": 0.7888942131107846,
+              "uncertainty_type": "cluster bootstrap over synthetic parent graphs"
+            }
+          }
+        }
+      },
+      "strong_anisotropy_axis_x": {
+        "parent_ids": [
+          "anis_x-parent-00",
+          "anis_x-parent-01",
+          "anis_x-parent-02",
+          "anis_x-parent-03",
+          "anis_x-parent-04",
+          "anis_x-parent-05"
+        ],
+        "metrics": {
+          "scalar_mpnn": {
+            "samples": 6,
+            "absolute_tensor_rmse_m2": 8.08207632583136e-16,
+            "relative_tensor_rmse": 0.9234424629757357,
+            "eigenvalue_relative_abs_mean": 2.6332234881727516,
+            "principal_direction_error_deg_mean_non_degenerate": 89.85184541517009,
+            "direction_samples_non_degenerate": 6,
+            "predicted_min_eigenvalue_m2": 2.097572141199154e-16,
+            "uncertainty": "ensemble standard deviation across the three tensorial members; zero for single models",
+            "mean_ensemble_std_over_truth_rms": 0.0,
+            "parent_cluster_bootstrap_95pct": {
+              "replicates": 1000,
+              "parent_clusters": 6,
+              "relative_tensor_rmse_p2_5": 0.8440817845706039,
+              "relative_tensor_rmse_median": 0.9250842923441621,
+              "relative_tensor_rmse_p97_5": 0.9967594764094674,
+              "uncertainty_type": "cluster bootstrap over synthetic parent graphs"
+            }
+          },
+          "equivariant_mpnn": {
+            "samples": 6,
+            "absolute_tensor_rmse_m2": 7.749076115972371e-16,
+            "relative_tensor_rmse": 0.8853945008473911,
+            "eigenvalue_relative_abs_mean": 1.866648443996287,
+            "principal_direction_error_deg_mean_non_degenerate": 2.820304947340608,
+            "direction_samples_non_degenerate": 6,
+            "predicted_min_eigenvalue_m2": 1.3708526802151406e-16,
+            "uncertainty": "ensemble standard deviation across the three tensorial members; zero for single models",
+            "mean_ensemble_std_over_truth_rms": 0.0,
+            "parent_cluster_bootstrap_95pct": {
+              "replicates": 1000,
+              "parent_clusters": 6,
+              "relative_tensor_rmse_p2_5": 0.8084400994069414,
+              "relative_tensor_rmse_median": 0.8872429480588033,
+              "relative_tensor_rmse_p97_5": 0.9595961499004605,
+              "uncertainty_type": "cluster bootstrap over synthetic parent graphs"
+            }
+          },
+          "tensorial_gnn": {
+            "samples": 6,
+            "absolute_tensor_rmse_m2": 7.601982461262306e-16,
+            "relative_tensor_rmse": 0.8685878633798104,
+            "eigenvalue_relative_abs_mean": 1.6501213627445224,
+            "principal_direction_error_deg_mean_non_degenerate": 2.041789958230185,
+            "direction_samples_non_degenerate": 6,
+            "predicted_min_eigenvalue_m2": 1.2267518618079928e-16,
+            "uncertainty": "ensemble standard deviation across the three tensorial members; zero for single models",
+            "mean_ensemble_std_over_truth_rms": 0.020988207310438156,
+            "parent_cluster_bootstrap_95pct": {
+              "replicates": 1000,
+              "parent_clusters": 6,
+              "relative_tensor_rmse_p2_5": 0.7911916728055365,
+              "relative_tensor_rmse_median": 0.8704330804299362,
+              "relative_tensor_rmse_p97_5": 0.9430394176139563,
+              "uncertainty_type": "cluster bootstrap over synthetic parent graphs"
+            }
+          }
+        }
+      },
+      "strong_anisotropy_rotated": {
+        "parent_ids": [
+          "anis_rot-parent-00",
+          "anis_rot-parent-01",
+          "anis_rot-parent-02",
+          "anis_rot-parent-03",
+          "anis_rot-parent-04",
+          "anis_rot-parent-05"
+        ],
+        "metrics": {
+          "scalar_mpnn": {
+            "samples": 6,
+            "absolute_tensor_rmse_m2": 8.532317824682098e-16,
+            "relative_tensor_rmse": 0.9268437273519655,
+            "eigenvalue_relative_abs_mean": 2.8792862350875996,
+            "principal_direction_error_deg_mean_non_degenerate": 61.28764912758646,
+            "direction_samples_non_degenerate": 6,
+            "predicted_min_eigenvalue_m2": 2.097103890798e-16,
+            "uncertainty": "ensemble standard deviation across the three tensorial members; zero for single models",
+            "mean_ensemble_std_over_truth_rms": 0.0,
+            "parent_cluster_bootstrap_95pct": {
+              "replicates": 1000,
+              "parent_clusters": 6,
+              "relative_tensor_rmse_p2_5": 0.891338544283234,
+              "relative_tensor_rmse_median": 0.9271867240715503,
+              "relative_tensor_rmse_p97_5": 0.9517924364270188,
+              "uncertainty_type": "cluster bootstrap over synthetic parent graphs"
+            }
+          },
+          "equivariant_mpnn": {
+            "samples": 6,
+            "absolute_tensor_rmse_m2": 8.159279712613366e-16,
+            "relative_tensor_rmse": 0.8863215572525405,
+            "eigenvalue_relative_abs_mean": 2.093898220966535,
+            "principal_direction_error_deg_mean_non_degenerate": 3.228487383960496,
+            "direction_samples_non_degenerate": 6,
+            "predicted_min_eigenvalue_m2": 1.3317617126526606e-16,
+            "uncertainty": "ensemble standard deviation across the three tensorial members; zero for single models",
+            "mean_ensemble_std_over_truth_rms": 0.0,
+            "parent_cluster_bootstrap_95pct": {
+              "replicates": 1000,
+              "parent_clusters": 6,
+              "relative_tensor_rmse_p2_5": 0.8487322878708117,
+              "relative_tensor_rmse_median": 0.8876532279553703,
+              "relative_tensor_rmse_p97_5": 0.9101186046479315,
+              "uncertainty_type": "cluster bootstrap over synthetic parent graphs"
+            }
+          },
+          "tensorial_gnn": {
+            "samples": 6,
+            "absolute_tensor_rmse_m2": 8.007660833850756e-16,
+            "relative_tensor_rmse": 0.8698515886441572,
+            "eigenvalue_relative_abs_mean": 1.8375121721499386,
+            "principal_direction_error_deg_mean_non_degenerate": 2.471734713376242,
+            "direction_samples_non_degenerate": 6,
+            "predicted_min_eigenvalue_m2": 1.1651273032194863e-16,
+            "uncertainty": "ensemble standard deviation across the three tensorial members; zero for single models",
+            "mean_ensemble_std_over_truth_rms": 0.020613914355635643,
+            "parent_cluster_bootstrap_95pct": {
+              "replicates": 1000,
+              "parent_clusters": 6,
+              "relative_tensor_rmse_p2_5": 0.8328451572722867,
+              "relative_tensor_rmse_median": 0.8712256471097146,
+              "relative_tensor_rmse_p97_5": 0.8934303462614317,
+              "uncertainty_type": "cluster bootstrap over synthetic parent graphs"
+            }
+          }
+        }
+      },
+      "bimodal_throat_distribution": {
+        "parent_ids": [
+          "bimodal-parent-00",
+          "bimodal-parent-01",
+          "bimodal-parent-02",
+          "bimodal-parent-03",
+          "bimodal-parent-04",
+          "bimodal-parent-05"
+        ],
+        "metrics": {
+          "scalar_mpnn": {
+            "samples": 6,
+            "absolute_tensor_rmse_m2": 4.2137260202683246e-16,
+            "relative_tensor_rmse": 0.7848587915175,
+            "eigenvalue_relative_abs_mean": 0.7472264330691764,
+            "principal_direction_error_deg_mean_non_degenerate": 83.32707461781497,
+            "direction_samples_non_degenerate": 6,
+            "predicted_min_eigenvalue_m2": 2.0964402934233855e-16,
+            "uncertainty": "ensemble standard deviation across the three tensorial members; zero for single models",
+            "mean_ensemble_std_over_truth_rms": 0.0,
+            "parent_cluster_bootstrap_95pct": {
+              "replicates": 1000,
+              "parent_clusters": 6,
+              "relative_tensor_rmse_p2_5": 0.7091915679650526,
+              "relative_tensor_rmse_median": 0.7848071954825957,
+              "relative_tensor_rmse_p97_5": 0.8533665863417923,
+              "uncertainty_type": "cluster bootstrap over synthetic parent graphs"
+            }
+          },
+          "equivariant_mpnn": {
+            "samples": 6,
+            "absolute_tensor_rmse_m2": 4.2084618732149455e-16,
+            "relative_tensor_rmse": 0.7838782787658849,
+            "eigenvalue_relative_abs_mean": 0.7589039454470408,
+            "principal_direction_error_deg_mean_non_degenerate": 4.89974020368603,
+            "direction_samples_non_degenerate": 6,
+            "predicted_min_eigenvalue_m2": 1.7411589411424696e-16,
+            "uncertainty": "ensemble standard deviation across the three tensorial members; zero for single models",
+            "mean_ensemble_std_over_truth_rms": 0.0,
+            "parent_cluster_bootstrap_95pct": {
+              "replicates": 1000,
+              "parent_clusters": 6,
+              "relative_tensor_rmse_p2_5": 0.7057209505596028,
+              "relative_tensor_rmse_median": 0.7838782787658848,
+              "relative_tensor_rmse_p97_5": 0.8510166218173795,
+              "uncertainty_type": "cluster bootstrap over synthetic parent graphs"
+            }
+          },
+          "tensorial_gnn": {
+            "samples": 6,
+            "absolute_tensor_rmse_m2": 4.175581574701557e-16,
+            "relative_tensor_rmse": 0.7777539149055337,
+            "eigenvalue_relative_abs_mean": 0.7563600899291316,
+            "principal_direction_error_deg_mean_non_degenerate": 4.861409608579992,
+            "direction_samples_non_degenerate": 6,
+            "predicted_min_eigenvalue_m2": 1.7584554862743005e-16,
+            "uncertainty": "ensemble standard deviation across the three tensorial members; zero for single models",
+            "mean_ensemble_std_over_truth_rms": 0.012741831131279469,
+            "parent_cluster_bootstrap_95pct": {
+              "replicates": 1000,
+              "parent_clusters": 6,
+              "relative_tensor_rmse_p2_5": 0.7011280825228393,
+              "relative_tensor_rmse_median": 0.7777539149055337,
+              "relative_tensor_rmse_p97_5": 0.8460354618194112,
+              "uncertainty_type": "cluster bootstrap over synthetic parent graphs"
+            }
+          }
+        }
+      },
+      "high_throat_volume_fraction_proxy": {
+        "parent_ids": [
+          "porosity_proxy_high-parent-00",
+          "porosity_proxy_high-parent-01",
+          "porosity_proxy_high-parent-02",
+          "porosity_proxy_high-parent-03",
+          "porosity_proxy_high-parent-04",
+          "porosity_proxy_high-parent-05"
+        ],
+        "metrics": {
+          "scalar_mpnn": {
+            "samples": 6,
+            "absolute_tensor_rmse_m2": 1.5950556764251097e-15,
+            "relative_tensor_rmse": 0.9298038460805624,
+            "eigenvalue_relative_abs_mean": 0.928364263596823,
+            "principal_direction_error_deg_mean_non_degenerate": 67.00577529546284,
+            "direction_samples_non_degenerate": 6,
+            "predicted_min_eigenvalue_m2": 2.0959155300427819e-16,
+            "uncertainty": "ensemble standard deviation across the three tensorial members; zero for single models",
+            "mean_ensemble_std_over_truth_rms": 0.0,
+            "parent_cluster_bootstrap_95pct": {
+              "replicates": 1000,
+              "parent_clusters": 6,
+              "relative_tensor_rmse_p2_5": 0.893559839783885,
+              "relative_tensor_rmse_median": 0.9296925607284219,
+              "relative_tensor_rmse_p97_5": 0.967372635723675,
+              "uncertainty_type": "cluster bootstrap over synthetic parent graphs"
+            }
+          },
+          "equivariant_mpnn": {
+            "samples": 6,
+            "absolute_tensor_rmse_m2": 1.334852500053389e-15,
+            "relative_tensor_rmse": 0.7781239281136587,
+            "eigenvalue_relative_abs_mean": 0.7748306487685348,
+            "principal_direction_error_deg_mean_non_degenerate": 15.66178061762981,
+            "direction_samples_non_degenerate": 6,
+            "predicted_min_eigenvalue_m2": 6.283021999167239e-16,
+            "uncertainty": "ensemble standard deviation across the three tensorial members; zero for single models",
+            "mean_ensemble_std_over_truth_rms": 0.0,
+            "parent_cluster_bootstrap_95pct": {
+              "replicates": 1000,
+              "parent_clusters": 6,
+              "relative_tensor_rmse_p2_5": 0.7408180029664174,
+              "relative_tensor_rmse_median": 0.7781101934171577,
+              "relative_tensor_rmse_p97_5": 0.8160636486707677,
+              "uncertainty_type": "cluster bootstrap over synthetic parent graphs"
+            }
+          },
+          "tensorial_gnn": {
+            "samples": 6,
+            "absolute_tensor_rmse_m2": 1.3405981917351673e-15,
+            "relative_tensor_rmse": 0.7814732571076685,
+            "eigenvalue_relative_abs_mean": 0.7780868001343905,
+            "principal_direction_error_deg_mean_non_degenerate": 15.21945051563627,
+            "direction_samples_non_degenerate": 6,
+            "predicted_min_eigenvalue_m2": 6.23771526560979e-16,
+            "uncertainty": "ensemble standard deviation across the three tensorial members; zero for single models",
+            "mean_ensemble_std_over_truth_rms": 0.013876613229513168,
+            "parent_cluster_bootstrap_95pct": {
+              "replicates": 1000,
+              "parent_clusters": 6,
+              "relative_tensor_rmse_p2_5": 0.7443553655206943,
+              "relative_tensor_rmse_median": 0.7814060293732883,
+              "relative_tensor_rmse_p97_5": 0.819273374485003,
+              "uncertainty_type": "cluster bootstrap over synthetic parent graphs"
+            }
+          }
+        }
+      },
+      "low_throat_volume_fraction_proxy": {
+        "parent_ids": [
+          "porosity_proxy_low-parent-00",
+          "porosity_proxy_low-parent-01",
+          "porosity_proxy_low-parent-02",
+          "porosity_proxy_low-parent-03",
+          "porosity_proxy_low-parent-04",
+          "porosity_proxy_low-parent-05"
+        ],
+        "metrics": {
+          "scalar_mpnn": {
+            "samples": 6,
+            "absolute_tensor_rmse_m2": 1.1451833914833197e-16,
+            "relative_tensor_rmse": 17.153690212343317,
+            "eigenvalue_relative_abs_mean": 17.438527492280983,
+            "principal_direction_error_deg_mean_non_degenerate": 49.03887902934044,
+            "direction_samples_non_degenerate": 6,
+            "predicted_min_eigenvalue_m2": 2.096979879880566e-16,
+            "uncertainty": "ensemble standard deviation across the three tensorial members; zero for single models",
+            "mean_ensemble_std_over_truth_rms": 0.0,
+            "parent_cluster_bootstrap_95pct": {
+              "replicates": 1000,
+              "parent_clusters": 6,
+              "relative_tensor_rmse_p2_5": 17.128566394058183,
+              "relative_tensor_rmse_median": 17.153690212343317,
+              "relative_tensor_rmse_p97_5": 17.18403563754378,
+              "uncertainty_type": "cluster bootstrap over synthetic parent graphs"
+            }
+          },
+          "equivariant_mpnn": {
+            "samples": 6,
+            "absolute_tensor_rmse_m2": 1.242022343366243e-17,
+            "relative_tensor_rmse": 1.8604239874032051,
+            "eigenvalue_relative_abs_mean": 1.8965073267829997,
+            "principal_direction_error_deg_mean_non_degenerate": 7.041270878938754,
+            "direction_samples_non_degenerate": 6,
+            "predicted_min_eigenvalue_m2": 3.2295983232822283e-17,
+            "uncertainty": "ensemble standard deviation across the three tensorial members; zero for single models",
+            "mean_ensemble_std_over_truth_rms": 0.0,
+            "parent_cluster_bootstrap_95pct": {
+              "replicates": 1000,
+              "parent_clusters": 6,
+              "relative_tensor_rmse_p2_5": 1.8415041584919996,
+              "relative_tensor_rmse_median": 1.860969488683411,
+              "relative_tensor_rmse_p97_5": 1.8787797854764354,
+              "uncertainty_type": "cluster bootstrap over synthetic parent graphs"
+            }
+          },
+          "tensorial_gnn": {
+            "samples": 6,
+            "absolute_tensor_rmse_m2": 1.4594454602495615e-17,
+            "relative_tensor_rmse": 2.1861018499844733,
+            "eigenvalue_relative_abs_mean": 2.228376466470916,
+            "principal_direction_error_deg_mean_non_degenerate": 15.645315563916311,
+            "direction_samples_non_degenerate": 6,
+            "predicted_min_eigenvalue_m2": 3.627107576706221e-17,
+            "uncertainty": "ensemble standard deviation across the three tensorial members; zero for single models",
+            "mean_ensemble_std_over_truth_rms": 0.5790765881538391,
+            "parent_cluster_bootstrap_95pct": {
+              "replicates": 1000,
+              "parent_clusters": 6,
+              "relative_tensor_rmse_p2_5": 2.1690147089204124,
+              "relative_tensor_rmse_median": 2.187085781449037,
+              "relative_tensor_rmse_p97_5": 2.20402768604775,
+              "uncertainty_type": "cluster bootstrap over synthetic parent graphs"
+            }
+          }
+        }
+      }
+    },
+    "model_training": {
+      "scalar_mpnn": {
+        "members": [
+          {
+            "best_epoch": 5,
+            "epochs_run": 23,
+            "best_validation_mse_normalized": 1.0948859453201294,
+            "training_seconds": 8.129060899838805
+          }
+        ],
+        "training_parent_count": 32,
+        "validation_parent_count": 8,
+        "test_parent_count": 8,
+        "parent_group_split": {
+          "train": [
+            "synthetic-parent-0000",
+            "synthetic-parent-0001",
+            "synthetic-parent-0003",
+            "synthetic-parent-0004",
+            "synthetic-parent-0007",
+            "synthetic-parent-0008",
+            "synthetic-parent-0009",
+            "synthetic-parent-0010",
+            "synthetic-parent-0012",
+            "synthetic-parent-0015",
+            "synthetic-parent-0016",
+            "synthetic-parent-0017",
+            "synthetic-parent-0019",
+            "synthetic-parent-0020",
+            "synthetic-parent-0021",
+            "synthetic-parent-0023",
+            "synthetic-parent-0025",
+            "synthetic-parent-0026",
+            "synthetic-parent-0027",
+            "synthetic-parent-0028",
+            "synthetic-parent-0031",
+            "synthetic-parent-0032",
+            "synthetic-parent-0035",
+            "synthetic-parent-0036",
+            "synthetic-parent-0038",
+            "synthetic-parent-0040",
+            "synthetic-parent-0041",
+            "synthetic-parent-0042",
+            "synthetic-parent-0043",
+            "synthetic-parent-0044",
+            "synthetic-parent-0045",
+            "synthetic-parent-0046"
+          ],
+          "validation": [
+            "synthetic-parent-0005",
+            "synthetic-parent-0013",
+            "synthetic-parent-0014",
+            "synthetic-parent-0022",
+            "synthetic-parent-0024",
+            "synthetic-parent-0029",
+            "synthetic-parent-0039",
+            "synthetic-parent-0047"
+          ],
+          "test": [
+            "synthetic-parent-0002",
+            "synthetic-parent-0006",
+            "synthetic-parent-0011",
+            "synthetic-parent-0018",
+            "synthetic-parent-0030",
+            "synthetic-parent-0033",
+            "synthetic-parent-0034",
+            "synthetic-parent-0037"
+          ]
+        }
+      },
+      "equivariant_mpnn": {
+        "members": [
+          {
+            "best_epoch": 120,
+            "epochs_run": 120,
+            "best_validation_mse_normalized": 0.46200793981552124,
+            "training_seconds": 49.95345040014945
+          }
+        ],
+        "training_parent_count": 32,
+        "validation_parent_count": 8,
+        "test_parent_count": 8,
+        "parent_group_split": {
+          "train": [
+            "synthetic-parent-0000",
+            "synthetic-parent-0001",
+            "synthetic-parent-0003",
+            "synthetic-parent-0004",
+            "synthetic-parent-0007",
+            "synthetic-parent-0008",
+            "synthetic-parent-0009",
+            "synthetic-parent-0010",
+            "synthetic-parent-0012",
+            "synthetic-parent-0015",
+            "synthetic-parent-0016",
+            "synthetic-parent-0017",
+            "synthetic-parent-0019",
+            "synthetic-parent-0020",
+            "synthetic-parent-0021",
+            "synthetic-parent-0023",
+            "synthetic-parent-0025",
+            "synthetic-parent-0026",
+            "synthetic-parent-0027",
+            "synthetic-parent-0028",
+            "synthetic-parent-0031",
+            "synthetic-parent-0032",
+            "synthetic-parent-0035",
+            "synthetic-parent-0036",
+            "synthetic-parent-0038",
+            "synthetic-parent-0040",
+            "synthetic-parent-0041",
+            "synthetic-parent-0042",
+            "synthetic-parent-0043",
+            "synthetic-parent-0044",
+            "synthetic-parent-0045",
+            "synthetic-parent-0046"
+          ],
+          "validation": [
+            "synthetic-parent-0005",
+            "synthetic-parent-0013",
+            "synthetic-parent-0014",
+            "synthetic-parent-0022",
+            "synthetic-parent-0024",
+            "synthetic-parent-0029",
+            "synthetic-parent-0039",
+            "synthetic-parent-0047"
+          ],
+          "test": [
+            "synthetic-parent-0002",
+            "synthetic-parent-0006",
+            "synthetic-parent-0011",
+            "synthetic-parent-0018",
+            "synthetic-parent-0030",
+            "synthetic-parent-0033",
+            "synthetic-parent-0034",
+            "synthetic-parent-0037"
+          ]
+        }
+      },
+      "tensorial_gnn": {
+        "members": [
+          {
+            "best_epoch": 120,
+            "epochs_run": 120,
+            "best_validation_mse_normalized": 0.3246164321899414,
+            "training_seconds": 82.84846500004642
+          },
+          {
+            "best_epoch": 119,
+            "epochs_run": 120,
+            "best_validation_mse_normalized": 0.29517969489097595,
+            "training_seconds": 83.50975769991055
+          },
+          {
+            "best_epoch": 120,
+            "epochs_run": 120,
+            "best_validation_mse_normalized": 0.4768274128437042,
+            "training_seconds": 82.12259609997272
+          }
+        ],
+        "training_parent_count": 32,
+        "validation_parent_count": 8,
+        "test_parent_count": 8,
+        "parent_group_split": {
+          "train": [
+            "synthetic-parent-0000",
+            "synthetic-parent-0001",
+            "synthetic-parent-0003",
+            "synthetic-parent-0004",
+            "synthetic-parent-0007",
+            "synthetic-parent-0008",
+            "synthetic-parent-0009",
+            "synthetic-parent-0010",
+            "synthetic-parent-0012",
+            "synthetic-parent-0015",
+            "synthetic-parent-0016",
+            "synthetic-parent-0017",
+            "synthetic-parent-0019",
+            "synthetic-parent-0020",
+            "synthetic-parent-0021",
+            "synthetic-parent-0023",
+            "synthetic-parent-0025",
+            "synthetic-parent-0026",
+            "synthetic-parent-0027",
+            "synthetic-parent-0028",
+            "synthetic-parent-0031",
+            "synthetic-parent-0032",
+            "synthetic-parent-0035",
+            "synthetic-parent-0036",
+            "synthetic-parent-0038",
+            "synthetic-parent-0040",
+            "synthetic-parent-0041",
+            "synthetic-parent-0042",
+            "synthetic-parent-0043",
+            "synthetic-parent-0044",
+            "synthetic-parent-0045",
+            "synthetic-parent-0046"
+          ],
+          "validation": [
+            "synthetic-parent-0005",
+            "synthetic-parent-0013",
+            "synthetic-parent-0014",
+            "synthetic-parent-0022",
+            "synthetic-parent-0024",
+            "synthetic-parent-0029",
+            "synthetic-parent-0039",
+            "synthetic-parent-0047"
+          ],
+          "test": [
+            "synthetic-parent-0002",
+            "synthetic-parent-0006",
+            "synthetic-parent-0011",
+            "synthetic-parent-0018",
+            "synthetic-parent-0030",
+            "synthetic-parent-0033",
+            "synthetic-parent-0034",
+            "synthetic-parent-0037"
+          ]
+        }
+      }
+    },
+    "feature_limit": "M15 input graph has throat radii and degree but no pore-body radii, pore-volume field, measured tortuosity, or explicit porosity. Pore-size distribution and porosity shifts are not directly represented; reported radius/fraction shifts are throat and throat-volume proxies.",
+    "uncertainty": "three-member tensorial ensemble spread; synthetic parent cluster count=6 per shift; no experimental measurement uncertainty",
+    "orientation_note": "Rotated anisotropy is imposed by a seeded proper rotation F=Q; separate parent groups are used."
+  },
+  "sensitivity": {
+    "controlled_interventions": [
+      {
+        "intervention": "all_throat_radii_plus_10pct",
+        "solver_relative_frobenius_delta": 0.4641000000000009,
+        "learned_relative_frobenius_delta": {
+          "scalar_mpnn": 2.3086959117790684e-05,
+          "equivariant_mpnn": 0.26013025641441345,
+          "tensorial_gnn": 0.2804011404514313
+        },
+        "baseline_eigenvalues_m2": [
+          2.369594312651176e-16,
+          3.3520254535921293e-16,
+          8.339988871223139e-16
+        ],
+        "intervention_eigenvalues_m2": [
+          3.4693230331525864e-16,
+          4.907700466604239e-16,
+          1.2210577706357806e-15
+        ]
+      },
+      {
+        "intervention": "all_throat_radii_minus_10pct",
+        "solver_relative_frobenius_delta": 0.3438999999999998,
+        "learned_relative_frobenius_delta": {
+          "scalar_mpnn": 2.53578728006687e-05,
+          "equivariant_mpnn": 0.290722131729126,
+          "tensorial_gnn": 0.2971321940422058
+        },
+        "baseline_eigenvalues_m2": [
+          2.369594312651176e-16,
+          3.3520254535921293e-16,
+          8.339988871223139e-16
+        ],
+        "intervention_eigenvalues_m2": [
+          1.554690828530436e-16,
+          2.1992639001017965e-16,
+          5.471866698409503e-16
+        ]
+      },
+      {
+        "intervention": "history_conductance_multiplier_0.5",
+        "solver_relative_frobenius_delta": 0.5,
+        "learned_relative_frobenius_delta": {
+          "scalar_mpnn": 9.291691821999848e-05,
+          "equivariant_mpnn": 0.4248986840248108,
+          "tensorial_gnn": 0.3832784593105316
+        },
+        "baseline_eigenvalues_m2": [
+          2.369594312651176e-16,
+          3.3520254535921293e-16,
+          8.339988871223139e-16
+        ],
+        "intervention_eigenvalues_m2": [
+          1.184797156325588e-16,
+          1.6760127267960646e-16,
+          4.1699944356115693e-16
+        ]
+      },
+      {
+        "intervention": "remove_all_diagonal_edges",
+        "solver_relative_frobenius_delta": 0.106290713726801,
+        "learned_relative_frobenius_delta": {
+          "scalar_mpnn": 0.001560411648824811,
+          "equivariant_mpnn": 0.10076498240232468,
+          "tensorial_gnn": 0.09492773562669754
+        },
+        "baseline_eigenvalues_m2": [
+          2.369594312651176e-16,
+          3.3520254535921293e-16,
+          8.339988871223139e-16
+        ],
+        "intervention_eigenvalues_m2": [
+          1.9185727795354571e-16,
+          3.0230228373138745e-16,
+          7.771788913880987e-16
+        ]
+      }
+    ],
+    "classification": "causal for this synthetic solver intervention only",
+    "poiseuille_radius_scaling_check": "isolated edge conductance scales exactly as r^4; whole-network effective K can respond nonlinearly due to rerouting"
+  },
+  "continuum_coupling": {
+    "M2_scalar_closure_m2": 7.660264827692564e-16,
+    "M2_flux_m_s_for_1e5_Pa_over_1e-6m": 0.07660264827692563,
+    "M2_step_relative_flux_closure_residual": 0.0,
+    "M2_layer_lam": [
+      0.9972018646158237,
+      0.9915240551525277
+    ],
+    "M2_porosity": [
+      0.34817610850495617,
+      0.34444353959722185
+    ],
+    "direct_graph_tensor_eigenvalues_m2": [
+      2.2501063973344944e-16,
+      3.303107139817379e-16,
+      1.6662997692397392e-15
+    ],
+    "graph_only_tensor_relative_rmse": 0.6529586058818933,
+    "coupled_tensor_relative_rmse_vs_graph_truth": 0.5826217165204423,
+    "coupling_definition": "K_coupled = k_M2 * K_GNN / (trace(K_GNN)/3)",
+    "interpretation": "M2 scalar and graph shape arise from separate synthetic closures; any difference is not predictive-value evidence and is not independently calibrated"
+  },
+  "deformation_trajectories": {
+    "uniaxial_compression": [
+      {
+        "F": [
+          [
+            1,
+            0,
+            0
+          ],
+          [
+            0,
+            1,
+            0
+          ],
+          [
+            0,
+            0,
+            1
+          ]
+        ],
+        "K_eigenvalues_m2": [
+          2.190729594886126e-16,
+          3.5223937149436194e-16,
+          1.0624048189573844e-15
+        ]
+      },
+      {
+        "F": [
+          [
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            1.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.9
+          ]
+        ],
+        "K_eigenvalues_m2": [
+          2.014183368202374e-16,
+          3.4311030075525584e-16,
+          9.617315934903654e-16
+        ]
+      },
+      {
+        "F": [
+          [
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            1.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.75
+          ]
+        ],
+        "K_eigenvalues_m2": [
+          1.7552096383216934e-16,
+          3.3085043168151916e-16,
+          8.119568547011336e-16
+        ]
+      },
+      {
+        "F": [
+          [
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            1.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.6
+          ]
+        ],
+        "K_eigenvalues_m2": [
+          1.5116865633147251e-16,
+          3.2015033369929703e-16,
+          6.645506872674472e-16
+        ]
+      }
+    ],
+    "biaxial_deformation": [
+      {
+        "F": [
+          [
+            1,
+            0,
+            0
+          ],
+          [
+            0,
+            1,
+            0
+          ],
+          [
+            0,
+            0,
+            1
+          ]
+        ],
+        "K_eigenvalues_m2": [
+          2.190729594886126e-16,
+          3.5223937149436194e-16,
+          1.0624048189573844e-15
+        ]
+      },
+      {
+        "F": [
+          [
+            0.92,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.92,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "K_eigenvalues_m2": [
+          1.985085048735518e-16,
+          3.054134729308055e-16,
+          9.736317227313608e-16
+        ]
+      },
+      {
+        "F": [
+          [
+            0.8200000000000001,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.8200000000000001,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "K_eigenvalues_m2": [
+          1.735708189309024e-16,
+          2.522764317185959e-16,
+          8.639207764250012e-16
+        ]
+      }
+    ],
+    "simple_shear": [
+      {
+        "F": [
+          [
+            1,
+            0,
+            0
+          ],
+          [
+            0,
+            1,
+            0
+          ],
+          [
+            0,
+            0,
+            1
+          ]
+        ],
+        "K_eigenvalues_m2": [
+          2.190729594886126e-16,
+          3.5223937149436194e-16,
+          1.0624048189573844e-15
+        ]
+      },
+      {
+        "F": [
+          [
+            1.0,
+            0.1,
+            0.0
+          ],
+          [
+            0.0,
+            1.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "K_eigenvalues_m2": [
+          2.1590570273934817e-16,
+          3.515867799734151e-16,
+          1.076127697102882e-15
+        ]
+      },
+      {
+        "F": [
+          [
+            1.0,
+            0.25,
+            0.0
+          ],
+          [
+            0.0,
+            1.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "K_eigenvalues_m2": [
+          2.0693790409351574e-16,
+          3.508950346626723e-16,
+          1.1435704031050177e-15
+        ]
+      },
+      {
+        "F": [
+          [
+            1.0,
+            0.4,
+            0.0
+          ],
+          [
+            0.0,
+            1.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "K_eigenvalues_m2": [
+          1.9461395537237481e-16,
+          3.508255605983073e-16,
+          1.2650424863678273e-15
+        ]
+      }
+    ],
+    "large_reversible_load_unload": [
+      {
+        "F": [
+          [
+            1,
+            0,
+            0
+          ],
+          [
+            0,
+            1,
+            0
+          ],
+          [
+            0,
+            0,
+            1
+          ]
+        ],
+        "K_eigenvalues_m2": [
+          2.190729594886126e-16,
+          3.5223937149436194e-16,
+          1.0624048189573844e-15
+        ]
+      },
+      {
+        "F": [
+          [
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            1.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.8
+          ]
+        ],
+        "K_eigenvalues_m2": [
+          1.840399596216039e-16,
+          3.347535940863069e-16,
+          8.616786612686788e-16
+        ]
+      },
+      {
+        "F": [
+          [
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            1.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.6
+          ]
+        ],
+        "K_eigenvalues_m2": [
+          1.5116865633147251e-16,
+          3.2015033369929703e-16,
+          6.645506872674472e-16
+        ]
+      },
+      {
+        "F": [
+          [
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            1.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.8
+          ]
+        ],
+        "K_eigenvalues_m2": [
+          1.840399596216039e-16,
+          3.347535940863069e-16,
+          8.616786612686788e-16
+        ]
+      },
+      {
+        "F": [
+          [
+            1,
+            0,
+            0
+          ],
+          [
+            0,
+            1,
+            0
+          ],
+          [
+            0,
+            0,
+            1
+          ]
+        ],
+        "K_eigenvalues_m2": [
+          2.190729594886126e-16,
+          3.5223937149436194e-16,
+          1.0624048189573844e-15
+        ]
+      }
+    ],
+    "irreversible_history_same_F": {
+      "undamaged_K_eigenvalues_m2": [
+        2.190729594886126e-16,
+        3.5223937149436194e-16,
+        1.0624048189573844e-15
+      ],
+      "damaged_K_eigenvalues_m2": [
+        1.961456923838152e-16,
+        3.088458281723799e-16,
+        8.805228803641473e-16
+      ],
+      "connectivity_changed": false
+    },
+    "nonaffine_probe": {
+      "amplitudes": [
+        0,
+        0.02,
+        0.04
+      ],
+      "K_eigenvalues_m2": [
+        [
+          1.7233827218152728e-16,
+          2.948955344278048e-16,
+          8.59092130077217e-16
+        ],
+        [
+          1.723051546839613e-16,
+          2.9513267713310783e-16,
+          8.582229551384156e-16
+        ],
+        [
+          1.722859958234585e-16,
+          2.9519651260494555e-16,
+          8.572814668030115e-16
+        ]
+      ],
+      "equilibrium_model": "none; kinematic sensitivity probe only"
+    }
+  }
+}
